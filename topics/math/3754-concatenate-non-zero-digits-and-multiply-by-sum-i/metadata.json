@@ -1,0 +1,15 @@
+{
+  "date": "2026-07-07",
+  "question_id": "3754",
+  "title": "Concatenate Non-Zero Digits and Multiply by Sum I",
+  "title_slug": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    }
+  ]
+}

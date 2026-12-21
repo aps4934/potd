@@ -1,0 +1,35 @@
+{
+  "date": "2026-07-02",
+  "question_id": "3286",
+  "title": "Find a Safe Walk Through a Grid",
+  "title_slug": "find-a-safe-walk-through-a-grid",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/find-a-safe-walk-through-a-grid/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Graph",
+      "slug": "graph"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    }
+  ]
+}

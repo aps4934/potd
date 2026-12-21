@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-22",
+  "question_id": "1189",
+  "title": "Maximum Number of Balloons",
+  "title_slug": "maximum-number-of-balloons",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/maximum-number-of-balloons/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ]
+}

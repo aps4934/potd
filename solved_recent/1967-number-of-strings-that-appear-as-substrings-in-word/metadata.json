@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-30",
+  "question_id": "1967",
+  "title": "Number of Strings That Appear as Substrings in Word",
+  "title_slug": "number-of-strings-that-appear-as-substrings-in-word",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-07-04",
+  "question_id": "2492",
+  "title": "Minimum Score of a Path Between Two Cities",
+  "title_slug": "minimum-score-of-a-path-between-two-cities",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Graph",
+      "slug": "graph"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-19",
+  "question_id": "1732",
+  "title": "Find the Highest Altitude",
+  "title_slug": "find-the-highest-altitude",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/find-the-highest-altitude/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

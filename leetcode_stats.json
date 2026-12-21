@@ -1,0 +1,84 @@
+{
+  "username": "aps4934g",
+  "real_name": "Aditya Pratap Singh",
+  "ranking": 22811,
+  "badges_count": 53,
+  "solved_total": 1156,
+  "solved_easy": 326,
+  "solved_medium": 630,
+  "solved_hard": 200,
+  "top_topics": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "solved": 662,
+      "level": "fundamental"
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "solved": 257,
+      "level": "fundamental"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "solved": 249,
+      "level": "intermediate"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "solved": 194,
+      "level": "advanced"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "solved": 180,
+      "level": "fundamental"
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "solved": 174,
+      "level": "intermediate"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "solved": 138,
+      "level": "intermediate"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "solved": 109,
+      "level": "intermediate"
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "solved": 104,
+      "level": "intermediate"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "solved": 103,
+      "level": "fundamental"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "solved": 95,
+      "level": "fundamental"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "solved": 83,
+      "level": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-06",
+  "question_id": "1288",
+  "title": "Remove Covered Intervals",
+  "title_slug": "remove-covered-intervals",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/remove-covered-intervals/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ]
+}

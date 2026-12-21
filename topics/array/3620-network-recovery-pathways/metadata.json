@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-03",
+  "question_id": "3620",
+  "title": "Network Recovery Pathways",
+  "title_slug": "network-recovery-pathways",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/network-recovery-pathways/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Graph",
+      "slug": "graph"
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path"
+    }
+  ]
+}

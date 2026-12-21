@@ -1,0 +1,35 @@
+{
+  "date": "2026-07-01",
+  "question_id": "2812",
+  "title": "Find the Safest Path in a Grid",
+  "title_slug": "find-the-safest-path-in-a-grid",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search"
+    },
+    {
+      "name": "Union Find",
+      "slug": "union-find"
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ]
+}

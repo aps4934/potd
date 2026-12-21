@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-20",
+  "question_id": "1840",
+  "title": "Maximum Building Height",
+  "title_slug": "maximum-building-height",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/maximum-building-height/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ]
+}

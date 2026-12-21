@@ -1,0 +1,35 @@
+{
+  "date": "2026-07-02",
+  "question_id": "3739",
+  "title": "Count Subarrays With Majority Element II",
+  "title_slug": "count-subarrays-with-majority-element-ii",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/count-subarrays-with-majority-element-ii/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer"
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree"
+    },
+    {
+      "name": "Merge Sort",
+      "slug": "merge-sort"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

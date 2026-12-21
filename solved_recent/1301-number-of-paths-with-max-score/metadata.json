@@ -1,0 +1,23 @@
+{
+  "date": "2026-07-05",
+  "question_id": "1301",
+  "title": "Number of Paths with Max Score",
+  "title_slug": "number-of-paths-with-max-score",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/number-of-paths-with-max-score/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix"
+    }
+  ]
+}

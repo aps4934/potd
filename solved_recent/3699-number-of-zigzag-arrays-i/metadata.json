@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-23",
+  "question_id": "3699",
+  "title": "Number of ZigZag Arrays I",
+  "title_slug": "number-of-zigzag-arrays-i",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/number-of-zigzag-arrays-i/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-27",
+  "question_id": "3020",
+  "title": "Find the Maximum Number of Elements in Subset",
+  "title_slug": "find-the-maximum-number-of-elements-in-subset",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration"
+    }
+  ]
+}

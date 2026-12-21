@@ -1,0 +1,27 @@
+{
+  "date": "2026-06-21",
+  "question_id": "1833",
+  "title": "Maximum Ice Cream Bars",
+  "title_slug": "maximum-ice-cream-bars",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+  "source": "recent_ac",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort"
+    }
+  ]
+}
