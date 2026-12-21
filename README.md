@@ -47,25 +47,25 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `13` | [**String**](topics/string/) | `257` | `4` |
-| [**Hash Table**](topics/hash-table/) | `249` | `5` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `5` |
-| [**Sorting**](topics/sorting/) | `180` | `4` | [**Math**](topics/math/) | `174` | `4` |
-| [**Greedy**](topics/greedy/) | `138` | `2` | [**Binary Search**](topics/binary-search/) | `109` | `2` |
+| [**Array**](topics/array/) | `662` | `27` | [**String**](topics/string/) | `257` | `10` |
+| [**Hash Table**](topics/hash-table/) | `249` | `8` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `8` |
+| [**Sorting**](topics/sorting/) | `180` | `8` | [**Math**](topics/math/) | `174` | `4` |
+| [**Greedy**](topics/greedy/) | `138` | `3` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `1` | [**Matrix**](topics/matrix/) | `103` | `3` |
-| [**Prefix Sum**](topics/prefix-sum/) | `96` | `4` | [**Two Pointers**](topics/two-pointers/) | `95` | `0` |
+| [**Prefix Sum**](topics/prefix-sum/) | `96` | `6` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `3` |
-| [**Simulation**](topics/simulation/) | `81` | `0` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `0` |
-| [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `1` |
-| [**Counting**](topics/counting/) | `62` | `2` | [**Stack**](topics/stack/) | `61` | `0` |
+| [**Simulation**](topics/simulation/) | `81` | `0` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `1` |
+| [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |
+| [**Counting**](topics/counting/) | `62` | `2` | [**Stack**](topics/stack/) | `61` | `1` |
 | [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `3` |
 | [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
-| [**Backtracking**](topics/backtracking/) | `37` | `0` | [**Union-Find**](topics/union-find/) | `34` | `2` |
+| [**Backtracking**](topics/backtracking/) | `37` | `4` | [**Union-Find**](topics/union-find/) | `34` | `2` |
 | [**Enumeration**](topics/enumeration/) | `32` | `1` | [**Recursion**](topics/recursion/) | `28` | `0` |
 | [**Design**](topics/design/) | `27` | `0` | [**Queue**](topics/queue/) | `22` | `0` |
 | [**Ordered Set**](topics/ordered-set/) | `20` | `0` | [**Divide and Conquer**](topics/divide-and-conquer/) | `19` | `2` |
-| [**Monotonic Stack**](topics/monotonic-stack/) | `18` | `0` | [**Segment Tree**](topics/segment-tree/) | `17` | `2` |
+| [**Monotonic Stack**](topics/monotonic-stack/) | `18` | `1` | [**Segment Tree**](topics/segment-tree/) | `17` | `2` |
 | [**Shortest Path**](topics/shortest-path/) | `17` | `2` | [**Combinatorics**](topics/combinatorics/) | `16` | `0` |
-| [**Trie**](topics/trie/) | `15` | `0` | [**Memoization**](topics/memoization/) | `13` | `0` |
+| [**Trie**](topics/trie/) | `15` | `1` | [**Memoization**](topics/memoization/) | `13` | `0` |
 | [**Topological Sort**](topics/topological-sort/) | `13` | `1` | [**Number Theory**](topics/number-theory/) | `12` | `0` |
 | [**Bracket Sequences**](topics/bracket-sequences/) | `10` | `0` | [**String Matching**](topics/string-matching/) | `9` | `0` |
 | [**Directed Acyclic Graph**](topics/directed-acyclic-graph/) | `8` | `0` | [**Monotonic Queue**](topics/monotonic-queue/) | `8` | `0` |

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "question_id": "209",
+  "title": "Minimum Size Subarray Sum",
+  "title_slug": "minimum-size-subarray-sum",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "question_id": "5",
+  "title": "Longest Palindromic Substring",
+  "title_slug": "longest-palindromic-substring",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    }
+  ]
+}

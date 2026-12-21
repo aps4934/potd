@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "question_id": "238",
+  "title": "Product of Array Except Self",
+  "title_slug": "product-of-array-except-self",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/product-of-array-except-self/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

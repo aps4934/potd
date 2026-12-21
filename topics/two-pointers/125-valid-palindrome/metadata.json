@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "question_id": "125",
+  "title": "Valid Palindrome",
+  "title_slug": "valid-palindrome",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    }
+  ]
+}

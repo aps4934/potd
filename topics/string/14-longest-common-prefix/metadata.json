@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "question_id": "14",
+  "title": "Longest Common Prefix",
+  "title_slug": "longest-common-prefix",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/longest-common-prefix/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Trie",
+      "slug": "trie"
+    }
+  ]
+}

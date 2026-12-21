@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#070d1a"/><stop offset="100%" stop-color="#111c34"/></linearGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#38bdf8"/></marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#34d399"/></marker>
+  </defs>
+  <rect width="1100" height="420" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <text x="550" y="54" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="25" font-weight="700">#1 · Two Sum</text>
+  <text x="550" y="84" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="13.5">Find two distinct indices whose values sum to target. One-pass Hash Map finds the comp</text>
+  
+    <polygon points="107,175 127,155 327,155 307,175" fill="#475569" opacity="0.95"/>
+    <polygon points="307,175 327,155 327,251 307,271" fill="#0f172a" opacity="0.95"/>
+    <rect x="107" y="175" width="200" height="96" rx="4" fill="#1e293b" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="207.0" y="215" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14" font-weight="600">Approach 1</text>
+    <text x="207.0" y="243" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="19" font-weight="800">Baseline</text>
+    <polygon points="442,175 462,155 662,155 642,175" fill="#38bdf8" opacity="0.95"/>
+    <polygon points="642,175 662,155 662,251 642,271" fill="#0c4a6e" opacity="0.95"/>
+    <rect x="442" y="175" width="200" height="96" rx="4" fill="#0284c7" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="542.0" y="215" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14" font-weight="600">Approach 2</text>
+    <text x="542.0" y="243" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="19" font-weight="800">Improved</text>
+    <polygon points="777,175 797,155 997,155 977,175" fill="#34d399" opacity="0.95"/>
+    <polygon points="977,175 997,155 997,251 977,271" fill="#064e3b" opacity="0.95"/>
+    <rect x="777" y="175" width="200" height="96" rx="4" fill="#059669" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="877.0" y="215" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14" font-weight="600">Approach 3</text>
+    <text x="877.0" y="243" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="19" font-weight="800">Optimal ★</text>
+    <line x1="332" y1="222" x2="432" y2="222" stroke="#38bdf8" stroke-width="3" marker-end="url(#arr)"/>
+    <line x1="668" y1="222" x2="768" y2="222" stroke="#34d399" stroke-width="3" marker-end="url(#arrG)"/>
+    <rect x="210" y="318" width="680" height="44" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+    <text x="550" y="345" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="13.5">Phase 1 Classic  •  3 Unique Python Solutions  •  C11 Tested (-Werror)</text>
+  <text x="550" y="396" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="12">3D Visual Solution Architecture • @aps4934g</text>
+</svg>

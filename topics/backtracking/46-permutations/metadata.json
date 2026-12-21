@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "question_id": "46",
+  "title": "Permutations",
+  "title_slug": "permutations",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/permutations/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    }
+  ]
+}

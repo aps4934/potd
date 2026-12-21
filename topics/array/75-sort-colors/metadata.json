@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "question_id": "75",
+  "title": "Sort Colors",
+  "title_slug": "sort-colors",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/sort-colors/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    }
+  ]
+}

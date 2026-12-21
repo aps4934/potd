@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "question_id": "78",
+  "title": "Subsets",
+  "title_slug": "subsets",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/subsets/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking"
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation"
+    }
+  ]
+}

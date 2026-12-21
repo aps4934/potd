@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "question_id": "42",
+  "title": "Trapping Rain Water",
+  "title_slug": "trapping-rain-water",
+  "difficulty": "Hard",
+  "url": "https://leetcode.com/problems/trapping-rain-water/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers"
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming"
+    },
+    {
+      "name": "Stack",
+      "slug": "stack"
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack"
+    }
+  ]
+}

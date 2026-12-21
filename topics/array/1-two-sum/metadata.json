@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "question_id": "1",
+  "title": "Two Sum",
+  "title_slug": "two-sum",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "source": "phase1_batch1",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ]
+}
