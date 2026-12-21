@@ -12,9 +12,15 @@ STATS_PATH = ROOT / "leetcode_stats.json"
 README_PATH = ROOT / "README.md"
 
 
+def count_archived(folder: Path) -> int:
+    if not folder.is_dir():
+        return 0
+    return sum(1 for p in folder.iterdir() if p.is_dir() and (p / "solution.py").is_file())
+
+
 def build_topic_table(topic_counts: list[dict], cols: int = 2) -> list[str]:
-    header = "| " + " | ".join(["Topic | Solved"] * cols) + " |"
-    sep = "| " + " | ".join([":--- | :---:"] * cols) + " |"
+    header = "| " + " | ".join(["Topic | Solved (LC) | Archived"] * cols) + " |"
+    sep = "| " + " | ".join([":--- | :---: | :---:"] * cols) + " |"
     rows = [header, sep]
     cells = []
     for t in topic_counts:
@@ -22,12 +28,13 @@ def build_topic_table(topic_counts: list[dict], cols: int = 2) -> list[str]:
         name = t["name"]
         solved = t["solved"]
         folder = TOPICS_DIR / slug
+        arch = count_archived(folder)
         label = f"[**{name}**](topics/{slug}/)" if folder.is_dir() else f"**{name}**"
-        cells.append(f"{label} | `{solved}`")
+        cells.append(f"{label} | `{solved}` | `{arch}`")
     for i in range(0, len(cells), cols):
         chunk = cells[i : i + cols]
         while len(chunk) < cols:
-            chunk.append(" | ")
+            chunk.append(" | | ")
         rows.append("| " + " | ".join(chunk) + " |")
     return rows
 
@@ -88,7 +95,7 @@ def build_readme() -> str:
         "",
         f"## Topics & Problems Solved ({len(topic_counts)} Topics)",
         "",
-        "> <sub>Counts are computed directly from all **1,156** solved problems in [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv) mapped to official LeetCode topic tags. A single problem may belong to multiple topics.</sub>",
+        "> <sub>**Solved (LC)** comes from all **1,156** problems in [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv). **Archived** counts problems currently saved in that folder with 3 unique tested Python solutions + 3D visual diagram.</sub>",
         "",
     ]
 

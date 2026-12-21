@@ -43,73 +43,73 @@
 
 ## Topics & Problems Solved (126 Topics)
 
-> <sub>Counts are computed directly from all **1,156** solved problems in [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv) mapped to official LeetCode topic tags. A single problem may belong to multiple topics.</sub>
+> <sub>**Solved (LC)** comes from all **1,156** problems in [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv). **Archived** counts problems currently saved in that folder with 3 unique tested Python solutions + 3D visual diagram.</sub>
 
-| Topic | Solved | Topic | Solved |
-| :--- | :---: | :--- | :---: |
-| [**Array**](topics/array/) | `662` | [**String**](topics/string/) | `257` |
-| [**Hash Table**](topics/hash-table/) | `249` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` |
-| [**Sorting**](topics/sorting/) | `180` | [**Math**](topics/math/) | `174` |
-| [**Greedy**](topics/greedy/) | `138` | [**Binary Search**](topics/binary-search/) | `109` |
-| [**Depth-First Search**](topics/depth-first-search/) | `104` | [**Matrix**](topics/matrix/) | `103` |
-| [**Prefix Sum**](topics/prefix-sum/) | `96` | [**Two Pointers**](topics/two-pointers/) | `95` |
-| [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` |
-| [**Simulation**](topics/simulation/) | `81` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` |
-| [**Tree**](topics/tree/) | `72` | [**Sliding Window**](topics/sliding-window/) | `68` |
-| [**Counting**](topics/counting/) | `62` | [**Stack**](topics/stack/) | `61` |
-| [**Binary Tree**](topics/binary-tree/) | `59` | [**Graph Theory**](topics/graph/) | `57` |
-| [**Database**](topics/database/) | `50` | [**Linked List**](topics/linked-list/) | `40` |
-| [**Backtracking**](topics/backtracking/) | `37` | [**Union-Find**](topics/union-find/) | `34` |
-| [**Enumeration**](topics/enumeration/) | `32` | [**Recursion**](topics/recursion/) | `28` |
-| [**Design**](topics/design/) | `27` | [**Queue**](topics/queue/) | `22` |
-| [**Ordered Set**](topics/ordered-set/) | `20` | [**Divide and Conquer**](topics/divide-and-conquer/) | `19` |
-| [**Monotonic Stack**](topics/monotonic-stack/) | `18` | [**Segment Tree**](topics/segment-tree/) | `17` |
-| [**Shortest Path**](topics/shortest-path/) | `17` | [**Combinatorics**](topics/combinatorics/) | `16` |
-| [**Trie**](topics/trie/) | `15` | [**Memoization**](topics/memoization/) | `13` |
-| [**Topological Sort**](topics/topological-sort/) | `13` | [**Number Theory**](topics/number-theory/) | `12` |
-| [**Bracket Sequences**](topics/bracket-sequences/) | `10` | [**String Matching**](topics/string-matching/) | `9` |
-| [**Directed Acyclic Graph**](topics/directed-acyclic-graph/) | `8` | [**Monotonic Queue**](topics/monotonic-queue/) | `8` |
-| [**Dijkstra's Algorithm**](topics/dijkstra/) | `8` | [**Geometry**](topics/geometry/) | `8` |
-| [**Binary Search Tree**](topics/binary-search-tree/) | `7` | [**DP on Trees**](topics/dp-on-trees/) | `7` |
-| [**Merge Sort**](topics/merge-sort/) | `6` | [**Quicksort**](topics/quicksort/) | `6` |
-| [**Bitmask**](topics/bitmask/) | `6` | [**Brainteaser**](topics/brainteaser/) | `6` |
-| [**Hash Function**](topics/hash-function/) | `5` | [**Knapsack Problem**](topics/knapsack-problem/) | `5` |
-| [**Game Theory**](topics/game-theory/) | `5` | [**Binary Indexed Tree**](topics/binary-indexed-tree/) | `5` |
-| [**Longest Common Subsequence**](topics/longest-common-subsequence/) | `5` | [**Polygons**](topics/polygons/) | `5` |
-| [**Counting Sort**](topics/counting-sort/) | `5` | [**Doubly-Linked List**](topics/doubly-linked-list/) | `4` |
-| [**Pigeonhole Principle**](topics/pigeonhole-principle/) | `4` | [**Longest Increasing Subsequence**](topics/longest-increasing-subsequence/) | `4` |
-| [**Greatest Common Divisor**](topics/greatest-common-divisor/) | `4` | [**Z Algorithm**](topics/z-algorithm/) | `3` |
-| [**Knuth–Morris–Pratt Algorithm**](topics/knuth-morris-pratt-algorithm/) | `3` | [**Bubble Sort**](topics/bubble-sort/) | `3` |
-| [**Floyd's Cycle Finding Algorithm**](topics/floyds-cycle-finding-algorithm/) | `3` | [**Rolling Hash**](topics/rolling-hash/) | `3` |
-| [**Interactive**](topics/interactive/) | `3` | [**0-1 Knapsack**](topics/0-1-knapsack/) | `3` |
-| [**Minimax**](topics/minimax-algorithm/) | `3` | [**Euclidean Algorithm**](topics/euclidean-algorithm/) | `3` |
-| [**Graph Coloring**](topics/graph-coloring/) | `3` | [**Binary Lifting**](topics/binary-lifting/) | `3` |
-| [**Lowest Common Ancestor**](topics/lowest-common-ancestor/) | `3` | [**Prime Factorization**](topics/prime-factorization/) | `3` |
-| [**Minimum Spanning Tree**](topics/minimum-spanning-tree/) | `3` | [**Fermat's Little Theorem**](topics/fermats-little-theorem/) | `3` |
-| [**Manacher**](topics/manacher/) | `2` | [**Algorithm X**](topics/algorithm-x/) | `2` |
-| [**Brute-Force Search**](topics/brute-force-search/) | `2` | [**Boyer–Moore Majority Vote Algorithm**](topics/boyer-moore-majority-vote-algorithm/) | `2` |
-| [**Complete Knapsack**](topics/complete-knapsack/) | `2` | [**Eulerian Circuit**](topics/eulerian-circuit/) | `2` |
-| [**Eulerian Path**](topics/eulerian-path/) | `2` | [**Semi-Eulerian Graph**](topics/semi-eulerian-graph/) | `2` |
-| [**Bucket Sort**](topics/bucket-sort/) | `2` | [**Zero-Sum Game**](topics/zero-sum-game/) | `2` |
-| [**Data Stream**](topics/data-stream/) | `2` | [**Bidirectional Search**](topics/bidirectional-search/) | `2` |
-| [**Primality Test**](topics/primality-test/) | `2` | [**Bipartite Graph**](topics/bipartite-graph/) | `2` |
-| [**Kosaraju's Algorithm**](topics/kosarajus-algorithm/) | `2` | [**Tarjan's SCC Algorithm**](topics/tarjans-scc-algorithm/) | `2` |
-| [**Probability and Statistics**](topics/probability-and-statistics/) | `2` | [**Ternary Search**](topics/ternary-search/) | `2` |
-| [**0-1 BFS**](topics/0-1-bfs/) | `2` | [**Sieve Theory**](topics/sieve-theory/) | `2` |
-| [**Strongly Connected Component**](topics/strongly-connected-component/) | `2` | [**Prim's Algorithm**](topics/prims-algorithm/) | `2` |
-| [**Kruskal's Algorithm**](topics/kruskals-algorithm/) | `2` | [**Borůvka's Algorithm**](topics/boruvkas-algorithm/) | `2` |
-| [**Tournament Sort**](topics/tournament-sort/) | `1` | [**Boyer–Moore String-Search Algorithm**](topics/boyer-moore-string-search-algorithm/) | `1` |
-| [**Dancing Links**](topics/dancing-links/) | `1` | [**Newton's Method**](topics/newtons-method/) | `1` |
-| [**Quickselect**](topics/quickselect/) | `1` | [**Range Minimum/Maximum Query**](topics/range-minimum-maximum-query/) | `1` |
-| [**Iterator**](topics/iterator/) | `1` | [**Randomized**](topics/randomized/) | `1` |
-| [**Heuristic Search**](topics/heuristic-search/) | `1` | [**A* Search**](topics/a-search/) | `1` |
-| [**Timsort**](topics/timsort/) | `1` | [**Radix Sort**](topics/radix-sort/) | `1` |
-| [**Planar Graph**](topics/planar-graph/) | `1` | [**Triangulation**](topics/triangulation/) | `1` |
-| [**Bellman–Ford Algorithm**](topics/bellman-ford-algorithm/) | `1` | [**Floyd–Warshall Algorithm**](topics/floyd-warshall-algorithm/) | `1` |
-| [**Articulation Point**](topics/articulation-point/) | `1` | [**Flow Network**](topics/flow-network/) | `1` |
-| [**Cartesian Tree**](topics/cartesian-tree/) | `1` | [**K Shortest Path**](topics/k-shortest-path/) | `1` |
-| [**Least Common Multiple**](topics/least-common-multiple/) | `1` | [**Prime Number Sieve**](topics/prime-number-sieve/) | `1` |
-| [**Sort**](topics/sort/) | `1` | [**Sweep Line**](topics/sweep-line/) | `1` |
+| Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
+| :--- | :---: | :---: | :--- | :---: | :---: |
+| [**Array**](topics/array/) | `662` | `13` | [**String**](topics/string/) | `257` | `4` |
+| [**Hash Table**](topics/hash-table/) | `249` | `5` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `5` |
+| [**Sorting**](topics/sorting/) | `180` | `4` | [**Math**](topics/math/) | `174` | `4` |
+| [**Greedy**](topics/greedy/) | `138` | `2` | [**Binary Search**](topics/binary-search/) | `109` | `2` |
+| [**Depth-First Search**](topics/depth-first-search/) | `104` | `1` | [**Matrix**](topics/matrix/) | `103` | `3` |
+| [**Prefix Sum**](topics/prefix-sum/) | `96` | `4` | [**Two Pointers**](topics/two-pointers/) | `95` | `0` |
+| [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `3` |
+| [**Simulation**](topics/simulation/) | `81` | `0` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `0` |
+| [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `1` |
+| [**Counting**](topics/counting/) | `62` | `2` | [**Stack**](topics/stack/) | `61` | `0` |
+| [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `3` |
+| [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
+| [**Backtracking**](topics/backtracking/) | `37` | `0` | [**Union-Find**](topics/union-find/) | `34` | `2` |
+| [**Enumeration**](topics/enumeration/) | `32` | `1` | [**Recursion**](topics/recursion/) | `28` | `0` |
+| [**Design**](topics/design/) | `27` | `0` | [**Queue**](topics/queue/) | `22` | `0` |
+| [**Ordered Set**](topics/ordered-set/) | `20` | `0` | [**Divide and Conquer**](topics/divide-and-conquer/) | `19` | `2` |
+| [**Monotonic Stack**](topics/monotonic-stack/) | `18` | `0` | [**Segment Tree**](topics/segment-tree/) | `17` | `2` |
+| [**Shortest Path**](topics/shortest-path/) | `17` | `2` | [**Combinatorics**](topics/combinatorics/) | `16` | `0` |
+| [**Trie**](topics/trie/) | `15` | `0` | [**Memoization**](topics/memoization/) | `13` | `0` |
+| [**Topological Sort**](topics/topological-sort/) | `13` | `1` | [**Number Theory**](topics/number-theory/) | `12` | `0` |
+| [**Bracket Sequences**](topics/bracket-sequences/) | `10` | `0` | [**String Matching**](topics/string-matching/) | `9` | `0` |
+| [**Directed Acyclic Graph**](topics/directed-acyclic-graph/) | `8` | `0` | [**Monotonic Queue**](topics/monotonic-queue/) | `8` | `0` |
+| [**Dijkstra's Algorithm**](topics/dijkstra/) | `8` | `0` | [**Geometry**](topics/geometry/) | `8` | `0` |
+| [**Binary Search Tree**](topics/binary-search-tree/) | `7` | `0` | [**DP on Trees**](topics/dp-on-trees/) | `7` | `0` |
+| [**Merge Sort**](topics/merge-sort/) | `6` | `2` | [**Quicksort**](topics/quicksort/) | `6` | `0` |
+| [**Bitmask**](topics/bitmask/) | `6` | `0` | [**Brainteaser**](topics/brainteaser/) | `6` | `0` |
+| [**Hash Function**](topics/hash-function/) | `5` | `0` | [**Knapsack Problem**](topics/knapsack-problem/) | `5` | `0` |
+| [**Game Theory**](topics/game-theory/) | `5` | `0` | [**Binary Indexed Tree**](topics/binary-indexed-tree/) | `5` | `0` |
+| [**Longest Common Subsequence**](topics/longest-common-subsequence/) | `5` | `0` | [**Polygons**](topics/polygons/) | `5` | `0` |
+| [**Counting Sort**](topics/counting-sort/) | `5` | `1` | [**Doubly-Linked List**](topics/doubly-linked-list/) | `4` | `0` |
+| [**Pigeonhole Principle**](topics/pigeonhole-principle/) | `4` | `0` | [**Longest Increasing Subsequence**](topics/longest-increasing-subsequence/) | `4` | `0` |
+| [**Greatest Common Divisor**](topics/greatest-common-divisor/) | `4` | `0` | [**Z Algorithm**](topics/z-algorithm/) | `3` | `0` |
+| [**Knuth–Morris–Pratt Algorithm**](topics/knuth-morris-pratt-algorithm/) | `3` | `0` | [**Bubble Sort**](topics/bubble-sort/) | `3` | `0` |
+| [**Floyd's Cycle Finding Algorithm**](topics/floyds-cycle-finding-algorithm/) | `3` | `0` | [**Rolling Hash**](topics/rolling-hash/) | `3` | `0` |
+| [**Interactive**](topics/interactive/) | `3` | `0` | [**0-1 Knapsack**](topics/0-1-knapsack/) | `3` | `0` |
+| [**Minimax**](topics/minimax-algorithm/) | `3` | `0` | [**Euclidean Algorithm**](topics/euclidean-algorithm/) | `3` | `0` |
+| [**Graph Coloring**](topics/graph-coloring/) | `3` | `0` | [**Binary Lifting**](topics/binary-lifting/) | `3` | `0` |
+| [**Lowest Common Ancestor**](topics/lowest-common-ancestor/) | `3` | `0` | [**Prime Factorization**](topics/prime-factorization/) | `3` | `0` |
+| [**Minimum Spanning Tree**](topics/minimum-spanning-tree/) | `3` | `0` | [**Fermat's Little Theorem**](topics/fermats-little-theorem/) | `3` | `0` |
+| [**Manacher**](topics/manacher/) | `2` | `0` | [**Algorithm X**](topics/algorithm-x/) | `2` | `0` |
+| [**Brute-Force Search**](topics/brute-force-search/) | `2` | `0` | [**Boyer–Moore Majority Vote Algorithm**](topics/boyer-moore-majority-vote-algorithm/) | `2` | `0` |
+| [**Complete Knapsack**](topics/complete-knapsack/) | `2` | `0` | [**Eulerian Circuit**](topics/eulerian-circuit/) | `2` | `0` |
+| [**Eulerian Path**](topics/eulerian-path/) | `2` | `0` | [**Semi-Eulerian Graph**](topics/semi-eulerian-graph/) | `2` | `0` |
+| [**Bucket Sort**](topics/bucket-sort/) | `2` | `0` | [**Zero-Sum Game**](topics/zero-sum-game/) | `2` | `0` |
+| [**Data Stream**](topics/data-stream/) | `2` | `0` | [**Bidirectional Search**](topics/bidirectional-search/) | `2` | `0` |
+| [**Primality Test**](topics/primality-test/) | `2` | `0` | [**Bipartite Graph**](topics/bipartite-graph/) | `2` | `0` |
+| [**Kosaraju's Algorithm**](topics/kosarajus-algorithm/) | `2` | `0` | [**Tarjan's SCC Algorithm**](topics/tarjans-scc-algorithm/) | `2` | `0` |
+| [**Probability and Statistics**](topics/probability-and-statistics/) | `2` | `0` | [**Ternary Search**](topics/ternary-search/) | `2` | `0` |
+| [**0-1 BFS**](topics/0-1-bfs/) | `2` | `0` | [**Sieve Theory**](topics/sieve-theory/) | `2` | `0` |
+| [**Strongly Connected Component**](topics/strongly-connected-component/) | `2` | `0` | [**Prim's Algorithm**](topics/prims-algorithm/) | `2` | `0` |
+| [**Kruskal's Algorithm**](topics/kruskals-algorithm/) | `2` | `0` | [**Borůvka's Algorithm**](topics/boruvkas-algorithm/) | `2` | `0` |
+| [**Tournament Sort**](topics/tournament-sort/) | `1` | `0` | [**Boyer–Moore String-Search Algorithm**](topics/boyer-moore-string-search-algorithm/) | `1` | `0` |
+| [**Dancing Links**](topics/dancing-links/) | `1` | `0` | [**Newton's Method**](topics/newtons-method/) | `1` | `0` |
+| [**Quickselect**](topics/quickselect/) | `1` | `0` | [**Range Minimum/Maximum Query**](topics/range-minimum-maximum-query/) | `1` | `0` |
+| [**Iterator**](topics/iterator/) | `1` | `0` | [**Randomized**](topics/randomized/) | `1` | `0` |
+| [**Heuristic Search**](topics/heuristic-search/) | `1` | `0` | [**A* Search**](topics/a-search/) | `1` | `0` |
+| [**Timsort**](topics/timsort/) | `1` | `0` | [**Radix Sort**](topics/radix-sort/) | `1` | `0` |
+| [**Planar Graph**](topics/planar-graph/) | `1` | `0` | [**Triangulation**](topics/triangulation/) | `1` | `0` |
+| [**Bellman–Ford Algorithm**](topics/bellman-ford-algorithm/) | `1` | `0` | [**Floyd–Warshall Algorithm**](topics/floyd-warshall-algorithm/) | `1` | `0` |
+| [**Articulation Point**](topics/articulation-point/) | `1` | `0` | [**Flow Network**](topics/flow-network/) | `1` | `0` |
+| [**Cartesian Tree**](topics/cartesian-tree/) | `1` | `0` | [**K Shortest Path**](topics/k-shortest-path/) | `1` | `0` |
+| [**Least Common Multiple**](topics/least-common-multiple/) | `1` | `0` | [**Prime Number Sieve**](topics/prime-number-sieve/) | `1` | `0` |
+| [**Sort**](topics/sort/) | `1` | `0` | [**Sweep Line**](topics/sweep-line/) | `1` | `0` |
 
 ---
 
