@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the root README.md index from daily_problems/*/metadata.json and topics/."""
+"""Rebuild the root README.md showcase from daily_problems/*/metadata.json and topics/."""
 
 from __future__ import annotations
 
@@ -10,6 +10,12 @@ ROOT = Path(__file__).resolve().parent.parent
 DAILY_DIR = ROOT / "daily_problems"
 TOPICS_DIR = ROOT / "topics"
 README_PATH = ROOT / "README.md"
+
+DIFF_BADGE = {
+    "Easy": "🟢 Easy",
+    "Medium": "🟡 Medium",
+    "Hard": "🔴 Hard",
+}
 
 
 def topic_title(slug: str) -> str:
@@ -38,20 +44,84 @@ def collect_topics() -> list[tuple[str, int]]:
     return items
 
 
+def build_topics_grid(topics: list[tuple[str, int]], cols: int = 3) -> list[str]:
+    header = "| " + " | ".join(["Topic (Count)"] * cols) + " |"
+    sep = "| " + " | ".join([":---"] * cols) + " |"
+    rows = [header, sep]
+    cells = [
+        f"[**{topic_title(slug)}**](topics/{slug}/) `{count}`"
+        for slug, count in topics
+    ]
+    for i in range(0, len(cells), cols):
+        chunk = cells[i : i + cols]
+        while len(chunk) < cols:
+            chunk.append("")
+        rows.append("| " + " | ".join(chunk) + " |")
+    return rows
+
+
 def build_readme(entries: list[dict], topics: list[tuple[str, int]]) -> str:
+    total = len(entries)
+    easy = sum(1 for e in entries if e.get("difficulty") == "Easy")
+    medium = sum(1 for e in entries if e.get("difficulty") == "Medium")
+    hard = sum(1 for e in entries if e.get("difficulty") == "Hard")
+    topic_count = len(topics)
+
     lines = [
-        "# LeetCode Problem of the Day (POTD)",
+        '<p align="center">',
+        '  <img src="assets/banner_3d.svg" alt="LeetCode POTD — Daily Challenges, 3+ Python Approaches, 3D Visual Explanations" width="100%" />',
+        "</p>",
         "",
-        "Automated archive of daily LeetCode challenges organized in **two places**:",
+        '<p align="center">',
+        f'  <img src="https://img.shields.io/badge/POTD_Archived-{total}-0ea5e9?style=for-the-badge" alt="Total Archived" />',
+        f'  <img src="https://img.shields.io/badge/Easy-{easy}-10b981?style=for-the-badge" alt="Easy" />',
+        f'  <img src="https://img.shields.io/badge/Medium-{medium}-f59e0b?style=for-the-badge" alt="Medium" />',
+        f'  <img src="https://img.shields.io/badge/Hard-{hard}-ef4444?style=for-the-badge" alt="Hard" />',
+        f'  <img src="https://img.shields.io/badge/Topics-{topic_count}-8b5cf6?style=for-the-badge" alt="Topics" />',
+        '  <img src="https://img.shields.io/badge/Python-3.9+-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" />',
+        "</p>",
         "",
-        "1. **By Date:** `daily_problems/YYYY-MM-DD/`",
-        "2. **By Topic / Data Structure:** `topics/<topic-slug>/<id>-<title-slug>/`",
+        '<p align="center">',
+        '  <a href="https://leetcode.com/u/aps4934g/"><img src="https://img.shields.io/badge/LeetCode-aps4934g-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile" /></a>',
+        '  <a href="https://github.com/aps4934"><img src="https://img.shields.io/badge/GitHub-aps4934-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" /></a>',
+        '  <a href="https://portfolio-3hns.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>',
+        '  <a href="https://github.com/aps4934/potd/commits/main"><img src="https://img.shields.io/github/last-commit/aps4934/potd?style=flat-square&color=10b981" alt="Last Commit" /></a>',
+        "</p>",
         "",
-        "Each problem includes:",
-        "- A **detailed explanation** (`README.md`) covering problem statement, intuition, step-by-step walkthrough, dry run, edge cases, and complexity comparison.",
-        "- At least **3 distinct Python approaches** (`solution.py`) progressing from baseline/brute-force to optimal, with runnable local tests.",
+        "---",
         "",
-        f"**Total Daily Problems Archived:** {len(entries)}",
+        "## About This Repository",
+        "",
+        "**`potd`** is an automated, visual-first archive of **LeetCode Problems of the Day (POTD)** designed for deep understanding, fast revision, and interview preparation.",
+        "",
+        "Every single daily challenge is stored in **two places** automatically:",
+        "",
+        "| Feature | Details |",
+        "| :--- | :--- |",
+        "| **Date Archive** | Chronological log under [`daily_problems/YYYY-MM-DD/`](daily_problems/) with `metadata.json`, `README.md`, `solution.py`, and `assets/` |",
+        "| **Topic Archive** | Mirrored into every matching data structure & algorithm folder under [`topics/`](topics/) (`<topic-slug>/<id>-<title-slug>/`) |",
+        "| **Minimum 3 Approaches** | Each `solution.py` progresses from **Brute Force / Baseline → Better / Memoized → Optimal** with complexity docstrings and runnable tests |",
+        "| **Visual Explanations** | Rich `README.md` guides with **3D renders / isometric SVGs**, **Mermaid flowcharts**, dry-run trace tables, callouts, and edge-case proofs |",
+        "| **Daily Automation** | Syncs automatically every morning at **6:00 AM IST** (right after LeetCode resets at 5:30 AM IST) |",
+        "",
+        "### Daily Sync Pipeline",
+        "",
+        "```mermaid",
+        "flowchart LR",
+        '    A["LeetCode GraphQL"] --> B["fetch_potd.py"]',
+        '    B --> C["3+ Python Solutions\\n+ Unit Tests"]',
+        '    C --> D["3D / SVG Visuals\\n+ Mermaid README"]',
+        '    D --> E["Dual Storage\\nDate + Topic Folders"]',
+        '    E --> F["update_readme.py\\n+ Push to GitHub"]',
+        "```",
+        "",
+        "---",
+        "",
+        "## Progress Snapshot",
+        "",
+        "| Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Topics Tracked |",
+        "| :---: | :---: | :---: | :---: | :---: |",
+        f"| **{total}** | **{easy}** | **{medium}** | **{hard}** | **{topic_count}** |",
         "",
         "---",
         "",
@@ -61,8 +131,8 @@ def build_readme(entries: list[dict], topics: list[tuple[str, int]]) -> str:
 
     if entries:
         lines.extend([
-            "| Date | # | Problem | Difficulty | Topics | Daily | Topic Folder(s) |",
-            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| Date | # | Problem | Difficulty | Topics | By Date | By Topic |",
+            "| :---: | :---: | :--- | :---: | :--- | :---: | :--- |",
         ])
         for e in entries:
             date = e["date"]
@@ -70,14 +140,14 @@ def build_readme(entries: list[dict], topics: list[tuple[str, int]]) -> str:
             title = e["title"]
             slug = e["title_slug"]
             url = e["url"]
-            diff = e["difficulty"]
+            diff = DIFF_BADGE.get(e["difficulty"], e["difficulty"])
             topic_names = ", ".join(t["name"] for t in e.get("topics", []))
             topic_links = ", ".join(
-                f"[{t['slug']}](topics/{t['slug']}/{qid}-{slug}/)"
+                f"[`{t['slug']}`](topics/{t['slug']}/{qid}-{slug}/)"
                 for t in e.get("topics", [])
             )
             lines.append(
-                f"| {date} | {qid} | [{title}]({url}) | {diff} | {topic_names} | [Solution](daily_problems/{date}/) | {topic_links} |"
+                f"| `{date}` | **{qid}** | [{title}]({url}) | {diff} | {topic_names} | [Open](daily_problems/{date}/) | {topic_links} |"
             )
     else:
         lines.append("_No problems archived yet._")
@@ -86,37 +156,68 @@ def build_readme(entries: list[dict], topics: list[tuple[str, int]]) -> str:
         "",
         "---",
         "",
-        "## Topics / Data Structures Index",
+        "## Topics & Data Structures Index",
         "",
-        "| Topic | Problems | Folder |",
-        "| --- | --- | --- |",
+        f"Browse all **{topic_count}** topic folders (new tags are created automatically whenever LeetCode introduces them):",
+        "",
     ])
-    for slug, count in topics:
-        lines.append(f"| {topic_title(slug)} | {count} | [`topics/{slug}/`](topics/{slug}/) |")
+    lines.extend(build_topics_grid(topics, cols=3))
 
     lines.extend([
         "",
         "---",
         "",
-        "## Repository Structure",
+        "## Creator",
+        "",
+        "<table>",
+        "  <tr>",
+        '    <td width="110" align="center">',
+        '      <img src="https://github.com/aps4934.png?size=100" width="90" height="90" alt="Aditya Pratap Singh" />',
+        "    </td>",
+        "    <td>",
+        "      <strong>Aditya Pratap Singh</strong> &nbsp;•&nbsp; 📍 Kanpur<br/>",
+        "      Building consistent daily problem-solving habits with clean multi-approach solutions and visual DSA notes.<br/><br/>",
+        '      <a href="https://leetcode.com/u/aps4934g/"><img src="https://img.shields.io/badge/LeetCode-aps4934g-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>&nbsp;',
+        '      <a href="https://github.com/aps4934"><img src="https://img.shields.io/badge/GitHub-@aps4934-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;',
+        '      <a href="https://portfolio-3hns.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Live-0ea5e9?style=for-the-badge" alt="Portfolio" /></a>',
+        "    </td>",
+        "  </tr>",
+        "</table>",
+        "",
+        "---",
+        "",
+        "<details>",
+        "<summary><b>Repository Structure (click to expand)</b></summary>",
         "",
         "```text",
         "potd/",
+        "├── assets/",
+        "│   └── banner_3d.svg          # 3D-styled vector hero banner",
         "├── daily_problems/",
         "│   └── YYYY-MM-DD/",
-        "│       ├── metadata.json",
-        "│       ├── README.md          # Detailed explanation & dry run",
-        "│       └── solution.py        # 3+ approaches + local tests",
+        "│       ├── assets/            # 3D renders / isometric SVGs",
+        "│       ├── metadata.json      # Problem metadata used to rebuild this index",
+        "│       ├── README.md          # Visual explanation, Mermaid diagrams & dry run",
+        "│       └── solution.py        # 3+ approaches + runnable unit tests",
         "├── topics/",
         "│   └── <topic-slug>/",
         "│       └── <id>-<title-slug>/",
-        "│           ├── README.md      # Detailed explanation & dry run",
-        "│           └── solution.py    # 3+ approaches + local tests",
+        "│           ├── assets/        # Mirrored visuals (self-contained)",
+        "│           ├── README.md      # Visual explanation + cross-links",
+        "│           └── solution.py    # 3+ approaches + runnable unit tests",
         "├── scripts/",
         "│   ├── fetch_potd.py          # Fetches daily challenge via LeetCode GraphQL",
-        "│   └── update_readme.py       # Rebuilds this root index",
+        "│   └── update_readme.py       # Rebuilds this showcase README automatically",
         "└── README.md",
         "```",
+        "",
+        "</details>",
+        "",
+        "---",
+        "",
+        '<p align="center">',
+        '  <sub>Personal learning & revision archive • Problems belong to <a href="https://leetcode.com">LeetCode</a> • Updated automatically via daily workflow</sub>',
+        "</p>",
         "",
     ])
     return "\n".join(lines)
