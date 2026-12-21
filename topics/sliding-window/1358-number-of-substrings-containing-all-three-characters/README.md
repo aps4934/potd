@@ -16,9 +16,13 @@
   - [`topics/string/1358-number-of-substrings-containing-all-three-characters/`](../../string/1358-number-of-substrings-containing-all-three-characters/)
   - [`topics/sliding-window/1358-number-of-substrings-containing-all-three-characters/`](../../sliding-window/1358-number-of-substrings-containing-all-three-characters/)
 
+<p align="center">
+  <img src="assets/lc1358_3d.svg" alt="3D visual solution for #1358 Number of Substrings Containing All Three Characters" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count substrings of `'a'..'c'` containing at least one `'a'`, one `'b'`, and one `'c'` using `O(n)` sliding window or last-seen index tracking.
 

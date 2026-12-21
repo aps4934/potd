@@ -15,9 +15,13 @@
   - [`topics/dynamic-programming/3699-number-of-zigzag-arrays-i/`](../../dynamic-programming/3699-number-of-zigzag-arrays-i/)
   - [`topics/prefix-sum/3699-number-of-zigzag-arrays-i/`](../../prefix-sum/3699-number-of-zigzag-arrays-i/)
 
+<p align="center">
+  <img src="assets/lc3699_3d.svg" alt="3D visual solution for #3699 Number of ZigZag Arrays I" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count length-`n` ZigZag arrays in `[l, r]` (`m = r - l + 1`) using prefix-sum DP in **`O(n · m)`** time and **`O(m)`** space.
 

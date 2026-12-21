@@ -16,9 +16,13 @@
   - [`topics/dynamic-programming/1301-number-of-paths-with-max-score/`](../../dynamic-programming/1301-number-of-paths-with-max-score/)
   - [`topics/matrix/1301-number-of-paths-with-max-score/`](../../matrix/1301-number-of-paths-with-max-score/)
 
+<p align="center">
+  <img src="assets/lc1301_3d.svg" alt="3D visual solution for #1301 Number of Paths with Max Score" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 From bottom-right `'S'` to top-left `'E'` moving up, left, or up-left, find `[maxScore, numberOfMaxPaths mod 10^9+7]`.
 

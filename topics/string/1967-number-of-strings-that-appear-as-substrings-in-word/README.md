@@ -15,9 +15,13 @@
   - [`topics/array/1967-number-of-strings-that-appear-as-substrings-in-word/`](../../array/1967-number-of-strings-that-appear-as-substrings-in-word/)
   - [`topics/string/1967-number-of-strings-that-appear-as-substrings-in-word/`](../../string/1967-number-of-strings-that-appear-as-substrings-in-word/)
 
+<p align="center">
+  <img src="assets/lc1967_3d.svg" alt="3D visual solution for #1967 Number of Strings That Appear as Substrings in Word" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count how many strings in `patterns` occur as a contiguous substring inside `word`.
 

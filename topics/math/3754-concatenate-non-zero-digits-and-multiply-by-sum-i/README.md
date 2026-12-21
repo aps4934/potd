@@ -14,9 +14,13 @@
 - **Topic Folder(s):**
   - [`topics/math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/`](../../math/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/)
 
+<p align="center">
+  <img src="assets/lc3754_3d.svg" alt="3D visual solution for #3754 Concatenate Non-Zero Digits and Multiply by Sum I" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Extract all non-zero digits of `n` in original order to form `x`, sum its digits into `s`, and return `x * s`.
 

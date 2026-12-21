@@ -82,8 +82,39 @@ class Solution:
         return ans
 
     def findMaxPathScore(self, edges: List[List[int]], online: List[bool], k: int) -> int:
-        """Approach 3: Optimal alias — Binary Search on sorted weights + Topological DAG DP."""
-        return self.findMaxPathScore_topo(edges, online, k)
+        """Approach 3: Descending edge-threshold Binary Search + Top-Down Memoized DAG DFS. Time O((V+E) log W), Space O(V+E)."""
+        from functools import lru_cache
+        n = len(online)
+        adj = [[] for _ in range(n)]
+        costs = sorted({w for u, v, w in edges if online[u] and online[v]})
+        for u, v, w in edges:
+            if online[u] and online[v]:
+                adj[u].append((v, w))
+
+        def ok(thr: int) -> bool:
+            @lru_cache(None)
+            def dfs(u: int) -> int:
+                if u == n - 1:
+                    return 0
+                best = k + 1
+                for v, w in adj[u]:
+                    if w >= thr:
+                        sub = w + dfs(v)
+                        if sub < best:
+                            best = sub
+                return best
+
+            return dfs(0) <= k
+
+        lo, hi, ans = 0, len(costs) - 1, -1
+        while lo <= hi:
+            mid = (lo + hi) // 2
+            if ok(costs[mid]):
+                ans = costs[mid]
+                lo = mid + 1
+            else:
+                hi = mid - 1
+        return ans
 
 
 if __name__ == "__main__":

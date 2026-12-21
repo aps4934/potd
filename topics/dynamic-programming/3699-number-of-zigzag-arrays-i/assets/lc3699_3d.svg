@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d1a"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#172036"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="420" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <rect width="1100" height="420" rx="18" fill="url(#gl)"/>
+  <text x="550" y="50" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="25" font-weight="700">#3699 · Number of ZigZag Arrays I</text>
+  <text x="550" y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">3D ZigZag Alternating Wave</text>
+  <polyline points="295,250 420,150 545,215 670,120 795,260" fill="none" stroke="#34d399" stroke-width="4"/><polygon points="255,274 269,260 345,260 331,274" fill="#38bdf8" opacity="0.93"/><polygon points="331,274 345,260 345,296 331,310" fill="#0c4a6e" opacity="0.95"/><rect x="255" y="274" width="76" height="36" fill="#0284c7" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.1"/><text x="293.0" y="298.0" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="17" font-weight="700">1</text><polygon points="380,202 394,188 470,188 456,202" fill="#a78bfa" opacity="0.93"/><polygon points="456,202 470,188 470,296 456,310" fill="#3b0764" opacity="0.95"/><rect x="380" y="202" width="76" height="108" fill="#6d28d9" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.1"/><text x="418.0" y="262.0" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="17" font-weight="700">3</text><polygon points="505,238 519,224 595,224 581,238" fill="#38bdf8" opacity="0.93"/><polygon points="581,238 595,224 595,296 581,310" fill="#0c4a6e" opacity="0.95"/><rect x="505" y="238" width="76" height="72" fill="#0284c7" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.1"/><text x="543.0" y="280.0" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="17" font-weight="700">2</text><polygon points="630,166 644,152 720,152 706,166" fill="#a78bfa" opacity="0.93"/><polygon points="706,166 720,152 720,296 706,310" fill="#3b0764" opacity="0.95"/><rect x="630" y="166" width="76" height="144" fill="#6d28d9" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.1"/><text x="668.0" y="244.0" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="17" font-weight="700">4</text><polygon points="755,274 769,260 845,260 831,274" fill="#38bdf8" opacity="0.93"/><polygon points="831,274 845,260 845,296 831,310" fill="#0c4a6e" opacity="0.95"/><rect x="755" y="274" width="76" height="36" fill="#0284c7" stroke="#f8fafc" stroke-opacity="0.22" stroke-width="1.1"/><text x="793.0" y="298.0" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="17" font-weight="700">1</text><text x="550" y="362" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="15.5">Symmetry Prefix-Sum DP  →  O(n · m)</text>
+  <text x="550" y="396" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="12">3D Visual Solution • @aps4934g • Python 3 (3 approaches) + C11</text>
+</svg>

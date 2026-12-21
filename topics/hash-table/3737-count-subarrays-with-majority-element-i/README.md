@@ -20,9 +20,13 @@
   - [`topics/counting/3737-count-subarrays-with-majority-element-i/`](../../counting/3737-count-subarrays-with-majority-element-i/)
   - [`topics/prefix-sum/3737-count-subarrays-with-majority-element-i/`](../../prefix-sum/3737-count-subarrays-with-majority-element-i/)
 
+<p align="center">
+  <img src="assets/lc3737_3d.svg" alt="3D visual solution for #3737 Count Subarrays With Majority Element I" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count subarrays where `target` appears strictly more than half the time (same core as #3739 — optimized from `O(n^2)` down to `O(n)`!).
 

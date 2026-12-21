@@ -19,9 +19,13 @@
   - [`topics/merge-sort/3739-count-subarrays-with-majority-element-ii/`](../../merge-sort/3739-count-subarrays-with-majority-element-ii/)
   - [`topics/prefix-sum/3739-count-subarrays-with-majority-element-ii/`](../../prefix-sum/3739-count-subarrays-with-majority-element-ii/)
 
+<p align="center">
+  <img src="assets/lc3739_3d.svg" alt="3D visual solution for #3739 Count Subarrays With Majority Element II" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Transform `nums[i]` to `+1` if equal to `target` else `-1`. A subarray `[l..r]` is valid iff `pref[l] < pref[r+1]` — solved in **O(n)** by tracking `less_than` as `pref` shifts by `±1`!
 

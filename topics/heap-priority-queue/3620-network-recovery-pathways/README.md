@@ -20,9 +20,13 @@
   - [`topics/heap-priority-queue/3620-network-recovery-pathways/`](../../heap-priority-queue/3620-network-recovery-pathways/)
   - [`topics/shortest-path/3620-network-recovery-pathways/`](../../shortest-path/3620-network-recovery-pathways/)
 
+<p align="center">
+  <img src="assets/lc3620_3d.svg" alt="3D visual solution for #3620 Network Recovery Pathways" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 In a DAG where some nodes may be offline, find the maximum possible minimum-edge cost on a path from `0` to `n-1` with total cost `<= k`.
 

@@ -14,9 +14,13 @@
 - **Topic Folder(s):**
   - [`topics/math/1344-angle-between-hands-of-a-clock/`](../../math/1344-angle-between-hands-of-a-clock/)
 
+<p align="center">
+  <img src="assets/lc1344_3d.svg" alt="3D visual solution for #1344 Angle Between Hands of a Clock" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Compute minute hand angle `6 * minutes` and hour hand angle `30 * (hour % 12) + 0.5 * minutes`, then return `min(diff, 360 - diff)`.
 

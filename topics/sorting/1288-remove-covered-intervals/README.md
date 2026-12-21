@@ -15,9 +15,13 @@
   - [`topics/array/1288-remove-covered-intervals/`](../../array/1288-remove-covered-intervals/)
   - [`topics/sorting/1288-remove-covered-intervals/`](../../sorting/1288-remove-covered-intervals/)
 
+<p align="center">
+  <img src="assets/lc1288_3d.svg" alt="3D visual solution for #1288 Remove Covered Intervals" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count how many intervals remain after removing every interval `[a, b]` covered by another `[c, d]` (`c <= a` and `b <= d`).
 

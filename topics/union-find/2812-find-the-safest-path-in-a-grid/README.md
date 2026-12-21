@@ -19,9 +19,13 @@
   - [`topics/heap-priority-queue/2812-find-the-safest-path-in-a-grid/`](../../heap-priority-queue/2812-find-the-safest-path-in-a-grid/)
   - [`topics/matrix/2812-find-the-safest-path-in-a-grid/`](../../matrix/2812-find-the-safest-path-in-a-grid/)
 
+<p align="center">
+  <img src="assets/lc2812_3d.svg" alt="3D visual solution for #2812 Find the Safest Path in a Grid" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Compute each cell's Manhattan distance to the nearest thief via multi-source BFS, then maximize the minimum distance along a path from `(0, 0)` to `(n-1, n-1)`.
 

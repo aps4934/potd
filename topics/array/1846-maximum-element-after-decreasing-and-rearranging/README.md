@@ -16,9 +16,13 @@
   - [`topics/greedy/1846-maximum-element-after-decreasing-and-rearranging/`](../../greedy/1846-maximum-element-after-decreasing-and-rearranging/)
   - [`topics/sorting/1846-maximum-element-after-decreasing-and-rearranging/`](../../sorting/1846-maximum-element-after-decreasing-and-rearranging/)
 
+<p align="center">
+  <img src="assets/lc1846_3d.svg" alt="3D visual solution for #1846 Maximum Element After Decreasing and Rearranging" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Rearrange and only decrease elements so `arr[0] == 1` and `|arr[i] - arr[i-1]| <= 1`, maximizing `max(arr)`. Optimal counting sort achieves **`O(n)`**!
 

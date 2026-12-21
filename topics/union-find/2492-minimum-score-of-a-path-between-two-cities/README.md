@@ -17,9 +17,13 @@
   - [`topics/union-find/2492-minimum-score-of-a-path-between-two-cities/`](../../union-find/2492-minimum-score-of-a-path-between-two-cities/)
   - [`topics/graph/2492-minimum-score-of-a-path-between-two-cities/`](../../graph/2492-minimum-score-of-a-path-between-two-cities/)
 
+<p align="center">
+  <img src="assets/lc2492_3d.svg" alt="3D visual solution for #2492 Minimum Score of a Path Between Two Cities" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Because walks may revisit nodes/edges, the minimum score on any path from city `1` to city `n` is simply the minimum edge weight inside city `1`'s connected component.
 

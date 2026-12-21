@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d1a"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#172036"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="420" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <rect width="1100" height="420" rx="18" fill="url(#gl)"/>
+  <text x="550" y="50" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="25" font-weight="700">#2492 · Minimum Score of a Path Between Two Cities</text>
+  <text x="550" y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">3D Component Min-Edge (DSU / BFS / DFS)</text>
+  <g stroke="#fbbf24" stroke-width="2.5"><line x1="240" y1="220" x2="480" y2="145"/><line x1="240" y1="220" x2="480" y2="295"/><line x1="480" y1="145" x2="760" y2="220"/><line x1="480" y1="145" x2="480" y2="295" stroke="#34d399" stroke-width="4"/></g><circle cx="240" cy="225" r="28" fill="#020617" opacity="0.5"/><circle cx="240" cy="220" r="28" fill="#0284c7" stroke="#f8fafc" stroke-width="2"/><text x="240" y="226" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18" font-weight="700">1</text><circle cx="480" cy="150" r="28" fill="#020617" opacity="0.5"/><circle cx="480" cy="145" r="28" fill="#d97706" stroke="#f8fafc" stroke-width="2"/><text x="480" y="151" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18" font-weight="700">2</text><circle cx="480" cy="300" r="28" fill="#020617" opacity="0.5"/><circle cx="480" cy="295" r="28" fill="#059669" stroke="#f8fafc" stroke-width="2"/><text x="480" y="301" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18" font-weight="700">4</text><circle cx="760" cy="225" r="28" fill="#020617" opacity="0.5"/><circle cx="760" cy="220" r="28" fill="#6d28d9" stroke="#f8fafc" stroke-width="2"/><text x="760" y="226" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18" font-weight="700">3</text><text x="502" y="226" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="16" font-weight="700">min=5 ✓</text><text x="550" y="362" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="15">Revisits allowed → Minimum edge anywhere in city 1’s connected component!</text>
+  <text x="550" y="396" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="12">3D Visual Solution • @aps4934g • Python 3 (3 approaches) + C11</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d1a"/><stop offset="55%" stop-color="#0f172a"/><stop offset="100%" stop-color="#172036"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="420" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <rect width="1100" height="420" rx="18" fill="url(#gl)"/>
+  <text x="550" y="50" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="25" font-weight="700">#1288 · Remove Covered Intervals</text>
+  <text x="550" y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">3D Sweep-Line Coverage Check</text>
+  <rect x="170" y="135" width="600" height="44" rx="10" fill="#059669" stroke="#6ee7b7" stroke-width="2"/><text x="470" y="163" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="16" font-weight="700">[2, 8]  ✓ KEPT (maxEnd = 8)</text><rect x="170" y="200" width="320" height="44" rx="10" fill="#475569" fill-opacity="0.6" stroke="#94a3b8" stroke-dasharray="6 4"/><text x="330" y="228" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="15">[3, 6]  ✗ COVERED (6 ≤ 8)</text><rect x="170" y="265" width="760" height="44" rx="10" fill="#0284c7" stroke="#7dd3fc" stroke-width="2"/><text x="550" y="293" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="16" font-weight="700">[1, 4] vs [3, 6] vs [2, 8] → Sort start ASC, end DESC</text>
+  <text x="550" y="396" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="12">3D Visual Solution • @aps4934g • Python 3 (3 approaches) + C11</text>
+</svg>

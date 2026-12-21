@@ -17,9 +17,13 @@
   - [`topics/sorting/1833-maximum-ice-cream-bars/`](../../sorting/1833-maximum-ice-cream-bars/)
   - [`topics/counting-sort/1833-maximum-ice-cream-bars/`](../../counting-sort/1833-maximum-ice-cream-bars/)
 
+<p align="center">
+  <img src="assets/lc1833_3d.svg" alt="3D visual solution for #1833 Maximum Ice Cream Bars" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Always buy the cheapest ice cream bars first (greedy exchange argument). Counting sort achieves **`O(n + M)`**!
 

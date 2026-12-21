@@ -15,9 +15,13 @@
   - [`topics/math/3700-number-of-zigzag-arrays-ii/`](../../math/3700-number-of-zigzag-arrays-ii/)
   - [`topics/dynamic-programming/3700-number-of-zigzag-arrays-ii/`](../../dynamic-programming/3700-number-of-zigzag-arrays-ii/)
 
+<p align="center">
+  <img src="assets/lc3700_3d.svg" alt="3D visual solution for #3700 Number of ZigZag Arrays II" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count length-`n` arrays in `[l, r]` with no equal neighbors and no 3-term monotonic triple. By symmetry, `up_next[v] = sum(up[j] for v + j >= m)` — solved via **matrix exponentiation** in `O(m^3 log n)`!
 

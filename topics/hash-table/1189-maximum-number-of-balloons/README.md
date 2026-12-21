@@ -16,9 +16,13 @@
   - [`topics/string/1189-maximum-number-of-balloons/`](../../string/1189-maximum-number-of-balloons/)
   - [`topics/counting/1189-maximum-number-of-balloons/`](../../counting/1189-maximum-number-of-balloons/)
 
+<p align="center">
+  <img src="assets/lc1189_3d.svg" alt="3D visual solution for #1189 Maximum Number of Balloons" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Count frequencies of `b, a, l, o, n` in `text` and return `min(cnt['b'], cnt['a'], cnt['l']//2, cnt['o']//2, cnt['n'])`.
 

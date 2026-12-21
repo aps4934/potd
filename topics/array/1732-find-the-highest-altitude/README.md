@@ -15,9 +15,13 @@
   - [`topics/array/1732-find-the-highest-altitude/`](../../array/1732-find-the-highest-altitude/)
   - [`topics/prefix-sum/1732-find-the-highest-altitude/`](../../prefix-sum/1732-find-the-highest-altitude/)
 
+<p align="center">
+  <img src="assets/lc1732_3d.svg" alt="3D visual solution for #1732 Find the Highest Altitude" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Starting from altitude `0`, accumulate `gain[i]` step by step and return the maximum prefix sum reached.
 

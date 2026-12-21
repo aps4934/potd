@@ -16,9 +16,13 @@
   - [`topics/math/1840-maximum-building-height/`](../../math/1840-maximum-building-height/)
   - [`topics/sorting/1840-maximum-building-height/`](../../sorting/1840-maximum-building-height/)
 
+<p align="center">
+  <img src="assets/lc1840_3d.svg" alt="3D visual solution for #1840 Maximum Building Height" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Propagate slope-1 height constraints left-to-right and right-to-left across sorted restrictions, then compute the peak between each adjacent pair: `max(h1, h2) + (gap - |h1 - h2|) // 2`.
 

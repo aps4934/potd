@@ -19,9 +19,13 @@
   - [`topics/matrix/3286-find-a-safe-walk-through-a-grid/`](../../matrix/3286-find-a-safe-walk-through-a-grid/)
   - [`topics/shortest-path/3286-find-a-safe-walk-through-a-grid/`](../../shortest-path/3286-find-a-safe-walk-through-a-grid/)
 
+<p align="center">
+  <img src="assets/lc3286_3d.svg" alt="3D visual solution for #3286 Find a Safe Walk Through a Grid" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Find the minimum-damage path from `(0, 0)` to `(m-1, n-1)` in a `0/1` grid using **0-1 BFS** and check `minDamage < health`.
 

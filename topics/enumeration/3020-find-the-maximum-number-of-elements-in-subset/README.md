@@ -16,9 +16,13 @@
   - [`topics/hash-table/3020-find-the-maximum-number-of-elements-in-subset/`](../../hash-table/3020-find-the-maximum-number-of-elements-in-subset/)
   - [`topics/enumeration/3020-find-the-maximum-number-of-elements-in-subset/`](../../enumeration/3020-find-the-maximum-number-of-elements-in-subset/)
 
+<p align="center">
+  <img src="assets/lc3020_3d.svg" alt="3D visual solution for #3020 Find the Maximum Number of Elements in Subset" width="100%" />
+</p>
+
 ---
 
-## Core Idea
+## 3D Visual Solution & Core Idea
 
 Find the largest subset forming `[x, x^2, x^4, ..., x^k, ..., x^2, x]`. Special case `x == 1` takes the largest odd count of `1`s!
 
