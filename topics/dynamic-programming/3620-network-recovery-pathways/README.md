@@ -1,34 +1,53 @@
 # 3620. Network Recovery Pathways
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-2026--07--03-0ea5e9?style=for-the-badge" alt="Date" />
+  <img src="https://img.shields.io/badge/Problem-%233620-0ea5e9?style=for-the-badge" alt="ID" />
   <img src="https://img.shields.io/badge/Difficulty-Hard-ef4444?style=for-the-badge" alt="Difficulty" />
   <img src="https://img.shields.io/badge/Language-Python_3-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3" />
-  <img src="https://img.shields.io/badge/Solutions-3_Approaches-10b981?style=for-the-badge" alt="3 Approaches" />
+  <img src="https://img.shields.io/badge/Solutions-3_Unique-10b981?style=for-the-badge" alt="3 Unique Solutions" />
 </p>
-
-- **LeetCode:** [Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/)
-- **Topics:** Array, Binary Search, Dynamic Programming, Graph, Topological Sort, Heap (Priority Queue), Shortest Path
-- **Code:** [`solution.py`](solution.py) (3 distinct tested Python approaches)
-- **C11 + Pseudocode:** [Companion notes in `aps4934/dsa`](https://github.com/aps4934/dsa)
-- **Topic Folder(s):**
-  - [`topics/array/3620-network-recovery-pathways/`](../../array/3620-network-recovery-pathways/)
-  - [`topics/binary-search/3620-network-recovery-pathways/`](../../binary-search/3620-network-recovery-pathways/)
-  - [`topics/dynamic-programming/3620-network-recovery-pathways/`](../../dynamic-programming/3620-network-recovery-pathways/)
-  - [`topics/graph/3620-network-recovery-pathways/`](../../graph/3620-network-recovery-pathways/)
-  - [`topics/topological-sort/3620-network-recovery-pathways/`](../../topological-sort/3620-network-recovery-pathways/)
-  - [`topics/heap-priority-queue/3620-network-recovery-pathways/`](../../heap-priority-queue/3620-network-recovery-pathways/)
-  - [`topics/shortest-path/3620-network-recovery-pathways/`](../../shortest-path/3620-network-recovery-pathways/)
 
 <p align="center">
   <img src="assets/lc3620_3d.svg" alt="3D visual solution for #3620 Network Recovery Pathways" width="100%" />
 </p>
 
+- **LeetCode Link:** [Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/)
+- **Topics:** Array, Binary Search, Dynamic Programming, Graph, Topological Sort, Heap (Priority Queue), Shortest Path
+- **Code:** [`solution.py`](solution.py) (3 unique, verified Python approaches)
+- **C11 Companion:** [See `aps4934/dsa`](https://github.com/aps4934/dsa)
+
 ---
 
-## 3D Visual Solution & Core Idea
+## Detailed Explanation
 
-In a DAG where some nodes may be offline, find the maximum possible minimum-edge cost on a path from `0` to `n-1` with total cost `<= k`.
+### Key Insight
+> [!IMPORTANT]
+> Monotonicity of minimum-edge threshold lets us Binary Search `minEdge` and check feasibility with DAG DP in `O(V + E)`!
+
+### How the Optimal Approach Works
+Keep only edges where both endpoints are `online` and `w >= thr`. Compute minimum total cost `0 → n-1` via Kahn's Topological DP (or Dijkstra / Memoized DFS) and check `dist[n-1] <= k`.
+
+### Walkthrough Flowchart
+
+```mermaid
+flowchart LR
+    A["Input &amp; Edge Checks"] --> B["Core Pattern / State"]
+    B --> C["Update Optimal Answer"]
+    C --> D["Return Result"]
+```
+
+---
+
+## 3 Unique Approaches (`solution.py`)
+
+### Approach 1 — `findMaxPathScore_dijkstra()`
+- Approach 1: Binary search + Dijkstra on edges >= mid. Time O((V+E) log V log W), Space O(V+E).
+
+### Approach 2 — `findMaxPathScore_topo()`
+- Approach 2: Binary search + DAG DP in topological order. Time O((V+E) log W), Space O(V+E).
+
+### Approach 3 — `findMaxPathScore()` ⭐ Optimal
+- Approach 3: Descending edge-threshold Binary Search + Top-Down Memoized DAG DFS. Time O((V+E) log W), Space O(V+E).
 
 ---
 
@@ -46,6 +65,19 @@ FUNCTION findMaxPathScore(edges, online, k):
 
 ---
 
+## Dry Run Example
+
+> [!TIP]
+> `edges=[[0,1,5],[1,3,10],[0,2,3],[2,3,4]], k=10` → path `0→2→3` costs `7 ≤ 10`, min edge `3` → `3`.
+
+---
+
+## Edge Cases & Pitfalls
+
+Offline intermediate nodes must be excluded; return `-1` if no feasible path exists.
+
+---
+
 ## Complexity Comparison
 
 | Approach | Time | Space |
@@ -60,5 +92,3 @@ FUNCTION findMaxPathScore(edges, online, k):
 ```bash
 python3 solution.py
 ```
-
-<sub>Reference solution written and verified locally alongside public recent accepted submission on `@aps4934g`.</sub>

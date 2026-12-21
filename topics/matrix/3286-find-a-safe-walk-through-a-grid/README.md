@@ -1,33 +1,53 @@
 # 3286. Find a Safe Walk Through a Grid
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-2026--07--02-0ea5e9?style=for-the-badge" alt="Date" />
+  <img src="https://img.shields.io/badge/Problem-%233286-0ea5e9?style=for-the-badge" alt="ID" />
   <img src="https://img.shields.io/badge/Difficulty-Medium-f59e0b?style=for-the-badge" alt="Difficulty" />
   <img src="https://img.shields.io/badge/Language-Python_3-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3" />
-  <img src="https://img.shields.io/badge/Solutions-3_Approaches-10b981?style=for-the-badge" alt="3 Approaches" />
+  <img src="https://img.shields.io/badge/Solutions-3_Unique-10b981?style=for-the-badge" alt="3 Unique Solutions" />
 </p>
-
-- **LeetCode:** [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/)
-- **Topics:** Array, Breadth-First Search, Graph, Heap (Priority Queue), Matrix, Shortest Path
-- **Code:** [`solution.py`](solution.py) (3 distinct tested Python approaches)
-- **C11 + Pseudocode:** [Companion notes in `aps4934/dsa`](https://github.com/aps4934/dsa)
-- **Topic Folder(s):**
-  - [`topics/array/3286-find-a-safe-walk-through-a-grid/`](../../array/3286-find-a-safe-walk-through-a-grid/)
-  - [`topics/breadth-first-search/3286-find-a-safe-walk-through-a-grid/`](../../breadth-first-search/3286-find-a-safe-walk-through-a-grid/)
-  - [`topics/graph/3286-find-a-safe-walk-through-a-grid/`](../../graph/3286-find-a-safe-walk-through-a-grid/)
-  - [`topics/heap-priority-queue/3286-find-a-safe-walk-through-a-grid/`](../../heap-priority-queue/3286-find-a-safe-walk-through-a-grid/)
-  - [`topics/matrix/3286-find-a-safe-walk-through-a-grid/`](../../matrix/3286-find-a-safe-walk-through-a-grid/)
-  - [`topics/shortest-path/3286-find-a-safe-walk-through-a-grid/`](../../shortest-path/3286-find-a-safe-walk-through-a-grid/)
 
 <p align="center">
   <img src="assets/lc3286_3d.svg" alt="3D visual solution for #3286 Find a Safe Walk Through a Grid" width="100%" />
 </p>
 
+- **LeetCode Link:** [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/)
+- **Topics:** Array, Breadth-First Search, Graph, Heap (Priority Queue), Matrix, Shortest Path
+- **Code:** [`solution.py`](solution.py) (3 unique, verified Python approaches)
+- **C11 Companion:** [See `aps4934/dsa`](https://github.com/aps4934/dsa)
+
 ---
 
-## 3D Visual Solution & Core Idea
+## Detailed Explanation
 
-Find the minimum-damage path from `(0, 0)` to `(m-1, n-1)` in a `0/1` grid using **0-1 BFS** and check `minDamage < health`.
+### Key Insight
+> [!IMPORTANT]
+> Every cell costs `0` (safe) or `1` (unsafe) health — classic **0-1 BFS** computes exact minimum damage in `O(m · n)`!
+
+### How the Optimal Approach Works
+Push `0`-cost neighbors to the **front** of a deque and `1`-cost neighbors to the **back**. Return `True` iff `dist[m-1][n-1] < health` (must stay strictly positive `>= 1`).
+
+### Walkthrough Flowchart
+
+```mermaid
+flowchart LR
+    A["Input &amp; Edge Checks"] --> B["Core Pattern / State"]
+    B --> C["Update Optimal Answer"]
+    C --> D["Return Result"]
+```
+
+---
+
+## 3 Unique Approaches (`solution.py`)
+
+### Approach 1 — `findSafeWalk_dijkstra()`
+- Approach 1: Dijkstra shortest damage path. Time O(mn log(mn)), Space O(mn).
+
+### Approach 2 — `findSafeWalk_bfs_states()`
+- Approach 2: Standard BFS tracking best remaining health. Time O(mn · H) worst, Space O(mn).
+
+### Approach 3 — `findSafeWalk()` ⭐ Optimal
+- Approach 3: Optimal 0-1 BFS using a deque. Time O(mn), Space O(mn).
 
 ---
 
@@ -50,6 +70,19 @@ FUNCTION findSafeWalk(grid, health):
 
 ---
 
+## Dry Run Example
+
+> [!TIP]
+> `grid=[[1,1,1],[1,0,1],[1,1,1]]` → min damage is `4` → `health=5` is `True`, `health=4` is `False`.
+
+---
+
+## Edge Cases & Pitfalls
+
+Starting cell `(0, 0)` can itself be `1` — subtract `grid[0][0]` right away!
+
+---
+
 ## Complexity Comparison
 
 | Approach | Time | Space |
@@ -65,5 +98,3 @@ FUNCTION findSafeWalk(grid, health):
 ```bash
 python3 solution.py
 ```
-
-<sub>Reference solution written and verified locally alongside public recent accepted submission on `@aps4934g`.</sub>

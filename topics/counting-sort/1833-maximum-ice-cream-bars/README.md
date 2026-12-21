@@ -1,31 +1,53 @@
 # 1833. Maximum Ice Cream Bars
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-2026--06--21-0ea5e9?style=for-the-badge" alt="Date" />
+  <img src="https://img.shields.io/badge/Problem-%231833-0ea5e9?style=for-the-badge" alt="ID" />
   <img src="https://img.shields.io/badge/Difficulty-Medium-f59e0b?style=for-the-badge" alt="Difficulty" />
   <img src="https://img.shields.io/badge/Language-Python_3-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3" />
-  <img src="https://img.shields.io/badge/Solutions-3_Approaches-10b981?style=for-the-badge" alt="3 Approaches" />
+  <img src="https://img.shields.io/badge/Solutions-3_Unique-10b981?style=for-the-badge" alt="3 Unique Solutions" />
 </p>
-
-- **LeetCode:** [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/)
-- **Topics:** Array, Greedy, Sorting, Counting Sort
-- **Code:** [`solution.py`](solution.py) (3 distinct tested Python approaches)
-- **C11 + Pseudocode:** [Companion notes in `aps4934/dsa`](https://github.com/aps4934/dsa)
-- **Topic Folder(s):**
-  - [`topics/array/1833-maximum-ice-cream-bars/`](../../array/1833-maximum-ice-cream-bars/)
-  - [`topics/greedy/1833-maximum-ice-cream-bars/`](../../greedy/1833-maximum-ice-cream-bars/)
-  - [`topics/sorting/1833-maximum-ice-cream-bars/`](../../sorting/1833-maximum-ice-cream-bars/)
-  - [`topics/counting-sort/1833-maximum-ice-cream-bars/`](../../counting-sort/1833-maximum-ice-cream-bars/)
 
 <p align="center">
   <img src="assets/lc1833_3d.svg" alt="3D visual solution for #1833 Maximum Ice Cream Bars" width="100%" />
 </p>
 
+- **LeetCode Link:** [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/)
+- **Topics:** Array, Greedy, Sorting, Counting Sort
+- **Code:** [`solution.py`](solution.py) (3 unique, verified Python approaches)
+- **C11 Companion:** [See `aps4934/dsa`](https://github.com/aps4934/dsa)
+
 ---
 
-## 3D Visual Solution & Core Idea
+## Detailed Explanation
 
-Always buy the cheapest ice cream bars first (greedy exchange argument). Counting sort achieves **`O(n + M)`**!
+### Key Insight
+> [!IMPORTANT]
+> By the greedy exchange argument, replacing any expensive bar with an unbought cheaper bar never reduces the count.
+
+### How the Optimal Approach Works
+Count frequencies by price (`1..maxCost`) and buy as many of each price as `coins // price` allows — achieving `O(n + M)`!
+
+### Walkthrough Flowchart
+
+```mermaid
+flowchart LR
+    A["Input &amp; Edge Checks"] --> B["Core Pattern / State"]
+    B --> C["Update Optimal Answer"]
+    C --> D["Return Result"]
+```
+
+---
+
+## 3 Unique Approaches (`solution.py`)
+
+### Approach 1 — `maxIceCream_sort()`
+- Approach 1: Greedy + Sort. Time O(n log n), Space O(n).
+
+### Approach 2 — `maxIceCream_heap()`
+- Approach 2: Min-heap greedy extraction. Time O(n + k log n), Space O(n).
+
+### Approach 3 — `maxIceCream()` ⭐ Optimal
+- Approach 3: Optimal counting-sort greedy. Time O(n + M), Space O(M).
 
 ---
 
@@ -45,6 +67,19 @@ FUNCTION maxIceCream(costs, coins):
 
 ---
 
+## Dry Run Example
+
+> [!TIP]
+> `costs=[1,3,2,4,1], coins=7` → buys `1, 1, 2, 3` (total `7`) → `4` bars.
+
+---
+
+## Edge Cases & Pitfalls
+
+Not enough coins for even the cheapest bar → `0`.
+
+---
+
 ## Complexity Comparison
 
 | Approach | Time | Space |
@@ -60,5 +95,3 @@ FUNCTION maxIceCream(costs, coins):
 ```bash
 python3 solution.py
 ```
-
-<sub>Reference solution written and verified locally alongside public recent accepted submission on `@aps4934g`.</sub>

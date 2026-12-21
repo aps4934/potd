@@ -1,28 +1,53 @@
 # 1344. Angle Between Hands of a Clock
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-2026--06--18-0ea5e9?style=for-the-badge" alt="Date" />
+  <img src="https://img.shields.io/badge/Problem-%231344-0ea5e9?style=for-the-badge" alt="ID" />
   <img src="https://img.shields.io/badge/Difficulty-Medium-f59e0b?style=for-the-badge" alt="Difficulty" />
   <img src="https://img.shields.io/badge/Language-Python_3-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3" />
-  <img src="https://img.shields.io/badge/Solutions-3_Approaches-10b981?style=for-the-badge" alt="3 Approaches" />
+  <img src="https://img.shields.io/badge/Solutions-3_Unique-10b981?style=for-the-badge" alt="3 Unique Solutions" />
 </p>
-
-- **LeetCode:** [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/)
-- **Topics:** Math
-- **Code:** [`solution.py`](solution.py) (3 distinct tested Python approaches)
-- **C11 + Pseudocode:** [Companion notes in `aps4934/dsa`](https://github.com/aps4934/dsa)
-- **Topic Folder(s):**
-  - [`topics/math/1344-angle-between-hands-of-a-clock/`](../../math/1344-angle-between-hands-of-a-clock/)
 
 <p align="center">
   <img src="assets/lc1344_3d.svg" alt="3D visual solution for #1344 Angle Between Hands of a Clock" width="100%" />
 </p>
 
+- **LeetCode Link:** [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/)
+- **Topics:** Math
+- **Code:** [`solution.py`](solution.py) (3 unique, verified Python approaches)
+- **C11 Companion:** [See `aps4934/dsa`](https://github.com/aps4934/dsa)
+
 ---
 
-## 3D Visual Solution & Core Idea
+## Detailed Explanation
 
-Compute minute hand angle `6 * minutes` and hour hand angle `30 * (hour % 12) + 0.5 * minutes`, then return `min(diff, 360 - diff)`.
+### Key Insight
+> [!IMPORTANT]
+> Minute hand moves `6°/min`; hour hand moves `30°/hr + 0.5°/min` (or exact integer math in half-degrees!).
+
+### How the Optimal Approach Works
+Compute both angles from 12 o'clock, take `diff = |hAngle - mAngle|`, and return the reflex-adjusted `min(diff, 360 - diff)`.
+
+### Walkthrough Flowchart
+
+```mermaid
+flowchart LR
+    A["Input &amp; Edge Checks"] --> B["Core Pattern / State"]
+    B --> C["Update Optimal Answer"]
+    C --> D["Return Result"]
+```
+
+---
+
+## 3 Unique Approaches (`solution.py`)
+
+### Approach 1 — `angleClock_relative()`
+- Approach 1: Relative angular speed (5.5 deg/min). Time O(1), Space O(1).
+
+### Approach 2 — `angleClock_integer_half()`
+- Approach 2: Exact integer math in half-degrees (no rounding error). Time O(1), Space O(1).
+
+### Approach 3 — `angleClock()` ⭐ Optimal
+- Approach 3: Direct hour & minute hand angles. Time O(1), Space O(1).
 
 ---
 
@@ -35,6 +60,19 @@ FUNCTION angleClock(hour, minutes):
   diff = ABS(hAngle - mAngle)
   RETURN MIN(diff, 360 - diff)
 ```
+
+---
+
+## Dry Run Example
+
+> [!TIP]
+> `3:30` → hour `105°`, minute `180°` → `|105 - 180| = 75.0°`.
+
+---
+
+## Edge Cases & Pitfalls
+
+Hour `12` must be treated as `0` (`hour % 12`) so `12:00` returns `0.0°`!
 
 ---
 
@@ -53,5 +91,3 @@ FUNCTION angleClock(hour, minutes):
 ```bash
 python3 solution.py
 ```
-
-<sub>Reference solution written and verified locally alongside public recent accepted submission on `@aps4934g`.</sub>
