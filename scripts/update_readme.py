@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the root README.md showcase for aps4934/potd."""
+"""Rebuild the root README.md for aps4934/potd (topic-wise solved counts only)."""
 
 from __future__ import annotations
 
@@ -7,88 +7,40 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DAILY_DIR = ROOT / "daily_problems"
-RECENT_DIR = ROOT / "solved_recent"
 TOPICS_DIR = ROOT / "topics"
 STATS_PATH = ROOT / "leetcode_stats.json"
 README_PATH = ROOT / "README.md"
 
-DIFF_BADGE = {"Easy": "🟢 Easy", "Medium": "🟡 Medium", "Hard": "🔴 Hard"}
 
-
-def topic_title(slug: str) -> str:
-    return " ".join(part.capitalize() for part in slug.split("-"))
-
-
-def load_entries(folder: Path) -> list[dict]:
-    entries = []
-    if not folder.exists():
-        return entries
-    for meta_path in sorted(folder.glob("*/metadata.json"), reverse=True):
-        with meta_path.open("r", encoding="utf-8") as f:
-            entries.append(json.load(f))
-    entries.sort(key=lambda e: (e["date"], int(e["question_id"])), reverse=True)
-    return entries
-
-
-def collect_topics() -> list[tuple[str, int]]:
-    items = []
-    if not TOPICS_DIR.exists():
-        return items
-    for d in sorted(TOPICS_DIR.iterdir()):
-        if not d.is_dir() or d.name.startswith("."):
-            continue
-        count = sum(1 for p in d.iterdir() if p.is_dir() and not p.name.startswith("."))
-        items.append((d.name, count))
-    return items
-
-
-def build_topics_grid(topics: list[tuple[str, int]], cols: int = 3) -> list[str]:
-    header = "| " + " | ".join(["Topic (Count)"] * cols) + " |"
-    sep = "| " + " | ".join([":---"] * cols) + " |"
+def build_topic_table(topic_counts: list[dict], cols: int = 2) -> list[str]:
+    header = "| " + " | ".join(["Topic | Solved"] * cols) + " |"
+    sep = "| " + " | ".join([":--- | :---:"] * cols) + " |"
     rows = [header, sep]
-    cells = [f"[**{topic_title(slug)}**](topics/{slug}/) `{count}`" for slug, count in topics]
+    cells = []
+    for t in topic_counts:
+        slug = t["slug"]
+        name = t["name"]
+        solved = t["solved"]
+        folder = TOPICS_DIR / slug
+        label = f"[**{name}**](topics/{slug}/)" if folder.is_dir() else f"**{name}**"
+        cells.append(f"{label} | `{solved}`")
     for i in range(0, len(cells), cols):
         chunk = cells[i : i + cols]
         while len(chunk) < cols:
-            chunk.append("")
+            chunk.append(" | ")
         rows.append("| " + " | ".join(chunk) + " |")
     return rows
 
 
-def build_stats_block() -> list[str]:
-    if not STATS_PATH.exists():
-        return []
-    s = json.loads(STATS_PATH.read_text(encoding="utf-8"))
-    top = s.get("top_topics", [])[:12]
-    topic_chips = " · ".join(f"**{t['name']}** `{t['solved']}`" for t in top)
-    return [
-        "---",
-        "",
-        "## Live LeetCode Profile Stats (`@aps4934g`)",
-        "",
-        "| Global Rank | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Badges |",
-        "| :---: | :---: | :---: | :---: | :---: | :---: |",
-        f"| **#{s['ranking']:,}** | **{s['solved_total']:,}** | **{s['solved_easy']}** | **{s['solved_medium']}** | **{s['solved_hard']}** | **{s['badges_count']}** |",
-        "",
-        f"**Top Topics:** {topic_chips}",
-        "",
-        "> <sub>Note: LeetCode caps the public `recentAcSubmissionList` feed at 20 problems and keeps older solved lists/source code private. All 20 visible recent problems are archived below with freshly written, verified 3-approach reference solutions.</sub>",
-        "",
-    ]
-
-
 def build_readme() -> str:
-    daily = load_entries(DAILY_DIR)
-    recent = load_entries(RECENT_DIR)
-    topics = collect_topics()
-
-    combined = {e["question_id"]: e for e in daily + recent}
-    total = len(combined)
-    easy = sum(1 for e in combined.values() if e.get("difficulty") == "Easy")
-    medium = sum(1 for e in combined.values() if e.get("difficulty") == "Medium")
-    hard = sum(1 for e in combined.values() if e.get("difficulty") == "Hard")
-    topic_count = len(topics)
+    s = json.loads(STATS_PATH.read_text(encoding="utf-8"))
+    topic_counts = s.get("topic_counts", [])
+    total = s["solved_total"]
+    easy = s["solved_easy"]
+    medium = s["solved_medium"]
+    hard = s["solved_hard"]
+    rank = s["ranking"]
+    badges = s["badges_count"]
 
     lines = [
         '<p align="center">',
@@ -96,12 +48,12 @@ def build_readme() -> str:
         "</p>",
         "",
         '<p align="center">',
-        f'  <img src="https://img.shields.io/badge/Archived-{total}-0ea5e9?style=for-the-badge" alt="Total Archived" />',
+        f'  <img src="https://img.shields.io/badge/Rank-%23{rank:,}-0ea5e9?style=for-the-badge" alt="Global Rank" />',
+        f'  <img src="https://img.shields.io/badge/Solved-{total:,}-38bdf8?style=for-the-badge" alt="Total Solved" />',
         f'  <img src="https://img.shields.io/badge/Easy-{easy}-10b981?style=for-the-badge" alt="Easy" />',
         f'  <img src="https://img.shields.io/badge/Medium-{medium}-f59e0b?style=for-the-badge" alt="Medium" />',
         f'  <img src="https://img.shields.io/badge/Hard-{hard}-ef4444?style=for-the-badge" alt="Hard" />',
-        f'  <img src="https://img.shields.io/badge/Topics-{topic_count}-8b5cf6?style=for-the-badge" alt="Topics" />',
-        '  <img src="https://img.shields.io/badge/Python-3.9+-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" />',
+        f'  <img src="https://img.shields.io/badge/Badges-{badges}-8b5cf6?style=for-the-badge" alt="Badges" />',
         "</p>",
         "",
         '<p align="center">',
@@ -115,68 +67,47 @@ def build_readme() -> str:
         "",
         "## About This Repository",
         "",
-        "**`potd`** is an automated, visual-first archive of **LeetCode Problems of the Day (POTD)** and **recent accepted solutions** designed for deep understanding, fast revision, and interview preparation.",
+        "**`potd`** is an automated, visual-first archive of **LeetCode Problems of the Day (POTD)** and solved problem tracking:",
         "",
-        "| Feature | Details |",
+        "| Feature | Location |",
         "| :--- | :--- |",
-        "| **Date Archive** | Chronological POTD log under [`daily_problems/YYYY-MM-DD/`](daily_problems/) with `metadata.json`, `README.md`, `solution.py`, and `assets/` |",
-        "| **Topic Archive** | Organized into every matching data structure & algorithm folder under [`topics/`](topics/) (`<topic-slug>/<id>-<title-slug>/`) |",
-        "| **Minimum 3 Approaches** | Each `solution.py` progresses from **Brute Force / Baseline → Better → Optimal** with complexity docstrings and runnable tests |",
-        "| **Visual Explanations** | Rich `README.md` guides with **3D renders / isometric SVGs**, **Mermaid flowcharts**, dry-run trace tables, callouts, and edge-case proofs |",
-        "| **Daily Automation** | Syncs automatically every morning at **6:00 AM IST** alongside [`aps4934/dsa`](https://github.com/aps4934/dsa) |",
+        "| **Daily Challenges (by Date)** | [`daily_problems/`](daily_problems/) — chronological archive with 3+ Python approaches & 3D/SVG notes |",
+        "| **Topic-Wise Solutions** | [`topics/`](topics/) — solutions mirrored into each matching data structure / algorithm folder |",
+        f"| **Complete Solved Dataset ({total:,})** | [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv) — full CSV export *(kept out of README for readability)* |",
+        "| **Daily Sync Automation** | Runs every morning at **6:00 AM IST** alongside [`aps4934/dsa`](https://github.com/aps4934/dsa) |",
+        "",
+        "---",
+        "",
+        "## Overall Solved Summary",
+        "",
+        "| Global Rank | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Topics Covered | Badges |",
+        "| :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        f"| **#{rank:,}** | **{total:,}** | **{easy}** | **{medium}** | **{hard}** | **{len(topic_counts)}** | **{badges}** |",
+        "",
+        "---",
+        "",
+        f"## Topics & Problems Solved ({len(topic_counts)} Topics)",
+        "",
+        "> <sub>Counts are computed directly from all **1,156** solved problems in [`solved_archive/all_solved.csv`](solved_archive/all_solved.csv) mapped to official LeetCode topic tags. A single problem may belong to multiple topics.</sub>",
         "",
     ]
-    lines.extend(build_stats_block())
 
-    lines.extend([
-        "---",
-        "",
-        "## Daily Problems Log (POTD)",
-        "",
-    ])
-    if daily:
-        lines.extend([
-            "| Date | # | Problem | Difficulty | Topics | By Date | By Topic |",
-            "| :---: | :---: | :--- | :---: | :--- | :---: | :--- |",
-        ])
-        for e in daily:
-            d, qid, title, slug, url = e["date"], e["question_id"], e["title"], e["title_slug"], e["url"]
-            diff = DIFF_BADGE.get(e["difficulty"], e["difficulty"])
-            tnames = ", ".join(t["name"] for t in e.get("topics", []))
-            tlinks = ", ".join(f"[`{t['slug']}`](topics/{t['slug']}/{qid}-{slug}/)" for t in e.get("topics", []))
-            lines.append(f"| `{d}` | **{qid}** | [{title}]({url}) | {diff} | {tnames} | [Open](daily_problems/{d}/) | {tlinks} |")
-    else:
-        lines.append("_No daily problems archived yet._")
-
-    if recent:
-        lines.extend([
-            "",
-            "---",
-            "",
-            f"## Recently Solved Archive ({len(recent)} Public Accepted)",
-            "",
-            "| Accepted | # | Problem | Difficulty | Topics | Solution |",
-            "| :---: | :---: | :--- | :---: | :--- | :---: |",
-        ])
-        for e in recent:
-            d, qid, title, slug, url = e["date"], e["question_id"], e["title"], e["title_slug"], e["url"]
-            diff = DIFF_BADGE.get(e["difficulty"], e["difficulty"])
-            tnames = ", ".join(t["name"] for t in e.get("topics", [])[:3])
-            first_slug = e["topics"][0]["slug"]
-            lines.append(f"| `{d}` | **{qid}** | [{title}]({url}) | {diff} | {tnames} | [Open](topics/{first_slug}/{qid}-{slug}/) |")
+    lines.extend(build_topic_table(topic_counts, cols=2))
 
     lines.extend([
         "",
         "---",
         "",
-        "## Topics & Data Structures Index",
+        "## Daily Sync Pipeline",
         "",
-        f"Browse all **{topic_count}** topic folders:",
-        "",
-    ])
-    lines.extend(build_topics_grid(topics, cols=3))
-
-    lines.extend([
+        "```mermaid",
+        "flowchart LR",
+        '    A["LeetCode GraphQL"] --> B["fetch_potd.py"]',
+        '    B --> C["3+ Python Solutions\\n+ Unit Tests"]',
+        '    C --> D["3D / SVG Visuals\\n+ Mermaid README"]',
+        '    D --> E["Dual Storage\\ndaily_problems/ + topics/"]',
+        '    E --> F["Push to GitHub\\n+ Sync aps4934/dsa"]',
+        "```",
         "",
         "---",
         "",
@@ -209,7 +140,8 @@ def build_readme() -> str:
 
 def main() -> None:
     README_PATH.write_text(build_readme(), encoding="utf-8")
-    print(f"Updated {README_PATH} ({len(load_entries(DAILY_DIR))} daily, {len(load_entries(RECENT_DIR))} recent, {len(collect_topics())} topics)")
+    s = json.loads(STATS_PATH.read_text(encoding="utf-8"))
+    print(f"Updated {README_PATH} ({s['solved_total']} solved, {len(s.get('topic_counts', []))} topics)")
 
 
 if __name__ == "__main__":

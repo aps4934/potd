@@ -7,78 +7,748 @@
   "solved_easy": 326,
   "solved_medium": 630,
   "solved_hard": 200,
-  "top_topics": [
+  "official_total": 1156,
+  "csv_matched_tags": 1156,
+  "topic_counts": [
     {
-      "name": "Array",
       "slug": "array",
-      "solved": 662,
-      "level": "fundamental"
+      "name": "Array",
+      "solved": 662
     },
     {
-      "name": "String",
       "slug": "string",
-      "solved": 257,
-      "level": "fundamental"
+      "name": "String",
+      "solved": 257
     },
     {
-      "name": "Hash Table",
       "slug": "hash-table",
-      "solved": 249,
-      "level": "intermediate"
+      "name": "Hash Table",
+      "solved": 249
     },
     {
-      "name": "Dynamic Programming",
       "slug": "dynamic-programming",
-      "solved": 194,
-      "level": "advanced"
+      "name": "Dynamic Programming",
+      "solved": 194
     },
     {
-      "name": "Sorting",
       "slug": "sorting",
-      "solved": 180,
-      "level": "fundamental"
+      "name": "Sorting",
+      "solved": 180
     },
     {
-      "name": "Math",
       "slug": "math",
-      "solved": 174,
-      "level": "intermediate"
+      "name": "Math",
+      "solved": 174
     },
     {
-      "name": "Greedy",
       "slug": "greedy",
-      "solved": 138,
-      "level": "intermediate"
+      "name": "Greedy",
+      "solved": 138
     },
     {
-      "name": "Binary Search",
       "slug": "binary-search",
-      "solved": 109,
-      "level": "intermediate"
+      "name": "Binary Search",
+      "solved": 109
     },
     {
-      "name": "Depth-First Search",
       "slug": "depth-first-search",
-      "solved": 104,
-      "level": "intermediate"
+      "name": "Depth-First Search",
+      "solved": 104
     },
     {
-      "name": "Matrix",
       "slug": "matrix",
-      "solved": 103,
-      "level": "fundamental"
+      "name": "Matrix",
+      "solved": 103
     },
     {
-      "name": "Two Pointers",
+      "slug": "prefix-sum",
+      "name": "Prefix Sum",
+      "solved": 96
+    },
+    {
       "slug": "two-pointers",
-      "solved": 95,
-      "level": "fundamental"
+      "name": "Two Pointers",
+      "solved": 95
     },
     {
-      "name": "Breadth-First Search",
+      "slug": "heap-priority-queue",
+      "name": "Heap (Priority Queue)",
+      "solved": 83
+    },
+    {
       "slug": "breadth-first-search",
-      "solved": 83,
-      "level": "intermediate"
+      "name": "Breadth-First Search",
+      "solved": 83
+    },
+    {
+      "slug": "simulation",
+      "name": "Simulation",
+      "solved": 81
+    },
+    {
+      "slug": "bit-manipulation",
+      "name": "Bit Manipulation",
+      "solved": 80
+    },
+    {
+      "slug": "tree",
+      "name": "Tree",
+      "solved": 72
+    },
+    {
+      "slug": "sliding-window",
+      "name": "Sliding Window",
+      "solved": 68
+    },
+    {
+      "slug": "counting",
+      "name": "Counting",
+      "solved": 62
+    },
+    {
+      "slug": "stack",
+      "name": "Stack",
+      "solved": 61
+    },
+    {
+      "slug": "binary-tree",
+      "name": "Binary Tree",
+      "solved": 59
+    },
+    {
+      "slug": "graph",
+      "name": "Graph Theory",
+      "solved": 57
+    },
+    {
+      "slug": "database",
+      "name": "Database",
+      "solved": 50
+    },
+    {
+      "slug": "linked-list",
+      "name": "Linked List",
+      "solved": 40
+    },
+    {
+      "slug": "backtracking",
+      "name": "Backtracking",
+      "solved": 37
+    },
+    {
+      "slug": "union-find",
+      "name": "Union-Find",
+      "solved": 34
+    },
+    {
+      "slug": "enumeration",
+      "name": "Enumeration",
+      "solved": 32
+    },
+    {
+      "slug": "recursion",
+      "name": "Recursion",
+      "solved": 28
+    },
+    {
+      "slug": "design",
+      "name": "Design",
+      "solved": 27
+    },
+    {
+      "slug": "queue",
+      "name": "Queue",
+      "solved": 22
+    },
+    {
+      "slug": "ordered-set",
+      "name": "Ordered Set",
+      "solved": 20
+    },
+    {
+      "slug": "divide-and-conquer",
+      "name": "Divide and Conquer",
+      "solved": 19
+    },
+    {
+      "slug": "monotonic-stack",
+      "name": "Monotonic Stack",
+      "solved": 18
+    },
+    {
+      "slug": "segment-tree",
+      "name": "Segment Tree",
+      "solved": 17
+    },
+    {
+      "slug": "shortest-path",
+      "name": "Shortest Path",
+      "solved": 17
+    },
+    {
+      "slug": "combinatorics",
+      "name": "Combinatorics",
+      "solved": 16
+    },
+    {
+      "slug": "trie",
+      "name": "Trie",
+      "solved": 15
+    },
+    {
+      "slug": "memoization",
+      "name": "Memoization",
+      "solved": 13
+    },
+    {
+      "slug": "topological-sort",
+      "name": "Topological Sort",
+      "solved": 13
+    },
+    {
+      "slug": "number-theory",
+      "name": "Number Theory",
+      "solved": 12
+    },
+    {
+      "slug": "bracket-sequences",
+      "name": "Bracket Sequences",
+      "solved": 10
+    },
+    {
+      "slug": "string-matching",
+      "name": "String Matching",
+      "solved": 9
+    },
+    {
+      "slug": "directed-acyclic-graph",
+      "name": "Directed Acyclic Graph",
+      "solved": 8
+    },
+    {
+      "slug": "monotonic-queue",
+      "name": "Monotonic Queue",
+      "solved": 8
+    },
+    {
+      "slug": "dijkstra",
+      "name": "Dijkstra's Algorithm",
+      "solved": 8
+    },
+    {
+      "slug": "geometry",
+      "name": "Geometry",
+      "solved": 8
+    },
+    {
+      "slug": "binary-search-tree",
+      "name": "Binary Search Tree",
+      "solved": 7
+    },
+    {
+      "slug": "dp-on-trees",
+      "name": "DP on Trees",
+      "solved": 7
+    },
+    {
+      "slug": "merge-sort",
+      "name": "Merge Sort",
+      "solved": 6
+    },
+    {
+      "slug": "quicksort",
+      "name": "Quicksort",
+      "solved": 6
+    },
+    {
+      "slug": "bitmask",
+      "name": "Bitmask",
+      "solved": 6
+    },
+    {
+      "slug": "brainteaser",
+      "name": "Brainteaser",
+      "solved": 6
+    },
+    {
+      "slug": "hash-function",
+      "name": "Hash Function",
+      "solved": 5
+    },
+    {
+      "slug": "knapsack-problem",
+      "name": "Knapsack Problem",
+      "solved": 5
+    },
+    {
+      "slug": "game-theory",
+      "name": "Game Theory",
+      "solved": 5
+    },
+    {
+      "slug": "binary-indexed-tree",
+      "name": "Binary Indexed Tree",
+      "solved": 5
+    },
+    {
+      "slug": "longest-common-subsequence",
+      "name": "Longest Common Subsequence",
+      "solved": 5
+    },
+    {
+      "slug": "polygons",
+      "name": "Polygons",
+      "solved": 5
+    },
+    {
+      "slug": "counting-sort",
+      "name": "Counting Sort",
+      "solved": 5
+    },
+    {
+      "slug": "doubly-linked-list",
+      "name": "Doubly-Linked List",
+      "solved": 4
+    },
+    {
+      "slug": "pigeonhole-principle",
+      "name": "Pigeonhole Principle",
+      "solved": 4
+    },
+    {
+      "slug": "longest-increasing-subsequence",
+      "name": "Longest Increasing Subsequence",
+      "solved": 4
+    },
+    {
+      "slug": "greatest-common-divisor",
+      "name": "Greatest Common Divisor",
+      "solved": 4
+    },
+    {
+      "slug": "z-algorithm",
+      "name": "Z Algorithm",
+      "solved": 3
+    },
+    {
+      "slug": "knuth-morris-pratt-algorithm",
+      "name": "Knuth\u2013Morris\u2013Pratt Algorithm",
+      "solved": 3
+    },
+    {
+      "slug": "bubble-sort",
+      "name": "Bubble Sort",
+      "solved": 3
+    },
+    {
+      "slug": "floyds-cycle-finding-algorithm",
+      "name": "Floyd's Cycle Finding Algorithm",
+      "solved": 3
+    },
+    {
+      "slug": "rolling-hash",
+      "name": "Rolling Hash",
+      "solved": 3
+    },
+    {
+      "slug": "interactive",
+      "name": "Interactive",
+      "solved": 3
+    },
+    {
+      "slug": "0-1-knapsack",
+      "name": "0-1 Knapsack",
+      "solved": 3
+    },
+    {
+      "slug": "minimax-algorithm",
+      "name": "Minimax",
+      "solved": 3
+    },
+    {
+      "slug": "euclidean-algorithm",
+      "name": "Euclidean Algorithm",
+      "solved": 3
+    },
+    {
+      "slug": "graph-coloring",
+      "name": "Graph Coloring",
+      "solved": 3
+    },
+    {
+      "slug": "binary-lifting",
+      "name": "Binary Lifting",
+      "solved": 3
+    },
+    {
+      "slug": "lowest-common-ancestor",
+      "name": "Lowest Common Ancestor",
+      "solved": 3
+    },
+    {
+      "slug": "prime-factorization",
+      "name": "Prime Factorization",
+      "solved": 3
+    },
+    {
+      "slug": "minimum-spanning-tree",
+      "name": "Minimum Spanning Tree",
+      "solved": 3
+    },
+    {
+      "slug": "fermats-little-theorem",
+      "name": "Fermat's Little Theorem",
+      "solved": 3
+    },
+    {
+      "slug": "manacher",
+      "name": "Manacher",
+      "solved": 2
+    },
+    {
+      "slug": "algorithm-x",
+      "name": "Algorithm X",
+      "solved": 2
+    },
+    {
+      "slug": "brute-force-search",
+      "name": "Brute-Force Search",
+      "solved": 2
+    },
+    {
+      "slug": "boyer-moore-majority-vote-algorithm",
+      "name": "Boyer\u2013Moore Majority Vote Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "complete-knapsack",
+      "name": "Complete Knapsack",
+      "solved": 2
+    },
+    {
+      "slug": "eulerian-circuit",
+      "name": "Eulerian Circuit",
+      "solved": 2
+    },
+    {
+      "slug": "eulerian-path",
+      "name": "Eulerian Path",
+      "solved": 2
+    },
+    {
+      "slug": "semi-eulerian-graph",
+      "name": "Semi-Eulerian Graph",
+      "solved": 2
+    },
+    {
+      "slug": "bucket-sort",
+      "name": "Bucket Sort",
+      "solved": 2
+    },
+    {
+      "slug": "zero-sum-game",
+      "name": "Zero-Sum Game",
+      "solved": 2
+    },
+    {
+      "slug": "data-stream",
+      "name": "Data Stream",
+      "solved": 2
+    },
+    {
+      "slug": "bidirectional-search",
+      "name": "Bidirectional Search",
+      "solved": 2
+    },
+    {
+      "slug": "primality-test",
+      "name": "Primality Test",
+      "solved": 2
+    },
+    {
+      "slug": "bipartite-graph",
+      "name": "Bipartite Graph",
+      "solved": 2
+    },
+    {
+      "slug": "kosarajus-algorithm",
+      "name": "Kosaraju's Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "tarjans-scc-algorithm",
+      "name": "Tarjan's SCC Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "probability-and-statistics",
+      "name": "Probability and Statistics",
+      "solved": 2
+    },
+    {
+      "slug": "ternary-search",
+      "name": "Ternary Search",
+      "solved": 2
+    },
+    {
+      "slug": "0-1-bfs",
+      "name": "0-1 BFS",
+      "solved": 2
+    },
+    {
+      "slug": "sieve-theory",
+      "name": "Sieve Theory",
+      "solved": 2
+    },
+    {
+      "slug": "strongly-connected-component",
+      "name": "Strongly Connected Component",
+      "solved": 2
+    },
+    {
+      "slug": "prims-algorithm",
+      "name": "Prim's Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "kruskals-algorithm",
+      "name": "Kruskal's Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "boruvkas-algorithm",
+      "name": "Bor\u016fvka's Algorithm",
+      "solved": 2
+    },
+    {
+      "slug": "tournament-sort",
+      "name": "Tournament Sort",
+      "solved": 1
+    },
+    {
+      "slug": "boyer-moore-string-search-algorithm",
+      "name": "Boyer\u2013Moore String-Search Algorithm",
+      "solved": 1
+    },
+    {
+      "slug": "dancing-links",
+      "name": "Dancing Links",
+      "solved": 1
+    },
+    {
+      "slug": "newtons-method",
+      "name": "Newton's Method",
+      "solved": 1
+    },
+    {
+      "slug": "quickselect",
+      "name": "Quickselect",
+      "solved": 1
+    },
+    {
+      "slug": "range-minimum-maximum-query",
+      "name": "Range Minimum/Maximum Query",
+      "solved": 1
+    },
+    {
+      "slug": "iterator",
+      "name": "Iterator",
+      "solved": 1
+    },
+    {
+      "slug": "randomized",
+      "name": "Randomized",
+      "solved": 1
+    },
+    {
+      "slug": "heuristic-search",
+      "name": "Heuristic Search",
+      "solved": 1
+    },
+    {
+      "slug": "a-search",
+      "name": "A* Search",
+      "solved": 1
+    },
+    {
+      "slug": "timsort",
+      "name": "Timsort",
+      "solved": 1
+    },
+    {
+      "slug": "radix-sort",
+      "name": "Radix Sort",
+      "solved": 1
+    },
+    {
+      "slug": "planar-graph",
+      "name": "Planar Graph",
+      "solved": 1
+    },
+    {
+      "slug": "triangulation",
+      "name": "Triangulation",
+      "solved": 1
+    },
+    {
+      "slug": "bellman-ford-algorithm",
+      "name": "Bellman\u2013Ford Algorithm",
+      "solved": 1
+    },
+    {
+      "slug": "floyd-warshall-algorithm",
+      "name": "Floyd\u2013Warshall Algorithm",
+      "solved": 1
+    },
+    {
+      "slug": "articulation-point",
+      "name": "Articulation Point",
+      "solved": 1
+    },
+    {
+      "slug": "flow-network",
+      "name": "Flow Network",
+      "solved": 1
+    },
+    {
+      "slug": "cartesian-tree",
+      "name": "Cartesian Tree",
+      "solved": 1
+    },
+    {
+      "slug": "k-shortest-path",
+      "name": "K Shortest Path",
+      "solved": 1
+    },
+    {
+      "slug": "least-common-multiple",
+      "name": "Least Common Multiple",
+      "solved": 1
+    },
+    {
+      "slug": "prime-number-sieve",
+      "name": "Prime Number Sieve",
+      "solved": 1
+    },
+    {
+      "slug": "sort",
+      "name": "Sort",
+      "solved": 1
+    },
+    {
+      "slug": "sweep-line",
+      "name": "Sweep Line",
+      "solved": 1
     }
-  ]
+  ],
+  "dsa_module_counts": {
+    "01-arrays": {
+      "solved": 679,
+      "easy": 158,
+      "medium": 389,
+      "hard": 132
+    },
+    "02-strings": {
+      "solved": 257,
+      "easy": 80,
+      "medium": 136,
+      "hard": 41
+    },
+    "03-two-pointers-sliding-window": {
+      "solved": 161,
+      "easy": 39,
+      "medium": 98,
+      "hard": 24
+    },
+    "04-searching-sorting": {
+      "solved": 266,
+      "easy": 58,
+      "medium": 154,
+      "hard": 54
+    },
+    "05-recursion-backtracking": {
+      "solved": 65,
+      "easy": 10,
+      "medium": 39,
+      "hard": 16
+    },
+    "06-hashing": {
+      "solved": 249,
+      "easy": 65,
+      "medium": 153,
+      "hard": 31
+    },
+    "07-linked-list": {
+      "solved": 40,
+      "easy": 8,
+      "medium": 28,
+      "hard": 4
+    },
+    "08-stack": {
+      "solved": 61,
+      "easy": 16,
+      "medium": 34,
+      "hard": 11
+    },
+    "09-queue": {
+      "solved": 22,
+      "easy": 5,
+      "medium": 10,
+      "hard": 7
+    },
+    "10-trees-bst": {
+      "solved": 72,
+      "easy": 16,
+      "medium": 45,
+      "hard": 11
+    },
+    "11-heap-priority-queue": {
+      "solved": 83,
+      "easy": 10,
+      "medium": 47,
+      "hard": 26
+    },
+    "12-trie": {
+      "solved": 15,
+      "easy": 2,
+      "medium": 7,
+      "hard": 6
+    },
+    "13-graphs": {
+      "solved": 155,
+      "easy": 19,
+      "medium": 91,
+      "hard": 45
+    },
+    "14-union-find": {
+      "solved": 34,
+      "easy": 1,
+      "medium": 20,
+      "hard": 13
+    },
+    "15-greedy": {
+      "solved": 138,
+      "easy": 18,
+      "medium": 97,
+      "hard": 23
+    },
+    "16-bit-manipulation": {
+      "solved": 80,
+      "easy": 23,
+      "medium": 42,
+      "hard": 15
+    },
+    "17-math-number-theory": {
+      "solved": 174,
+      "easy": 53,
+      "medium": 88,
+      "hard": 33
+    },
+    "18-dynamic-programming": {
+      "solved": 194,
+      "easy": 8,
+      "medium": 105,
+      "hard": 81
+    }
+  }
 }
