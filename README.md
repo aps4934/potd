@@ -47,16 +47,16 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `27` | [**String**](topics/string/) | `257` | `10` |
-| [**Hash Table**](topics/hash-table/) | `249` | `8` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `8` |
-| [**Sorting**](topics/sorting/) | `180` | `8` | [**Math**](topics/math/) | `174` | `4` |
-| [**Greedy**](topics/greedy/) | `138` | `3` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
+| [**Array**](topics/array/) | `662` | `27` | [**String**](topics/string/) | `257` | `11` |
+| [**Hash Table**](topics/hash-table/) | `249` | `9` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `8` |
+| [**Sorting**](topics/sorting/) | `180` | `9` | [**Math**](topics/math/) | `174` | `4` |
+| [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `1` | [**Matrix**](topics/matrix/) | `103` | `3` |
 | [**Prefix Sum**](topics/prefix-sum/) | `96` | `6` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `3` |
 | [**Simulation**](topics/simulation/) | `81` | `0` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `1` |
 | [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |
-| [**Counting**](topics/counting/) | `62` | `2` | [**Stack**](topics/stack/) | `61` | `1` |
+| [**Counting**](topics/counting/) | `62` | `3` | [**Stack**](topics/stack/) | `61` | `1` |
 | [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `3` |
 | [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
 | [**Backtracking**](topics/backtracking/) | `37` | `4` | [**Union-Find**](topics/union-find/) | `34` | `2` |

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "question_id": "3545",
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "title_slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Counting",
+      "slug": "counting"
+    }
+  ]
+}
