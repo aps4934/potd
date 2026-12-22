@@ -92,15 +92,86 @@ flowchart TD
 - Among subsets with at most `k` set bits, track the maximum total kept frequency `best_keep`, and return `len(s) - best_keep`.
 - **Limitation:** Exponential `O(2^d · d)` in the number of distinct characters `d` (fast only because `d <= 26` and here `n <= 16`).
 
+```python
+class Solution:
+    def minDeletion(self, s: str, k: int) -> int:
+        freqs: List[int] = list(Counter(s).values())
+        d = len(freqs)
+        if d <= k:
+            return 0
+
+        total = len(s)
+        best_keep = 0
+
+        for mask in range(1 << d):
+            kept_distinct = 0
+            kept = 0
+            for i in range(d):
+                if (mask >> i) & 1:
+                    kept_distinct += 1
+                    if kept_distinct > k:
+                        break
+                    kept += freqs[i]
+            if kept_distinct <= k and kept > best_keep:
+                best_keep = kept
+
+        return total - best_keep
+```
+
 ### Approach 2 · Better (Hash Table + Greedy Sorting)
 - Count frequencies using `collections.Counter(s)`.
 - Sort the frequency values ascending and sum the first `d - k` entries (`sum(counts[:d - k])` if `d > k`, else `0`).
 - **Win:** Concise 4-line interview solution in `O(n + d log d)` time.
 
+```python
+class Solution:
+    def minDeletion(self, s: str, k: int) -> int:
+        counts = sorted(Counter(s).values())
+        excess = len(counts) - k
+        if excess <= 0:
+            return 0
+        return sum(counts[:excess])
+```
+
 ### Approach 3 · Optimal (Fixed-26 Counting + Frequency Bucket Sweep) ⭐ Optimal
 - Replace the hash table with a fixed 26-slot array `freq[26]`.
 - Since every non-zero frequency is an integer in `[1, n]`, count how many distinct letters share each frequency in `buckets[1..n]`.
 - Sweep `f = 1..n` and greedily consume `excess = d - k` character classes with **zero comparison sorting** in strictly `O(n + 26)` linear time!
+
+```python
+class Solution:
+    def minDeletion(self, s: str, k: int) -> int:
+        n = len(s)
+        freq = [0] * 26
+        distinct = 0
+        for ch in s:
+            idx = ord(ch) - 97
+            if freq[idx] == 0:
+                distinct += 1
+            freq[idx] += 1
+
+        excess = distinct - k
+        if excess <= 0:
+            return 0
+
+        buckets = [0] * (n + 1)
+        for f in freq:
+            if f > 0:
+                buckets[f] += 1
+
+        deletions = 0
+        for f in range(1, n + 1):
+            cnt = buckets[f]
+            if cnt == 0:
+                continue
+            take = cnt if cnt < excess else excess
+            deletions += take * f
+            excess -= take
+            if excess == 0:
+                break
+
+        return deletions
+```
 
 > [!TIP]
 > Because `Σ = 26` is constant for lowercase English letters, `buckets[1..n]` avoids `O(d log d)` sorting completely and scales linearly even if `s` has millions of characters!
