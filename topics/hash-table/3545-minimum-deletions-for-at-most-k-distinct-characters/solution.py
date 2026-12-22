@@ -11,8 +11,6 @@ Contains 3 distinct approaches:
 3. Optimal: Fixed-26 Counting Array + Frequency Bucket Sweep (Linear Time)
 """
 
-from __future__ import annotations
-
 from collections import Counter
 from typing import List
 
