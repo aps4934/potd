@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17233d"/>
+    </linearGradient>
+    <linearGradient id="panel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="topBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="topAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="topViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="topSlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="url(#bg2)"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800">Complementary Gap Counting — Per-Character Contribution</text>
+  <text x="600" y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15">s = "abbca" (n = 5, Total Substrings = 5 * 6 / 2 = 15)  |  Contribution(c) = 15 - Sum(gap * (gap + 1) / 2)</text>
+
+  <!-- Row 1: Character 'a' at indices [0, 4] -->
+  <rect x="48" y="106" width="1104" height="142" rx="16" fill="url(#panel2)" stroke="#334155" stroke-width="1.4"/>
+  <text x="76" y="142" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="800">char 'a'  -&gt;  indices [0, 4]</text>
+  <text x="76" y="170" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Gap between 0 and 4: "bbc" (len = 3)</text>
+  <text x="76" y="196" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">Without 'a': 3*4/2 = 6  |  With 'a': 15 - 6 = 9</text>
+
+  <!-- 5 Isometric Blocks for 'a' -->
+  <g transform="translate(560, 172)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topBlue)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#0369a1"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#075985"/>
+    <text x="0" y="2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800">a[0]</text>
+  </g>
+  <g transform="translate(650, 172)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(740, 172)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(830, 172)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(920, 172)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topBlue)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#0369a1"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#075985"/>
+    <text x="0" y="2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800">a[4]</text>
+  </g>
+  <text x="1060" y="182" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="28" font-weight="800">+9</text>
+
+  <!-- Row 2: Character 'b' at indices [1, 2] -->
+  <rect x="48" y="266" width="1104" height="142" rx="16" fill="url(#panel2)" stroke="#334155" stroke-width="1.4"/>
+  <text x="76" y="302" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="800">char 'b'  -&gt;  indices [1, 2]</text>
+  <text x="76" y="330" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Left gap "a" (len = 1), Right gap "ca" (len = 2)</text>
+  <text x="76" y="356" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">Without 'b': 1 + 3 = 4  |  With 'b': 15 - 4 = 11</text>
+
+  <g transform="translate(560, 332)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(650, 332)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topAmber)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#b45309"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#92400e"/>
+    <text x="0" y="2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800">b[1]</text>
+  </g>
+  <g transform="translate(740, 332)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topAmber)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#b45309"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#92400e"/>
+    <text x="0" y="2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800">b[2]</text>
+  </g>
+  <g transform="translate(830, 332)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(920, 332)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <text x="1060" y="342" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="28" font-weight="800">+11</text>
+
+  <!-- Row 3: Character 'c' at index [3] -->
+  <rect x="48" y="426" width="1104" height="142" rx="16" fill="url(#panel2)" stroke="#334155" stroke-width="1.4"/>
+  <text x="76" y="462" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="800">char 'c'  -&gt;  indices [3]</text>
+  <text x="76" y="490" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Left gap "abb" (len = 3), Right gap "a" (len = 1)</text>
+  <text x="76" y="516" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">Without 'c': 6 + 1 = 7  |  With 'c': 15 - 7 = 8</text>
+
+  <g transform="translate(560, 492)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(650, 492)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(740, 492)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <g transform="translate(830, 492)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topViolet)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#6d28d9"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#5b21b6"/>
+    <text x="0" y="2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="800">c[3]</text>
+  </g>
+  <g transform="translate(920, 492)">
+    <polygon points="0,-16 32,-3 0,10 -32,-3" fill="url(#topSlate)"/>
+    <polygon points="-32,-3 0,10 0,34 -32,21" fill="#1e293b"/>
+    <polygon points="32,-3 0,10 0,34 32,21" fill="#0f172a"/>
+    <text x="0" y="2" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="700">gap</text>
+  </g>
+  <text x="1060" y="502" text-anchor="middle" fill="#c4b5fd" font-family="Inter, sans-serif" font-size="28" font-weight="800">+8</text>
+
+  <!-- Footer -->
+  <text x="600" y="598" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="800">Total Appeal = 9 ('a') + 11 ('b') + 8 ('c') = 28</text>
+</svg>

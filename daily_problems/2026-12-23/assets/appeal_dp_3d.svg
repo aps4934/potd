@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#16223b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyanTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="amberTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="violetTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <marker id="arrowAmber" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowCyan" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <ellipse cx="320" cy="240" rx="210" ry="90" fill="url(#glowCyan)"/>
+  <ellipse cx="640" cy="230" rx="220" ry="90" fill="url(#glowAmber)"/>
+  <ellipse cx="940" cy="460" rx="220" ry="95" fill="url(#glowGreen)"/>
+
+  <!-- Header -->
+  <text x="600" y="50" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800">Rolling DP + Last-Seen Jump — Total Appeal of A String</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16">Example: s = "abbca"  |  Transition: curr_dp[i] = curr_dp[i - 1] + (i - last_seen[s[i]])  |  Total = 28</text>
+
+  <!-- Top Card: Isometric Character Cubes & Last-Seen Arcs -->
+  <rect x="44" y="106" width="1112" height="260" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="138" fill="#38bdf8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" letter-spacing="1">ISOMETRIC STRING TAPE &amp; LAST_SEEN[c] BACKWARD POINTERS</text>
+
+  <!-- Arc from i=2 ('b') back to i=1 ('b') -->
+  <path d="M 590 198 C 565 148, 455 148, 430 198" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrowAmber)"/>
+  <rect x="462" y="138" width="96" height="24" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="510" y="154" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">2 - 1 = +1</text>
+
+  <!-- Arc from i=4 ('a') back to i=0 ('a') -->
+  <path d="M 940 198 C 860 112, 330 112, 240 198" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrowCyan)"/>
+  <rect x="556" y="114" width="108" height="24" rx="6" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="610" y="130" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">4 - 0 = +4</text>
+
+  <!-- 5 Isometric Cubes for s = "abbca" -->
+  <!-- Cube 0: 'a' at x=230, y=230 -->
+  <g transform="translate(230, 235)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="url(#cyanTop)"/>
+    <polygon points="-44,-6 0,12 0,56 -44,38" fill="#0369a1"/>
+    <polygon points="44,-6 0,12 0,56 44,38" fill="#075985"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">a</text>
+    <text x="0" y="78" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">i = 0 (prev = -1)</text>
+    <text x="0" y="97" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">+1 new start</text>
+  </g>
+
+  <!-- Cube 1: 'b' at x=415, y=235 -->
+  <g transform="translate(415, 235)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="url(#amberTop)"/>
+    <polygon points="-44,-6 0,12 0,56 -44,38" fill="#b45309"/>
+    <polygon points="44,-6 0,12 0,56 44,38" fill="#92400e"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">b</text>
+    <text x="0" y="78" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">i = 1 (prev = -1)</text>
+    <text x="0" y="97" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">+2 new starts</text>
+  </g>
+
+  <!-- Cube 2: 'b' at x=600, y=235 -->
+  <g transform="translate(600, 235)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="url(#amberTop)"/>
+    <polygon points="-44,-6 0,12 0,56 -44,38" fill="#b45309"/>
+    <polygon points="44,-6 0,12 0,56 44,38" fill="#92400e"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">b</text>
+    <text x="0" y="78" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">i = 2 (prev = 1)</text>
+    <text x="0" y="97" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">+1 new start</text>
+  </g>
+
+  <!-- Cube 3: 'c' at x=785, y=235 -->
+  <g transform="translate(785, 235)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="url(#violetTop)"/>
+    <polygon points="-44,-6 0,12 0,56 -44,38" fill="#6d28d9"/>
+    <polygon points="44,-6 0,12 0,56 44,38" fill="#5b21b6"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">c</text>
+    <text x="0" y="78" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">i = 3 (prev = -1)</text>
+    <text x="0" y="97" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">+4 new starts</text>
+  </g>
+
+  <!-- Cube 4: 'a' at x=970, y=235 -->
+  <g transform="translate(970, 235)">
+    <polygon points="0,-24 44,-6 0,12 -44,-6" fill="url(#cyanTop)"/>
+    <polygon points="-44,-6 0,12 0,56 -44,38" fill="#0369a1"/>
+    <polygon points="44,-6 0,12 0,56 44,38" fill="#075985"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="800">a</text>
+    <text x="0" y="78" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">i = 4 (prev = 0)</text>
+    <text x="0" y="97" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">+4 new starts</text>
+  </g>
+
+  <!-- Bottom Left Card: 3D Isometric DP Columns -->
+  <rect x="44" y="388" width="760" height="248" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="420" fill="#10b981" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" letter-spacing="1">3D DP STATE COLUMNS: curr_dp (SUM OF APPEALS ENDING AT i)</text>
+
+  <!-- Bar 0: height 14 (value 1) -->
+  <g transform="translate(150, 580)">
+    <polygon points="0,-26 30,-14 0,-2 -30,-14" fill="url(#emeraldTop)"/>
+    <polygon points="-30,-14 0,-2 0,12 -30,0" fill="#059669"/>
+    <polygon points="30,-14 0,-2 0,12 30,0" fill="#047857"/>
+    <text x="0" y="-34" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="800">dp=1</text>
+    <text x="0" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">i=0 ("a")</text>
+  </g>
+
+  <!-- Bar 1: height 36 (value 3) -->
+  <g transform="translate(290, 580)">
+    <polygon points="0,-48 30,-36 0,-24 -30,-36" fill="url(#emeraldTop)"/>
+    <polygon points="-30,-36 0,-24 0,12 -30,0" fill="#059669"/>
+    <polygon points="30,-36 0,-24 0,12 30,0" fill="#047857"/>
+    <text x="0" y="-56" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="800">dp=3</text>
+    <text x="0" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">i=1 ("ab")</text>
+  </g>
+
+  <!-- Bar 2: height 48 (value 4) -->
+  <g transform="translate(430, 580)">
+    <polygon points="0,-60 30,-48 0,-36 -30,-48" fill="url(#emeraldTop)"/>
+    <polygon points="-30,-48 0,-36 0,12 -30,0" fill="#059669"/>
+    <polygon points="30,-48 0,-36 0,12 30,0" fill="#047857"/>
+    <text x="0" y="-68" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="800">dp=4</text>
+    <text x="0" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">i=2 ("abb")</text>
+  </g>
+
+  <!-- Bar 3: height 92 (value 8) -->
+  <g transform="translate(570, 580)">
+    <polygon points="0,-104 30,-92 0,-80 -30,-92" fill="url(#emeraldTop)"/>
+    <polygon points="-30,-92 0,-80 0,12 -30,0" fill="#059669"/>
+    <polygon points="30,-92 0,-80 0,12 30,0" fill="#047857"/>
+    <text x="0" y="-112" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="800">dp=8</text>
+    <text x="0" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">i=3 ("abbc")</text>
+  </g>
+
+  <!-- Bar 4: height 136 (value 12) -->
+  <g transform="translate(710, 580)">
+    <polygon points="0,-148 30,-136 0,-124 -30,-136" fill="url(#emeraldTop)"/>
+    <polygon points="-30,-136 0,-124 0,12 -30,0" fill="#059669"/>
+    <polygon points="30,-136 0,-124 0,12 30,0" fill="#047857"/>
+    <text x="0" y="-156" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="800">dp=12</text>
+    <text x="0" y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">i=4 ("abbca")</text>
+  </g>
+
+  <!-- Bottom Right Card: Total Appeal Summary -->
+  <rect x="826" y="388" width="330" height="248" rx="18" fill="url(#cardGrad)" stroke="#10b981" stroke-width="1.6"/>
+  <text x="991" y="424" text-anchor="middle" fill="#6ee7b7" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" letter-spacing="1">FINAL AGGREGATION</text>
+
+  <text x="991" y="468" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="700">1 + 3 + 4 + 8 + 12</text>
+  <text x="991" y="532" text-anchor="middle" fill="#10b981" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="800">= 28</text>
+
+  <rect x="854" y="556" width="274" height="58" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <text x="991" y="580" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="700">Time: O(n)  |  Space: O(1)</text>
+  <text x="991" y="601" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Only last_seen[26] + 2 scalars</text>
+</svg>
