@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#16223b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeTopCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="cubeTopAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="cubeTopSlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="cubeTopEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <marker id="arrowCyan" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowEmerald" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <ellipse cx="320" cy="240" rx="280" ry="130" fill="url(#cyanHalo)"/>
+  <ellipse cx="860" cy="290" rx="290" ry="140" fill="url(#cyanHalo)"/>
+
+  <!-- Header -->
+  <text x="600" y="48" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800">Parity Toggle &amp; Ordered Sweep — Toggle Light Bulbs (LC 3842)</text>
+  <text x="600" y="76" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16">Example: bulbs = [10, 30, 20, 10]  |  ODD toggles = ON (1), EVEN toggles = OFF (0)</text>
+
+  <!-- Left Panel: Input Stream -->
+  <rect x="44" y="102" width="330" height="295" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="209" y="132" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="16" font-weight="700">1. Input Toggle Stream</text>
+
+  <!-- 4 Isometric Token Blocks -->
+  <!-- Token 10 (i=0) -->
+  <g transform="translate(115, 190)">
+    <polygon points="0,-24 44,-8 0,8 -44,-8" fill="url(#cubeTopCyan)" stroke="#bae6fd" stroke-width="1"/>
+    <polygon points="-44,-8 0,8 0,32 -44,16" fill="#0369a1"/>
+    <polygon points="44,-8 0,8 0,32 44,16" fill="#075985"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#082f49" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">10</text>
+    <text x="0" y="48" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">i=0: OFF -&gt; ON</text>
+  </g>
+  <!-- Token 30 (i=1) -->
+  <g transform="translate(295, 190)">
+    <polygon points="0,-24 44,-8 0,8 -44,-8" fill="url(#cubeTopAmber)" stroke="#fef08a" stroke-width="1"/>
+    <polygon points="-44,-8 0,8 0,32 -44,16" fill="#b45309"/>
+    <polygon points="44,-8 0,8 0,32 44,16" fill="#92400e"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">30</text>
+    <text x="0" y="48" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="12">i=1: OFF -&gt; ON</text>
+  </g>
+  <!-- Token 20 (i=2) -->
+  <g transform="translate(115, 305)">
+    <polygon points="0,-24 44,-8 0,8 -44,-8" fill="url(#cubeTopAmber)" stroke="#fef08a" stroke-width="1"/>
+    <polygon points="-44,-8 0,8 0,32 -44,16" fill="#b45309"/>
+    <polygon points="44,-8 0,8 0,32 44,16" fill="#92400e"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">20</text>
+    <text x="0" y="48" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="12">i=2: OFF -&gt; ON</text>
+  </g>
+  <!-- Token 10 (i=3) -->
+  <g transform="translate(295, 305)">
+    <polygon points="0,-24 44,-8 0,8 -44,-8" fill="url(#cubeTopSlate)" stroke="#94a3b8" stroke-width="1"/>
+    <polygon points="-44,-8 0,8 0,32 -44,16" fill="#1e293b"/>
+    <polygon points="44,-8 0,8 0,32 44,16" fill="#0f172a"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">10</text>
+    <text x="0" y="48" text-anchor="middle" fill="#f87171" font-family="JetBrains Mono, monospace" font-size="12">i=3: ON -&gt; OFF</text>
+  </g>
+
+  <!-- Arrow from Stream to Isometric Bulb Array -->
+  <line x1="382" y1="248" x2="430" y2="248" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrowCyan)"/>
+
+  <!-- Right Panel: 3D Isometric Bulb Array is_on[1..100] -->
+  <rect x="438" y="102" width="718" height="295" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="797" y="132" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="16" font-weight="700">2. Fixed-Domain Boolean Array: is_on[1..100] (Index Order = Sorted)</text>
+
+  <!-- Isometric Baseboard -->
+  <polygon points="478,290 1118,290 1078,342 438,342" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Bulb 1 (OFF) -->
+  <g transform="translate(515, 255)">
+    <polygon points="0,-18 36,-4 0,10 -36,-4" fill="url(#cubeTopSlate)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-36,-4 0,10 0,28 -36,14" fill="#1e293b"/>
+    <polygon points="36,-4 0,10 0,28 36,14" fill="#0f172a"/>
+    <circle cx="0" cy="-34" r="18" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">0</text>
+    <text x="0" y="45" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">idx 1</text>
+  </g>
+
+  <!-- Bulb 10 (OFF - toggled twice) -->
+  <g transform="translate(635, 255)">
+    <polygon points="0,-18 36,-4 0,10 -36,-4" fill="url(#cubeTopSlate)" stroke="#f87171" stroke-width="1.2"/>
+    <polygon points="-36,-4 0,10 0,28 -36,14" fill="#334155"/>
+    <polygon points="36,-4 0,10 0,28 36,14" fill="#1e293b"/>
+    <circle cx="0" cy="-34" r="19" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">0</text>
+    <text x="0" y="45" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">idx 10 (2x)</text>
+  </g>
+
+  <!-- Bulb 20 (ON - toggled once) -->
+  <g transform="translate(775, 255)">
+    <circle cx="0" cy="-36" r="42" fill="url(#amberHalo)"/>
+    <polygon points="0,-18 36,-4 0,10 -36,-4" fill="url(#cubeTopAmber)" stroke="#fef08a" stroke-width="1.5"/>
+    <polygon points="-36,-4 0,10 0,28 -36,14" fill="#b45309"/>
+    <polygon points="36,-4 0,10 0,28 36,14" fill="#92400e"/>
+    <circle cx="0" cy="-34" r="20" fill="#fde047" stroke="#fef9c3" stroke-width="2"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">1</text>
+    <text x="0" y="45" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">idx 20 (1x)</text>
+  </g>
+
+  <!-- Bulb 30 (ON - toggled once) -->
+  <g transform="translate(915, 255)">
+    <circle cx="0" cy="-36" r="42" fill="url(#amberHalo)"/>
+    <polygon points="0,-18 36,-4 0,10 -36,-4" fill="url(#cubeTopAmber)" stroke="#fef08a" stroke-width="1.5"/>
+    <polygon points="-36,-4 0,10 0,28 -36,14" fill="#b45309"/>
+    <polygon points="36,-4 0,10 0,28 36,14" fill="#92400e"/>
+    <circle cx="0" cy="-34" r="20" fill="#fde047" stroke="#fef9c3" stroke-width="2"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">1</text>
+    <text x="0" y="45" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">idx 30 (1x)</text>
+  </g>
+
+  <!-- Bulb 100 (OFF) -->
+  <g transform="translate(1055, 255)">
+    <polygon points="0,-18 36,-4 0,10 -36,-4" fill="url(#cubeTopSlate)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-36,-4 0,10 0,28 -36,14" fill="#1e293b"/>
+    <polygon points="36,-4 0,10 0,28 36,14" fill="#0f172a"/>
+    <circle cx="0" cy="-34" r="18" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">0</text>
+    <text x="0" y="45" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">idx 100</text>
+  </g>
+
+  <!-- Sweep Arrow -->
+  <line x1="490" y1="368" x2="1085" y2="368" stroke="#34d399" stroke-width="3" marker-end="url(#arrowEmerald)"/>
+  <text x="787" y="360" text-anchor="middle" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="13" font-weight="700">Ascending Sweep b = 1 .. max(bulbs)  -&gt;  Output: [20, 30]</text>
+
+  <!-- Bottom Summary Cards -->
+  <rect x="44" y="422" width="356" height="214" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="222" y="454" text-anchor="middle" fill="#f87171" font-family="Inter, sans-serif" font-size="16" font-weight="700">Approach 1: Brute Force</text>
+  <text x="222" y="482" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">Active-List Simulation + Sort</text>
+  <text x="222" y="516" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">if b in active: remove(b)</text>
+  <text x="222" y="538" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">else: append(b); sort()</text>
+  <rect x="92" y="566" width="260" height="44" rx="10" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.5"/>
+  <text x="222" y="593" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">Time: O(n^2)  |  Space: O(n)</text>
+
+  <rect x="422" y="422" width="356" height="214" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="600" y="454" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="16" font-weight="700">Approach 2: Better</text>
+  <text x="600" y="482" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">Sort + Parity Run-Length Grouping</text>
+  <text x="600" y="516" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">ordered = sorted(bulbs)</text>
+  <text x="600" y="538" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">emit x iff run_len(x) % 2 == 1</text>
+  <rect x="470" y="566" width="260" height="44" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="600" y="593" text-anchor="middle" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">Time: O(n log n)  |  Space: O(n)</text>
+
+  <rect x="800" y="422" width="356" height="214" rx="16" fill="url(#cardGrad)" stroke="#10b981" stroke-width="2"/>
+  <text x="978" y="454" text-anchor="middle" fill="#34d399" font-family="Inter, sans-serif" font-size="16" font-weight="800">Approach 3: Optimal</text>
+  <text x="978" y="482" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">Boolean Toggle Array + Sweep</text>
+  <text x="978" y="516" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="13">is_on[b] = not is_on[b]</text>
+  <text x="978" y="538" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="13">collect b in 1..max if is_on[b]</text>
+  <rect x="840" y="566" width="276" height="44" rx="10" fill="#064e3b" fill-opacity="0.55" stroke="#10b981"/>
+  <text x="978" y="593" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">Time: O(n + M)  |  Space: O(M)</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="100%" stop-color="#172542"/>
+    </linearGradient>
+    <linearGradient id="panel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="topBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="topViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ddd6fe"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="topGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <marker id="arrW" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="540" fill="url(#bg2)"/>
+  <text x="600" y="46" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800">Sorting + Parity Run Grouping vs Direct Counting Sweep</text>
+  <text x="600" y="74" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15">Why sorting groups identical bulbs while a bounded 1..100 array avoids O(n log n) comparisons</text>
+
+  <!-- Left Card: Sort + Run-Length Parity -->
+  <rect x="44" y="102" width="540" height="396" rx="16" fill="url(#panel2)" stroke="#334155" stroke-width="1.5"/>
+  <text x="314" y="136" text-anchor="middle" fill="#c4b5fd" font-family="Inter, sans-serif" font-size="18" font-weight="700">Approach 2: Sort -&gt; Run-Length Parity</text>
+  <text x="314" y="162" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">Input: [10, 30, 20, 10]  -&gt;  Sorted: [10, 10, 20, 30]</text>
+
+  <!-- Sorted 3D blocks -->
+  <g transform="translate(134, 240)">
+    <polygon points="0,-20 42,-6 0,8 -42,-6" fill="url(#topViolet)"/>
+    <polygon points="-42,-6 0,8 0,34 -42,20" fill="#5b21b6"/>
+    <polygon points="42,-6 0,8 0,34 42,20" fill="#4c1d95"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#1e1b4b" font-family="JetBrains Mono, monospace" font-size="15" font-weight="800">10</text>
+  </g>
+  <g transform="translate(226, 240)">
+    <polygon points="0,-20 42,-6 0,8 -42,-6" fill="url(#topViolet)"/>
+    <polygon points="-42,-6 0,8 0,34 -42,20" fill="#5b21b6"/>
+    <polygon points="42,-6 0,8 0,34 42,20" fill="#4c1d95"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#1e1b4b" font-family="JetBrains Mono, monospace" font-size="15" font-weight="800">10</text>
+  </g>
+  <rect x="86" y="292" width="188" height="32" rx="8" fill="#1e1b4b" stroke="#f87171"/>
+  <text x="180" y="313" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">len = 2 (EVEN) -&gt; skip</text>
+
+  <g transform="translate(362, 240)">
+    <polygon points="0,-20 42,-6 0,8 -42,-6" fill="url(#topGreen)"/>
+    <polygon points="-42,-6 0,8 0,34 -42,20" fill="#047857"/>
+    <polygon points="42,-6 0,8 0,34 42,20" fill="#065f46"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="15" font-weight="800">20</text>
+  </g>
+  <rect x="314" y="292" width="96" height="32" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="362" y="313" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">len=1 (ODD)</text>
+
+  <g transform="translate(486, 240)">
+    <polygon points="0,-20 42,-6 0,8 -42,-6" fill="url(#topGreen)"/>
+    <polygon points="-42,-6 0,8 0,34 -42,20" fill="#047857"/>
+    <polygon points="42,-6 0,8 0,34 42,20" fill="#065f46"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="15" font-weight="800">30</text>
+  </g>
+  <rect x="438" y="292" width="96" height="32" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="486" y="313" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">len=1 (ODD)</text>
+
+  <text x="314" y="378" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">Works even if bulb IDs were huge (e.g. 10^9) without</text>
+  <text x="314" y="400" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">needing a hash table or large counting array.</text>
+  <rect x="144" y="428" width="340" height="42" rx="10" fill="#0f172a" stroke="#8b5cf6"/>
+  <text x="314" y="454" text-anchor="middle" fill="#ddd6fe" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">Result: [20, 30]  |  O(n log n)</text>
+
+  <!-- Right Card: Boolean Array + Index Sweep -->
+  <rect x="616" y="102" width="540" height="396" rx="16" fill="url(#panel2)" stroke="#10b981" stroke-width="1.8"/>
+  <text x="886" y="136" text-anchor="middle" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="18" font-weight="800">Approach 3: Domain Toggle Array [1..100]</text>
+  <text x="886" y="162" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="13">is_on[b] ^= 1 in O(1) per toggle  -&gt;  sweep 1..max(bulbs)</text>
+
+  <!-- 3D Flip Sequence for index 10, 20, 30 -->
+  <g transform="translate(720, 238)">
+    <polygon points="0,-20 52,-5 0,10 -52,-5" fill="url(#topBlue)"/>
+    <polygon points="-52,-5 0,10 0,36 -52,21" fill="#0369a1"/>
+    <polygon points="52,-5 0,10 0,36 52,21" fill="#075985"/>
+    <text x="0" y="-1" text-anchor="middle" fill="#082f49" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">is_on[10]</text>
+    <text x="0" y="56" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12">0 -&gt; 1 -&gt; 0</text>
+  </g>
+  <g transform="translate(886, 238)">
+    <polygon points="0,-20 52,-5 0,10 -52,-5" fill="url(#topGreen)"/>
+    <polygon points="-52,-5 0,10 0,36 -52,21" fill="#047857"/>
+    <polygon points="52,-5 0,10 0,36 52,21" fill="#065f46"/>
+    <text x="0" y="-1" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">is_on[20]</text>
+    <text x="0" y="56" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12">0 -&gt; 1 (emit)</text>
+  </g>
+  <g transform="translate(1052, 238)">
+    <polygon points="0,-20 52,-5 0,10 -52,-5" fill="url(#topGreen)"/>
+    <polygon points="-52,-5 0,10 0,36 -52,21" fill="#047857"/>
+    <polygon points="52,-5 0,10 0,36 52,21" fill="#065f46"/>
+    <text x="0" y="-1" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">is_on[30]</text>
+    <text x="0" y="56" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12">0 -&gt; 1 (emit)</text>
+  </g>
+
+  <line x1="680" y1="330" x2="1090" y2="330" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrW)"/>
+  <text x="886" y="352" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">Indices 1..max(bulbs) are visited in ascending order,</text>
+  <text x="886" y="374" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">giving sorted output for free in O(n + M) time!</text>
+  <rect x="706" y="428" width="360" height="42" rx="10" fill="#064e3b" fill-opacity="0.55" stroke="#10b981"/>
+  <text x="886" y="454" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">Result: [20, 30]  |  O(n + M) Optimal</text>
+</svg>

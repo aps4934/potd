@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "question_id": "3842",
+  "title": "Toggle Light Bulbs",
+  "title_slug": "toggle-light-bulbs",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ]
+}
