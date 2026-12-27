@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "url": "https://leetcode.com/problems/traffic-signal-color/",
+  "question_id": "3894",
+  "title": "Traffic Signal Color",
+  "title_slug": "traffic-signal-color",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "String",
+      "slug": "string"
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation"
+    }
+  ]
+}

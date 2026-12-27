@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fca5a5" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="topOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="topRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fca5a5"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="topSlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <marker id="arrowSky" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#f87171"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <circle cx="235" cy="310" r="210" fill="url(#greenGlow)" opacity="0.18"/>
+  <circle cx="820" cy="295" rx="280" r="240" fill="url(#redGlow)" opacity="0.16"/>
+
+  <!-- Header -->
+  <text x="600" y="48" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800">Disjoint Signal Partition — Traffic Signal Color (LC 3894)</text>
+  <text x="600" y="76" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16">Domain: 0 &lt;= timer &lt;= 1000  |  Exact points {0}, {30} &amp; half-open interval (30, 90] map cleanly in O(1)</text>
+
+  <!-- Left Card: 3D Isometric Traffic Signal Tower -->
+  <rect x="44" y="102" width="356" height="408" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="222" y="132" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="16" font-weight="700">1. 3D Signal State Tower</text>
+
+  <!-- Isometric Pedestal Base -->
+  <g transform="translate(222, 466)">
+    <polygon points="0,-20 74,4 0,28 -74,4" fill="#334155" stroke="#475569" stroke-width="1"/>
+    <polygon points="-74,4 0,28 0,42 -74,18" fill="#1e293b"/>
+    <polygon points="74,4 0,28 0,42 74,18" fill="#0f172a"/>
+  </g>
+
+  <!-- Pole -->
+  <rect x="213" y="410" width="18" height="54" rx="4" fill="#475569" stroke="#64748b" stroke-width="1"/>
+
+  <!-- Isometric Signal Housing -->
+  <g transform="translate(222, 286)">
+    <!-- Front face -->
+    <polygon points="-64,-128 24,-102 24,128 -64,102" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <!-- Right side face -->
+    <polygon points="24,-102 68,-122 68,108 24,128" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <!-- Top cap -->
+    <polygon points="-64,-128 -20,-148 68,-122 24,-102" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  </g>
+
+  <!-- Red Lens (Top: 30 < timer <= 90) -->
+  <circle cx="202" cy="214" r="46" fill="url(#redGlow)"/>
+  <circle cx="202" cy="214" r="24" fill="#ef4444" stroke="#fecaca" stroke-width="2"/>
+  <text x="202" y="219" text-anchor="middle" fill="#450a0a" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">RED</text>
+  <text x="312" y="206" text-anchor="start" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">30 &lt; t &lt;= 90</text>
+  <text x="312" y="225" text-anchor="start" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">60 integers</text>
+
+  <!-- Orange Lens (Middle: timer == 30) -->
+  <circle cx="202" cy="292" r="42" fill="url(#orangeGlow)"/>
+  <circle cx="202" cy="292" r="24" fill="#f59e0b" stroke="#fef08a" stroke-width="2"/>
+  <text x="202" y="297" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">ORG</text>
+  <text x="312" y="285" text-anchor="start" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">t == 30</text>
+  <text x="312" y="304" text-anchor="start" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">Exact point</text>
+
+  <!-- Green Lens (Bottom: timer == 0) -->
+  <circle cx="202" cy="370" r="42" fill="url(#greenGlow)"/>
+  <circle cx="202" cy="370" r="24" fill="#10b981" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="202" y="375" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">GRN</text>
+  <text x="312" y="363" text-anchor="start" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">t == 0</text>
+  <text x="312" y="382" text-anchor="start" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">Exact point</text>
+
+  <!-- Connector Arrow -->
+  <line x1="406" y1="305" x2="444" y2="305" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrowSky)"/>
+
+  <!-- Right Card: 3D Isometric Partition of [0..1000] -->
+  <rect x="452" y="102" width="704" height="408" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="804" y="132" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="16" font-weight="700">2. Disjoint Domain Partition Across [0 .. 1000]</text>
+
+  <!-- Isometric Base Platform -->
+  <polygon points="486,320 1124,320 1094,368 456,368" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Segment A: timer = 0 (Green Prism) -->
+  <g transform="translate(520, 292)">
+    <polygon points="0,-32 34,-18 0,-4 -34,-18" fill="url(#topGreen)" stroke="#a7f3d0" stroke-width="1.2"/>
+    <polygon points="-34,-18 0,-4 0,34 -34,20" fill="#059669"/>
+    <polygon points="34,-18 0,-4 0,34 34,20" fill="#047857"/>
+    <text x="0" y="-14" text-anchor="middle" fill="#022c22" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">0</text>
+    <text x="0" y="58" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">"Green"</text>
+  </g>
+
+  <!-- Segment B: 1..29 (Invalid Gap) -->
+  <g transform="translate(625, 306)">
+    <polygon points="0,-18 54,4 0,26 -54,4" fill="url(#topSlate)" stroke="#64748b" stroke-width="1"/>
+    <polygon points="-54,4 0,26 0,40 -54,18" fill="#1e293b"/>
+    <polygon points="54,4 0,26 0,40 54,18" fill="#0f172a"/>
+    <text x="0" y="8" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">1..29</text>
+    <text x="0" y="56" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">"Invalid"</text>
+  </g>
+
+  <!-- Example 2 Marker: timer = 5 -->
+  <path d="M625,212 L625,286" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="556" y="168" width="138" height="44" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="625" y="187" text-anchor="middle" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Ex 2: timer = 5</text>
+  <text x="625" y="204" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">-&gt; "Invalid"</text>
+
+  <!-- Segment C: timer = 30 (Orange Prism) -->
+  <g transform="translate(728, 292)">
+    <polygon points="0,-32 34,-18 0,-4 -34,-18" fill="url(#topOrange)" stroke="#fef08a" stroke-width="1.2"/>
+    <polygon points="-34,-18 0,-4 0,34 -34,20" fill="#d97706"/>
+    <polygon points="34,-18 0,-4 0,34 34,20" fill="#b45309"/>
+    <text x="0" y="-14" text-anchor="middle" fill="#451a03" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800">30</text>
+    <text x="0" y="58" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">"Orange"</text>
+  </g>
+
+  <!-- Segment D: 31..90 (Wide Red Slab) -->
+  <g transform="translate(866, 286)">
+    <polygon points="-78,-22 48,-22 86,2 -40,2" fill="url(#topRed)" stroke="#fecaca" stroke-width="1.2"/>
+    <polygon points="-40,2 86,2 86,44 -40,44" fill="#dc2626"/>
+    <polygon points="-78,-22 -40,2 -40,44 -78,20" fill="#b91c1c"/>
+    <text x="8" y="-6" text-anchor="middle" fill="#450a0a" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">31 .. 90</text>
+    <text x="20" y="68" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">"Red" (30 &lt; t &lt;= 90)</text>
+  </g>
+
+  <!-- Example 1 Marker: timer = 60 -->
+  <path d="M876,212 L876,262" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <rect x="802" y="164" width="148" height="44" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="876" y="183" text-anchor="middle" fill="#fecaca" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Ex 1: timer = 60</text>
+  <text x="876" y="200" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12">-&gt; "Red"</text>
+
+  <!-- Segment E: 91..1000 (Invalid Tail) -->
+  <g transform="translate(1038, 306)">
+    <polygon points="0,-18 66,4 0,26 -66,4" fill="url(#topSlate)" stroke="#64748b" stroke-width="1"/>
+    <polygon points="-66,4 0,26 0,40 -66,18" fill="#1e293b"/>
+    <polygon points="66,4 0,26 0,40 66,18" fill="#0f172a"/>
+    <text x="0" y="8" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">91..1000</text>
+    <text x="0" y="56" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="12">"Invalid"</text>
+  </g>
+
+  <!-- Boundary Callouts Box inside Right Card -->
+  <rect x="480" y="406" width="648" height="84" rx="12" fill="#0b1220" stroke="#334155" stroke-width="1.2"/>
+  <text x="502" y="432" fill="#38bdf8" font-family="Inter, sans-serif" font-size="14" font-weight="700">Critical Boundary Checks</text>
+  <text x="502" y="455" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="13">t = 0 -&gt; "Green"  |  t = 29 -&gt; "Invalid"  |  t = 30 -&gt; "Orange"</text>
+  <text x="502" y="476" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="13">t = 31 -&gt; "Red"   |  t = 90 -&gt; "Red"      |  t = 91 -&gt; "Invalid"</text>
+
+  <!-- Footer Summary Bar -->
+  <rect x="44" y="532" width="1112" height="112" rx="16" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="566" fill="#38bdf8" font-family="Inter, sans-serif" font-size="16" font-weight="700">Why Direct Dispatch is Optimal</text>
+  <text x="72" y="594" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">- The 3 valid conditions {0}, {30}, and (30, 90] never overlap, so evaluation order among them does not create conflicts.</text>
+  <text x="72" y="619" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">- Optimal Solution performs at most 3 integer comparisons: O(1) Time, O(1) Space (zero loops, zero heap allocations).</text>
+</svg>
