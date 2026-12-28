@@ -47,12 +47,12 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `28` | [**String**](topics/string/) | `257` | `13` |
+| [**Array**](topics/array/) | `662` | `29` | [**String**](topics/string/) | `257` | `13` |
 | [**Hash Table**](topics/hash-table/) | `249` | `11` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `9` |
 | [**Sorting**](topics/sorting/) | `180` | `10` | [**Math**](topics/math/) | `174` | `6` |
 | [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `2` | [**Matrix**](topics/matrix/) | `103` | `3` |
-| [**Prefix Sum**](topics/prefix-sum/) | `96` | `6` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
+| [**Prefix Sum**](topics/prefix-sum/) | `96` | `7` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `4` |
 | [**Simulation**](topics/simulation/) | `81` | `2` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `2` |
 | [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |

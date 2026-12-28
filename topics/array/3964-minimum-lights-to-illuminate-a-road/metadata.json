@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+  "question_id": "3964",
+  "title": "Minimum Lights to Illuminate a Road",
+  "title_slug": "minimum-lights-to-illuminate-a-road",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum"
+    }
+  ]
+}

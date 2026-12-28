@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardSlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="cubeRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="cubeAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="cubeGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#bgGrad)"/>
+
+  <text x="600" y="46" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800">Three Approaches Compared — Range Marking vs Intervals vs Difference Array</text>
+  <text x="600" y="74" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15">From O(n^2) per-cell loops to O(n log n) gap arithmetic to O(n) single-sweep prefix sums</text>
+
+  <!-- Card 1: Brute Force -->
+  <rect x="40" y="106" width="352" height="454" rx="16" fill="url(#cardSlate)" stroke="#ef4444" stroke-width="1.5" stroke-opacity="0.65"/>
+  <rect x="64" y="126" width="122" height="26" rx="13" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+  <text x="125" y="143" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">APPROACH 1</text>
+  <text x="64" y="182" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="800">Direct Range Marking</text>
+  <text x="64" y="206" fill="#94a3b8" font-family="Inter, sans-serif" font-size="13">Brute Force · O(n^2) Time · O(n) Space</text>
+
+  <!-- 3D Isometric stack representing nested O(n^2) fills -->
+  <g transform="translate(216, 305)">
+    <!-- Layer 3 (Bottom wide) -->
+    <polygon points="0,-20 96,10 0,40 -96,10" fill="url(#cubeRed)" opacity="0.55" stroke="#fca5a5" stroke-width="1"/>
+    <polygon points="-96,10 0,40 0,58 -96,28" fill="#7f1d1d"/>
+    <polygon points="96,10 0,40 0,58 96,28" fill="#450a0a"/>
+    <!-- Layer 2 -->
+    <polygon points="0,-46 96,-16 0,14 -96,-16" fill="url(#cubeRed)" opacity="0.78" stroke="#fca5a5" stroke-width="1"/>
+    <polygon points="-96,-16 0,14 0,32 -96,2" fill="#991b1b"/>
+    <polygon points="96,-16 0,14 0,32 96,2" fill="#7f1d1d"/>
+    <!-- Layer 1 (Top) -->
+    <polygon points="0,-72 96,-42 0,-12 -96,-42" fill="url(#cubeRed)" stroke="#fecaca" stroke-width="1.2"/>
+    <polygon points="-96,-42 0,-12 0,6 -96,-24" fill="#b91c1c"/>
+    <polygon points="96,-42 0,-12 0,6 96,-24" fill="#991b1b"/>
+    <text x="0" y="-38" text-anchor="middle" fill="#fff1f2" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">for k in [L..R]</text>
+  </g>
+
+  <rect x="64" y="392" width="304" height="142" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="80" y="420" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">1. visible = [False] * n</text>
+  <text x="80" y="446" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">2. Loop k from L to R per bulb</text>
+  <text x="80" y="472" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">3. Scan i; if dark: i += 3</text>
+  <text x="80" y="508" fill="#f87171" font-family="Inter, sans-serif" font-size="12" font-weight="700">TLE risk when n = 10^5, v ~ n</text>
+
+  <!-- Card 2: Better -->
+  <rect x="424" y="106" width="352" height="454" rx="16" fill="url(#cardSlate)" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.75"/>
+  <rect x="448" y="126" width="122" height="26" rx="13" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="509" y="143" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">APPROACH 2</text>
+  <text x="448" y="182" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="800">Sort Intervals + Gap Ceil</text>
+  <text x="448" y="206" fill="#94a3b8" font-family="Inter, sans-serif" font-size="13">Better · O(n log n) Time · O(n) Space</text>
+
+  <!-- 3D Isometric intervals + gap -->
+  <g transform="translate(600, 300)">
+    <!-- Left interval block -->
+    <polygon points="-74,-34 -16,-14 -46,2 -104,-18" fill="url(#cubeAmber)" stroke="#fde68a" stroke-width="1.2"/>
+    <polygon points="-104,-18 -46,2 -46,22 -104,2" fill="#b45309"/>
+    <polygon points="-46,2 -16,-14 -16,6 -46,22" fill="#92400e"/>
+    <!-- Gap block (dark dashed) -->
+    <polygon points="-8,-11 32,2 2,18 -38,5" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="-3" y="8" text-anchor="middle" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">gap</text>
+    <!-- Right interval block -->
+    <polygon points="44,6 106,27 76,43 14,22" fill="url(#cubeAmber)" stroke="#fde68a" stroke-width="1.2"/>
+    <polygon points="14,22 76,43 76,63 14,42" fill="#b45309"/>
+    <polygon points="76,43 106,27 106,47 76,63" fill="#92400e"/>
+  </g>
+
+  <rect x="448" y="392" width="304" height="142" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="464" y="420" fill="#fde68a" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">1. Collect &amp; sort [L, R]</text>
+  <text x="464" y="446" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">2. Merge overlapping intervals</text>
+  <text x="464" y="472" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">3. added += (gap_len + 2) // 3</text>
+  <text x="464" y="508" fill="#fbbf24" font-family="Inter, sans-serif" font-size="12" font-weight="700">Fast (n log n), extra sort overhead</text>
+
+  <!-- Card 3: Optimal -->
+  <rect x="808" y="106" width="352" height="454" rx="16" fill="url(#cardSlate)" stroke="#10b981" stroke-width="2"/>
+  <rect x="832" y="126" width="142" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="903" y="143" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">APPROACH 3 (BEST)</text>
+  <text x="832" y="182" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="800">Diff Array + Prefix Sweep</text>
+  <text x="832" y="206" fill="#94a3b8" font-family="Inter, sans-serif" font-size="13">Optimal · O(n) Time · O(n) Space</text>
+
+  <!-- 3D Isometric O(1) endpoints + single sweep -->
+  <g transform="translate(984, 300)">
+    <!-- Flat continuous green road bar -->
+    <polygon points="0,-34 114,4 0,42 -114,4" fill="url(#cubeGreen)" stroke="#a7f3d0" stroke-width="1.5"/>
+    <polygon points="-114,4 0,42 0,62 -114,24" fill="#047857"/>
+    <polygon points="114,4 0,42 0,62 114,24" fill="#065f46"/>
+    <!-- +1 / -1 endpoint pins -->
+    <circle cx="-62" cy="-2" r="16" fill="#064e3b" stroke="#a7f3d0" stroke-width="2"/>
+    <text x="-62" y="2" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">+1</text>
+    <circle cx="62" cy="10" r="16" fill="#064e3b" stroke="#a7f3d0" stroke-width="2"/>
+    <text x="62" y="14" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">-1</text>
+    <text x="0" y="9" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">O(n)</text>
+  </g>
+
+  <rect x="832" y="392" width="304" height="142" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="848" y="420" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">1. diff[L]+=1; diff[R+1]-=1</text>
+  <text x="848" y="446" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">2. Sweep i: active += diff[i]</text>
+  <text x="848" y="472" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="12">3. Dark &amp;&amp; i &gt; until =&gt; +1, +2</text>
+  <text x="848" y="508" fill="#34d399" font-family="Inter, sans-serif" font-size="12" font-weight="700">Strict linear O(n), passes n=10^5!</text>
+</svg>
