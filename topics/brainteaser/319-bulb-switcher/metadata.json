@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "url": "https://leetcode.com/problems/bulb-switcher/",
+  "question_id": "319",
+  "title": "Bulb Switcher",
+  "title_slug": "bulb-switcher",
+  "difficulty": "Medium",
+  "topics": [
+    {
+      "name": "Math",
+      "slug": "math"
+    },
+    {
+      "name": "Brainteaser",
+      "slug": "brainteaser"
+    }
+  ]
+}

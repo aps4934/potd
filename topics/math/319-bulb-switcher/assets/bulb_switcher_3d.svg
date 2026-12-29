@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bulbOnGrad" cx="42%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="45%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </radialGradient>
+    <radialGradient id="bulbOffGrad" cx="40%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="65%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <linearGradient id="pedOnTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="pedOffTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cyanPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" fill="url(#bgGrad)"/>
+
+  <!-- Header -->
+  <text x="600" y="48" text-anchor="middle" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800">LeetCode 319: Bulb Switcher — 3D Isometric State View (n = 9)</text>
+  <text x="600" y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16">Only perfect squares (1², 2², 3²) receive an odd number of toggles and stay ON → floor(sqrt(9)) = 3</text>
+
+  <!-- Top Stage Card -->
+  <rect x="44" y="102" width="1112" height="312" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="134" fill="#38bdf8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">FINAL BULB STATES AFTER 9 ROUNDS (EACH ROUND r TOGGLES MULTIPLES OF r)</text>
+
+  <!-- Halos behind bulbs 1, 4, 9 -->
+  <circle cx="132" cy="222" r="68" fill="url(#amberHalo)"/>
+  <circle cx="483" cy="222" r="68" fill="url(#amberHalo)"/>
+  <circle cx="1068" cy="222" r="68" fill="url(#amberHalo)"/>
+
+  <!-- Bulb 1 (ON - 1^2) cx=132 -->
+  <g transform="translate(132, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOnTop)" stroke="#fef3c7" stroke-width="1.2"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#92400e"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#b45309"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOnGrad)" stroke="#fef08a" stroke-width="2"/>
+    <path d="M-8,12 L-5,-6 L0,2 L5,-6 L8,12" fill="none" stroke="#fffbeb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="15" font-weight="800">#1 (1²)</text>
+    <text x="0" y="114" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="13" font-weight="700">ON (1 toggle)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">{1}</text>
+  </g>
+
+  <!-- Bulb 2 (OFF) cx=249 -->
+  <g transform="translate(249, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#2</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (2)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 2}</text>
+  </g>
+
+  <!-- Bulb 3 (OFF) cx=366 -->
+  <g transform="translate(366, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#3</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (2)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 3}</text>
+  </g>
+
+  <!-- Bulb 4 (ON - 2^2) cx=483 -->
+  <g transform="translate(483, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOnTop)" stroke="#fef3c7" stroke-width="1.2"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#92400e"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#b45309"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOnGrad)" stroke="#fef08a" stroke-width="2"/>
+    <path d="M-8,12 L-5,-6 L0,2 L5,-6 L8,12" fill="none" stroke="#fffbeb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="15" font-weight="800">#4 (2²)</text>
+    <text x="0" y="114" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="13" font-weight="700">ON (3 toggles)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">{1, 2, 4}</text>
+  </g>
+
+  <!-- Bulb 5 (OFF) cx=600 -->
+  <g transform="translate(600, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#5</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (2)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 5}</text>
+  </g>
+
+  <!-- Bulb 6 (OFF) cx=717 -->
+  <g transform="translate(717, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#6</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (4)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 2, 3, 6}</text>
+  </g>
+
+  <!-- Bulb 7 (OFF) cx=834 -->
+  <g transform="translate(834, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#7</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (2)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 7}</text>
+  </g>
+
+  <!-- Bulb 8 (OFF) cx=951 -->
+  <g transform="translate(951, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOffTop)" stroke="#475569" stroke-width="1"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#0f172a"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#1e293b"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#475569"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOffGrad)" stroke="#475569" stroke-width="1.5"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15" font-weight="700">#8</text>
+    <text x="0" y="114" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="13" font-weight="700">OFF (4)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="11">{1, 2, 4, 8}</text>
+  </g>
+
+  <!-- Bulb 9 (ON - 3^2) cx=1068 -->
+  <g transform="translate(1068, 222)">
+    <polygon points="0,38 42,56 0,74 -42,56" fill="url(#pedOnTop)" stroke="#fef3c7" stroke-width="1.2"/>
+    <polygon points="-42,56 0,74 0,94 -42,76" fill="#92400e"/>
+    <polygon points="42,56 0,74 0,94 42,76" fill="#b45309"/>
+    <rect x="-11" y="28" width="22" height="14" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="0" cy="-2" r="30" fill="url(#bulbOnGrad)" stroke="#fef08a" stroke-width="2"/>
+    <path d="M-8,12 L-5,-6 L0,2 L5,-6 L8,12" fill="none" stroke="#fffbeb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="-42" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="15" font-weight="800">#9 (3²)</text>
+    <text x="0" y="114" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="13" font-weight="700">ON (3 toggles)</text>
+    <text x="0" y="132" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">{1, 3, 9}</text>
+  </g>
+
+  <!-- Bottom Card Left: Round-by-Round Summary -->
+  <rect x="44" y="438" width="680" height="202" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="472" fill="#10b981" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">WHY ONLY PERFECT SQUARES SURVIVE</text>
+
+  <text x="72" y="506" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="15" font-weight="600">• Bulb k starts OFF and flips in round r iff r divides k.</text>
+  <text x="72" y="536" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="15">• Every factor d &lt; sqrt(k) pairs uniquely with k / d &gt; sqrt(k) → flips twice (net 0).</text>
+  <text x="72" y="566" fill="#fde68a" font-family="Inter, sans-serif" font-size="15" font-weight="600">• Only when k = m² does factor m pair with ITSELF → odd total flips → stays ON!</text>
+  <text x="72" y="606" fill="#38bdf8" font-family="Inter, sans-serif" font-size="15" font-weight="700">• Count of perfect squares m² &lt;= n is simply m = floor(sqrt(n)).</text>
+
+  <!-- Bottom Card Right: Formula & Complexity Box -->
+  <rect x="748" y="438" width="408" height="202" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="776" y="472" fill="#f59e0b" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">O(1) CLOSED-FORM SOLUTION</text>
+
+  <rect x="776" y="492" width="352" height="58" rx="12" fill="url(#cyanPill)" opacity="0.92"/>
+  <text x="952" y="528" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="800">answer = isqrt(n)</text>
+
+  <text x="776" y="582" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">• Brute Force Sim: O(n log n) time, O(n) space</text>
+  <text x="776" y="606" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">• Binary Search: O(log n) time, O(1) space</text>
+  <text x="776" y="630" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="14" font-weight="700">• Optimal isqrt(n): O(1) time (32-bit), O(1) space</text>
+</svg>
