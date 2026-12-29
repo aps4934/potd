@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.97"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeCyanTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="cubeEmeraldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cubeAmberTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="cubeSlateTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrowSky" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowEmerald" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowMuted" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <circle cx="290" cy="340" r="240" fill="url(#cyanGlow)" opacity="0.16"/>
+  <circle cx="880" cy="350" r="260" fill="url(#amberGlow)" opacity="0.14"/>
+
+  <!-- Subtle isometric grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="0" y1="480" x2="1200" y2="480"/>
+    <line x1="200" y1="0" x2="200" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="800" y1="0" x2="800" y2="675"/>
+    <line x1="1000" y1="0" x2="1000" y2="675"/>
+  </g>
+
+  <!-- Header -->
+  <text x="56" y="54" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800">
+    3530. Maximum Profit from Valid Topological Order in DAG
+  </text>
+  <text x="56" y="84" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="500">
+    Example 2: n = 3, edges = [[0, 1], [0, 2]], score = [1, 6, 3]  •  Bitmask DP over Valid Order Ideals
+  </text>
+
+  <!-- Left Panel: 3D Isometric DAG -->
+  <rect x="44" y="112" width="490" height="458" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="148" fill="#38bdf8" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    1. DAG PREREQUISITE BITMASKS
+  </text>
+
+  <!-- Cube 0 (Top center of left panel: x=289, y=220) -->
+  <g transform="translate(289, 232)">
+    <!-- Isometric Cube -->
+    <polygon points="0,-42 52,-16 0,10 -52,-16" fill="url(#cubeCyanTop)" stroke="#7dd3fc" stroke-width="1.5"/>
+    <polygon points="-52,-16 0,10 0,62 -52,36" fill="#0369a1" stroke="#38bdf8" stroke-width="1.2"/>
+    <polygon points="52,-16 0,10 0,62 52,36" fill="#075985" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="0" y="-12" text-anchor="middle" fill="#082f49" font-family="Inter, sans-serif" font-size="15" font-weight="800">Node 0</text>
+    <text x="-26" y="34" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="13" font-weight="700">s=1</text>
+    <text x="26" y="34" text-anchor="middle" fill="#bae6fd" font-family="monospace" font-size="12" font-weight="700">pos 1</text>
+    <rect x="66" y="-26" width="136" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="134" y="-6" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">prereq[0] = 000</text>
+  </g>
+
+  <!-- Arrows from Node 0 to Node 2 (left) and Node 1 (right) -->
+  <path d="M 248,274 L 185,356" stroke="#34d399" stroke-width="3" fill="none" marker-end="url(#arrowEmerald)"/>
+  <path d="M 330,274 L 393,356" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#arrowSky)"/>
+
+  <!-- Cube 2 (Bottom-left: x=170, y=420) -->
+  <g transform="translate(170, 420)">
+    <polygon points="0,-42 52,-16 0,10 -52,-16" fill="url(#cubeEmeraldTop)" stroke="#6ee7b7" stroke-width="1.5"/>
+    <polygon points="-52,-16 0,10 0,62 -52,36" fill="#047857" stroke="#34d399" stroke-width="1.2"/>
+    <polygon points="52,-16 0,10 0,62 52,36" fill="#065f46" stroke="#34d399" stroke-width="1.2"/>
+    <text x="0" y="-12" text-anchor="middle" fill="#022c22" font-family="Inter, sans-serif" font-size="15" font-weight="800">Node 2</text>
+    <text x="-26" y="34" text-anchor="middle" fill="#ecfdf5" font-family="monospace" font-size="13" font-weight="700">s=3</text>
+    <text x="26" y="34" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="12" font-weight="700">pos 2</text>
+    <rect x="-74" y="76" width="148" height="32" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+    <text x="0" y="96" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="12" font-weight="700">prereq[2] = 001</text>
+  </g>
+
+  <!-- Cube 1 (Bottom-right: x=408, y=420) -->
+  <g transform="translate(408, 420)">
+    <polygon points="0,-42 52,-16 0,10 -52,-16" fill="url(#cubeAmberTop)" stroke="#fde68a" stroke-width="1.5"/>
+    <polygon points="-52,-16 0,10 0,62 -52,36" fill="#b45309" stroke="#fbbf24" stroke-width="1.2"/>
+    <polygon points="52,-16 0,10 0,62 52,36" fill="#92400e" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="0" y="-12" text-anchor="middle" fill="#451a03" font-family="Inter, sans-serif" font-size="15" font-weight="800">Node 1</text>
+    <text x="-26" y="34" text-anchor="middle" fill="#fffbeb" font-family="monospace" font-size="13" font-weight="700">s=6</text>
+    <text x="26" y="34" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="12" font-weight="700">pos 3</text>
+    <rect x="-74" y="76" width="148" height="32" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="0" y="96" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="12" font-weight="700">prereq[1] = 001</text>
+  </g>
+
+  <!-- Right Panel: Bitmask DP Lattice -->
+  <rect x="556" y="112" width="600" height="458" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="584" y="148" fill="#fbbf24" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+    2. BITMASK DP STATE LATTICE (REACHABLE ORDER IDEALS)
+  </text>
+
+  <!-- State 000 -->
+  <g transform="translate(856, 200)">
+    <polygon points="0,-24 68,-6 0,12 -68,-6" fill="url(#cubeSlateTop)" stroke="#64748b" stroke-width="1.4"/>
+    <polygon points="-68,-6 0,12 0,34 -68,16" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <polygon points="68,-6 0,12 0,34 68,16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700">mask=000 | dp=0</text>
+  </g>
+
+  <!-- 000 -> 001 -->
+  <path d="M 856,236 L 856,274" stroke="#38bdf8" stroke-width="2.6" fill="none" marker-end="url(#arrowSky)"/>
+  <text x="932" y="260" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">+ node 0: 1 * 1 = +1</text>
+
+  <!-- State 001 -->
+  <g transform="translate(856, 304)">
+    <polygon points="0,-24 76,-6 0,12 -76,-6" fill="url(#cubeCyanTop)" stroke="#7dd3fc" stroke-width="1.5"/>
+    <polygon points="-76,-6 0,12 0,34 -76,16" fill="#0369a1" stroke="#38bdf8" stroke-width="1"/>
+    <polygon points="76,-6 0,12 0,34 76,16" fill="#075985" stroke="#38bdf8" stroke-width="1"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#082f49" font-family="monospace" font-size="13" font-weight="800">mask=001 | dp=1</text>
+  </g>
+
+  <!-- 001 -> 011 (left, suboptimal) and 001 -> 101 (right, optimal) -->
+  <path d="M 812,334 L 728,376" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5,4" fill="none" marker-end="url(#arrowMuted)"/>
+  <text x="692" y="352" fill="#94a3b8" font-family="monospace" font-size="12">+ node 1: 6 * 2 = +12</text>
+
+  <path d="M 900,334 L 984,376" stroke="#34d399" stroke-width="3" fill="none" marker-end="url(#arrowEmerald)"/>
+  <text x="992" y="352" fill="#6ee7b7" font-family="monospace" font-size="12" font-weight="700">+ node 2: 3 * 2 = +6</text>
+
+  <!-- State 011 (Suboptimal) -->
+  <g transform="translate(712, 404)">
+    <polygon points="0,-24 78,-6 0,12 -78,-6" fill="url(#cubeSlateTop)" stroke="#64748b" stroke-width="1.3"/>
+    <polygon points="-78,-6 0,12 0,34 -78,16" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <polygon points="78,-6 0,12 0,34 78,16" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="13" font-weight="700">mask=011 | dp=13</text>
+  </g>
+
+  <!-- State 101 (Optimal) -->
+  <g transform="translate(1000, 404)">
+    <polygon points="0,-24 78,-6 0,12 -78,-6" fill="url(#cubeEmeraldTop)" stroke="#6ee7b7" stroke-width="1.5"/>
+    <polygon points="-78,-6 0,12 0,34 -78,16" fill="#047857" stroke="#34d399" stroke-width="1"/>
+    <polygon points="78,-6 0,12 0,34 78,16" fill="#065f46" stroke="#34d399" stroke-width="1"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#022c22" font-family="monospace" font-size="13" font-weight="800">mask=101 | dp=7</text>
+  </g>
+
+  <!-- 011 -> 111 and 101 -> 111 -->
+  <path d="M 728,434 L 812,478" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5,4" fill="none" marker-end="url(#arrowMuted)"/>
+  <text x="688" y="472" fill="#94a3b8" font-family="monospace" font-size="12">+ node 2: 3*3=9 (22)</text>
+
+  <path d="M 984,434 L 900,478" stroke="#34d399" stroke-width="3" fill="none" marker-end="url(#arrowEmerald)"/>
+  <text x="955" y="472" fill="#fde68a" font-family="monospace" font-size="12" font-weight="700">+ node 1: 6*3=+18</text>
+
+  <!-- State 111 (Final Optimal) -->
+  <g transform="translate(856, 512)">
+    <polygon points="0,-26 92,-6 0,14 -92,-6" fill="url(#cubeAmberTop)" stroke="#fde68a" stroke-width="1.8"/>
+    <polygon points="-92,-6 0,14 0,38 -92,18" fill="#b45309" stroke="#fbbf24" stroke-width="1.2"/>
+    <polygon points="92,-6 0,14 0,38 92,18" fill="#92400e" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="0" y="-1" text-anchor="middle" fill="#451a03" font-family="monospace" font-size="14" font-weight="800">mask=111 | max=25</text>
+  </g>
+
+  <!-- Bottom Formula Bar -->
+  <rect x="44" y="590" width="1112" height="56" rx="14" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="600" y="624" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="15" font-weight="700">
+    Transition: (mask &amp; prereq[u]) == prereq[u]  =&gt;  dp[mask | (1 &lt;&lt; u)] = max(..., dp[mask] + score[u] * (pop[mask] + 1))
+  </text>
+</svg>

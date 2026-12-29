@@ -47,17 +47,17 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `29` | [**String**](topics/string/) | `257` | `13` |
-| [**Hash Table**](topics/hash-table/) | `249` | `11` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `9` |
+| [**Array**](topics/array/) | `662` | `30` | [**String**](topics/string/) | `257` | `13` |
+| [**Hash Table**](topics/hash-table/) | `249` | `11` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
 | [**Sorting**](topics/sorting/) | `180` | `10` | [**Math**](topics/math/) | `174` | `6` |
 | [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `2` | [**Matrix**](topics/matrix/) | `103` | `3` |
 | [**Prefix Sum**](topics/prefix-sum/) | `96` | `7` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `4` |
-| [**Simulation**](topics/simulation/) | `81` | `2` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `2` |
+| [**Simulation**](topics/simulation/) | `81` | `2` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `3` |
 | [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |
 | [**Counting**](topics/counting/) | `62` | `3` | [**Stack**](topics/stack/) | `61` | `1` |
-| [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `3` |
+| [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `4` |
 | [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
 | [**Backtracking**](topics/backtracking/) | `37` | `4` | [**Union-Find**](topics/union-find/) | `34` | `2` |
 | [**Enumeration**](topics/enumeration/) | `32` | `1` | [**Recursion**](topics/recursion/) | `28` | `0` |
@@ -66,13 +66,13 @@
 | [**Monotonic Stack**](topics/monotonic-stack/) | `18` | `1` | [**Segment Tree**](topics/segment-tree/) | `17` | `2` |
 | [**Shortest Path**](topics/shortest-path/) | `17` | `2` | [**Combinatorics**](topics/combinatorics/) | `16` | `0` |
 | [**Trie**](topics/trie/) | `15` | `1` | [**Memoization**](topics/memoization/) | `13` | `0` |
-| [**Topological Sort**](topics/topological-sort/) | `13` | `1` | [**Number Theory**](topics/number-theory/) | `12` | `0` |
+| [**Topological Sort**](topics/topological-sort/) | `13` | `2` | [**Number Theory**](topics/number-theory/) | `12` | `0` |
 | [**Bracket Sequences**](topics/bracket-sequences/) | `10` | `0` | [**String Matching**](topics/string-matching/) | `9` | `0` |
 | [**Directed Acyclic Graph**](topics/directed-acyclic-graph/) | `8` | `0` | [**Monotonic Queue**](topics/monotonic-queue/) | `8` | `0` |
 | [**Dijkstra's Algorithm**](topics/dijkstra/) | `8` | `0` | [**Geometry**](topics/geometry/) | `8` | `0` |
 | [**Binary Search Tree**](topics/binary-search-tree/) | `7` | `0` | [**DP on Trees**](topics/dp-on-trees/) | `7` | `0` |
 | [**Merge Sort**](topics/merge-sort/) | `6` | `2` | [**Quicksort**](topics/quicksort/) | `6` | `0` |
-| [**Bitmask**](topics/bitmask/) | `6` | `0` | [**Brainteaser**](topics/brainteaser/) | `6` | `0` |
+| [**Bitmask**](topics/bitmask/) | `6` | `1` | [**Brainteaser**](topics/brainteaser/) | `6` | `0` |
 | [**Hash Function**](topics/hash-function/) | `5` | `0` | [**Knapsack Problem**](topics/knapsack-problem/) | `5` | `0` |
 | [**Game Theory**](topics/game-theory/) | `5` | `0` | [**Binary Indexed Tree**](topics/binary-indexed-tree/) | `5` | `0` |
 | [**Longest Common Subsequence**](topics/longest-common-subsequence/) | `5` | `0` | [**Polygons**](topics/polygons/) | `5` | `0` |

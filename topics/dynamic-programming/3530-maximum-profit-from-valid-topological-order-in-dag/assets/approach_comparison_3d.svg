@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="redTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="blueTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="greenTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="540" fill="url(#bgGrad)"/>
+
+  <text x="54" y="52" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800">
+    3 Approaches Compared — LeetCode 3530 (n &lt;= 22)
+  </text>
+  <text x="54" y="80" fill="#94a3b8" font-family="Inter, sans-serif" font-size="15">
+    From O(n! * n) topological backtracking to zero-recursion O(n * 2^n) bottom-up bitmask DP
+  </text>
+
+  <!-- Card 1: Brute Force -->
+  <rect x="44" y="110" width="350" height="384" rx="18" fill="url(#cardGrad)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="70" y="148" fill="#fca5a5" font-family="Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="1">APPROACH 1 · BRUTE FORCE</text>
+  <text x="70" y="176" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Kahn Backtracking</text>
+
+  <!-- 3D Isometric Tall Red Pillar -->
+  <g transform="translate(219, 250)">
+    <polygon points="0,-32 62,-8 0,16 -62,-8" fill="url(#redTop)" stroke="#fca5a5" stroke-width="1.4"/>
+    <polygon points="-62,-8 0,16 0,104 -62,80" fill="#b91c1c" stroke="#f87171" stroke-width="1"/>
+    <polygon points="62,-8 0,16 0,104 62,80" fill="#991b1b" stroke="#f87171" stroke-width="1"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#450a0a" font-family="monospace" font-size="14" font-weight="800">O(n! * n)</text>
+    <text x="-31" y="56" text-anchor="middle" fill="#fee2e2" font-family="monospace" font-size="12" font-weight="700">DFS</text>
+    <text x="31" y="56" text-anchor="middle" fill="#fecaca" font-family="monospace" font-size="12" font-weight="700">O(n+E)</text>
+  </g>
+
+  <text x="70" y="394" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• Explores every valid topological order</text>
+  <text x="70" y="420" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• Re-solves identical node subsets</text>
+  <text x="70" y="446" fill="#fca5a5" font-family="Inter, sans-serif" font-size="14" font-weight="600">• TLE for n &gt; 10 on sparse DAGs</text>
+
+  <!-- Card 2: Better -->
+  <rect x="425" y="110" width="350" height="384" rx="18" fill="url(#cardGrad)" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="451" y="148" fill="#7dd3fc" font-family="Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="1">APPROACH 2 · BETTER</text>
+  <text x="451" y="176" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Top-Down Bitmask Memo</text>
+
+  <!-- 3D Isometric Medium Cyan Pillar -->
+  <g transform="translate(600, 276)">
+    <polygon points="0,-32 62,-8 0,16 -62,-8" fill="url(#blueTop)" stroke="#7dd3fc" stroke-width="1.4"/>
+    <polygon points="-62,-8 0,16 0,78 -62,54" fill="#0369a1" stroke="#38bdf8" stroke-width="1"/>
+    <polygon points="62,-8 0,16 0,78 62,54" fill="#075985" stroke="#38bdf8" stroke-width="1"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#082f49" font-family="monospace" font-size="14" font-weight="800">O(n * 2^n)</text>
+    <text x="-31" y="44" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="12" font-weight="700">Memo</text>
+    <text x="31" y="44" text-anchor="middle" fill="#bae6fd" font-family="monospace" font-size="12" font-weight="700">O(2^n)</text>
+  </g>
+
+  <text x="451" y="394" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• Visits only reachable order ideals</text>
+  <text x="451" y="420" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• O(1) prereq check via bitmask AND</text>
+  <text x="451" y="446" fill="#7dd3fc" font-family="Inter, sans-serif" font-size="14" font-weight="600">• Dict hashing &amp; recursion overhead</text>
+
+  <!-- Card 3: Optimal -->
+  <rect x="806" y="110" width="350" height="384" rx="18" fill="url(#cardGrad)" stroke="#10b981" stroke-opacity="0.85" stroke-width="2"/>
+  <text x="832" y="148" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="1">APPROACH 3 · OPTIMAL</text>
+  <text x="832" y="176" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Bottom-Up Bitmask DP</text>
+
+  <!-- 3D Isometric Compact Emerald Pillar -->
+  <g transform="translate(981, 294)">
+    <polygon points="0,-32 62,-8 0,16 -62,-8" fill="url(#greenTop)" stroke="#a7f3d0" stroke-width="1.5"/>
+    <polygon points="-62,-8 0,16 0,60 -62,36" fill="#047857" stroke="#34d399" stroke-width="1"/>
+    <polygon points="62,-8 0,16 0,60 62,36" fill="#065f46" stroke="#34d399" stroke-width="1"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#022c22" font-family="monospace" font-size="14" font-weight="800">O(n * 2^n)</text>
+    <text x="-31" y="34" text-anchor="middle" fill="#ecfdf5" font-family="monospace" font-size="12" font-weight="700">Flat</text>
+    <text x="31" y="34" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="12" font-weight="700">O(2^n)</text>
+  </g>
+
+  <text x="832" y="394" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• Flat dp[] array + dp[mask] &lt; 0 pruning</text>
+  <text x="832" y="420" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="14">• Iterates only unset bits via lsb = r &amp; -r</text>
+  <text x="832" y="446" fill="#6ee7b7" font-family="Inter, sans-serif" font-size="14" font-weight="700">• Fastest constant factor in Python &amp; C11</text>
+</svg>
