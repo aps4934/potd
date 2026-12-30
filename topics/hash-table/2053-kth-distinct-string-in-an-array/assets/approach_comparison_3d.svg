@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="roseTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="amberTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="540" fill="url(#bgGrad)"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="800">
+    3 Approaches Compared · LeetCode 2053 (n ≤ 1,000, L ≤ 5)
+  </text>
+  <text x="600" y="76" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">
+    Progression from O(n² · L) Pairwise Scan → O(n log n · L) Indexed Sort → O(n · L) Two-Pass Hash Map
+  </text>
+
+  <!-- Pillar 1: Brute Force -->
+  <rect x="45" y="105" width="345" height="395" rx="18" fill="url(#cardGrad)" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(152,135)">
+    <polygon points="0,24 65,0 130,24 65,48" fill="url(#roseTop)"/>
+    <polygon points="0,24 65,48 65,120 0,96" fill="#be123c"/>
+    <polygon points="65,48 130,24 130,96 65,120" fill="#9f1239"/>
+    <text x="65" y="29" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">O(n² · L)</text>
+  </g>
+  <text x="217" y="292" text-anchor="middle" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="800">
+    1. Brute Force
+  </text>
+  <text x="217" y="316" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">
+    Nested Pairwise Scan
+  </text>
+  <text x="217" y="352" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    Compare each arr[i] against
+  </text>
+  <text x="217" y="372" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    every other arr[j] (j != i).
+  </text>
+  <rect x="75" y="400" width="285" height="72" rx="10" fill="#0b1324" stroke="#334155" stroke-width="1"/>
+  <text x="217" y="426" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13">Time: O(n² · L)</text>
+  <text x="217" y="450" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace" font-size="13">Space: O(1) auxiliary</text>
+
+  <!-- Pillar 2: Better -->
+  <rect x="427" y="105" width="345" height="395" rx="18" fill="url(#cardGrad)" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(534,135)">
+    <polygon points="0,24 65,0 130,24 65,48" fill="url(#amberTop)"/>
+    <polygon points="0,24 65,48 65,120 0,96" fill="#b45309"/>
+    <polygon points="65,48 130,24 130,96 65,120" fill="#92400e"/>
+    <text x="65" y="29" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="13.5" font-weight="800">O(n log n · L)</text>
+  </g>
+  <text x="600" y="292" text-anchor="middle" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="800">
+    2. Better
+  </text>
+  <text x="600" y="316" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">
+    Sort Indexed Pairs
+  </text>
+  <text x="600" y="352" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    Sort (arr[i], i) to group duplicates,
+  </text>
+  <text x="600" y="372" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    mark unique[i], then scan 0..n-1.
+  </text>
+  <rect x="457" y="400" width="285" height="72" rx="10" fill="#0b1324" stroke="#334155" stroke-width="1"/>
+  <text x="600" y="426" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13">Time: O(n log n · L)</text>
+  <text x="600" y="450" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="13">Space: O(n) index pairs</text>
+
+  <!-- Pillar 3: Optimal -->
+  <rect x="810" y="105" width="345" height="395" rx="18" fill="url(#cardGrad)" stroke="#10b981" stroke-width="2"/>
+  <g transform="translate(917,135)">
+    <polygon points="0,24 65,0 130,24 65,48" fill="url(#emeraldTop)"/>
+    <polygon points="0,24 65,48 65,120 0,96" fill="#047857"/>
+    <polygon points="65,48 130,24 130,96 65,120" fill="#065f46"/>
+    <text x="65" y="29" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">O(n · L)</text>
+  </g>
+  <text x="982" y="292" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="800">
+    3. Optimal ⭐
+  </text>
+  <text x="982" y="316" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">
+    Two-Pass Hash Map / Counter
+  </text>
+  <text x="982" y="352" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    Count frequencies in Pass 1, then
+  </text>
+  <text x="982" y="372" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    find the k-th string with freq == 1.
+  </text>
+  <rect x="840" y="400" width="285" height="72" rx="10" fill="#064e3b" fill-opacity="0.4" stroke="#10b981" stroke-width="1.2"/>
+  <text x="982" y="426" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Time: O(n · L) avg</text>
+  <text x="982" y="450" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="13">Space: O(n · L) map</text>
+</svg>

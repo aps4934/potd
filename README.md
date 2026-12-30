@@ -47,8 +47,8 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `30` | [**String**](topics/string/) | `257` | `13` |
-| [**Hash Table**](topics/hash-table/) | `249` | `11` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
+| [**Array**](topics/array/) | `662` | `31` | [**String**](topics/string/) | `257` | `14` |
+| [**Hash Table**](topics/hash-table/) | `249` | `12` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
 | [**Sorting**](topics/sorting/) | `180` | `10` | [**Math**](topics/math/) | `174` | `7` |
 | [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `2` | [**Matrix**](topics/matrix/) | `103` | `3` |
@@ -56,7 +56,7 @@
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `4` |
 | [**Simulation**](topics/simulation/) | `81` | `2` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `3` |
 | [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |
-| [**Counting**](topics/counting/) | `62` | `3` | [**Stack**](topics/stack/) | `61` | `1` |
+| [**Counting**](topics/counting/) | `62` | `4` | [**Stack**](topics/stack/) | `61` | `1` |
 | [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `4` |
 | [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
 | [**Backtracking**](topics/backtracking/) | `37` | `4` | [**Union-Find**](topics/union-find/) | `34` | `2` |

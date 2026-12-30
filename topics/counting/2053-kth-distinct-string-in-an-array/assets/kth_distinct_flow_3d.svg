@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="cubeCyanTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="cubeEmeraldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cubeRoseTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="cubeAmberTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <marker id="arrowSky" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowEmerald" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="660" fill="url(#bgGrad)"/>
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1">
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="260" x2="1200" y2="260"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="200" y1="0" x2="200" y2="660"/>
+    <line x1="600" y1="0" x2="600" y2="660"/>
+    <line x1="1000" y1="0" x2="1000" y2="660"/>
+  </g>
+
+  <!-- Title Header -->
+  <text x="600" y="46" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="25" font-weight="800">
+    LeetCode 2053 · Two-Pass Frequency &amp; Order-Preserving Selection (3D Isometric)
+  </text>
+  <text x="600" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">
+    Example 1: arr = ["d", "b", "c", "b", "c", "a"], k = 2 → Count frequencies in Pass 1, pick the 2nd string with freq == 1 in Pass 2
+  </text>
+
+  <!-- Left Card: Pass 1 Input Array -> Frequency Hash Map -->
+  <rect x="40" y="100" width="540" height="445" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="310" y="132" text-anchor="middle" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700">
+    PASS 1 · Build Frequency Map (O(n · L))
+  </text>
+
+  <!-- 6 Isometric Array Tiles in Pass 1 -->
+  <!-- Tile 0: "d" (distinct) -->
+  <g transform="translate(75,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeEmeraldTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#047857"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#065f46"/>
+    <text x="32" y="21" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"d"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">idx 0</text>
+  </g>
+  <!-- Tile 1: "b" (dup) -->
+  <g transform="translate(153,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#9f1239"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#881337"/>
+    <text x="32" y="21" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"b"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">idx 1</text>
+  </g>
+  <!-- Tile 2: "c" (dup) -->
+  <g transform="translate(231,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#9f1239"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#881337"/>
+    <text x="32" y="21" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"c"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">idx 2</text>
+  </g>
+  <!-- Tile 3: "b" (dup) -->
+  <g transform="translate(309,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#9f1239"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#881337"/>
+    <text x="32" y="21" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"b"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">idx 3</text>
+  </g>
+  <!-- Tile 4: "c" (dup) -->
+  <g transform="translate(387,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#9f1239"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#881337"/>
+    <text x="32" y="21" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"c"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">idx 4</text>
+  </g>
+  <!-- Tile 5: "a" (distinct) -->
+  <g transform="translate(465,165)">
+    <polygon points="0,16 32,0 64,16 32,32" fill="url(#cubeAmberTop)"/>
+    <polygon points="0,16 32,32 32,58 0,42" fill="#b45309"/>
+    <polygon points="32,32 64,16 64,42 32,58" fill="#92400e"/>
+    <text x="32" y="21" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="14" font-weight="800">"a"</text>
+    <text x="32" y="74" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11" font-weight="700">idx 5</text>
+  </g>
+
+  <!-- Arrow down to Hash Map -->
+  <line x1="310" y1="252" x2="310" y2="294" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowSky)"/>
+  <text x="324" y="280" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="12">freq[s] += 1</text>
+
+  <!-- 3D Isometric Hash Map Buckets -->
+  <rect x="75" y="305" width="470" height="215" rx="14" fill="#0b1324" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="310" y="330" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Hash Table: freq[string] → count
+  </text>
+
+  <!-- Bucket Row 1: "d" -> 1 -->
+  <g transform="translate(105,348)">
+    <polygon points="0,10 18,0 36,10 18,20" fill="url(#cubeEmeraldTop)"/>
+    <polygon points="0,10 18,20 18,38 0,28" fill="#047857"/>
+    <polygon points="18,20 36,10 36,28 18,38" fill="#065f46"/>
+    <rect x="50" y="2" width="355" height="34" rx="8" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-width="1.2"/>
+    <text x="72" y="24" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="14" font-weight="700">"d" : 1</text>
+    <text x="388" y="24" text-anchor="end" fill="#34d399" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Distinct (1st)</text>
+  </g>
+  <!-- Bucket Row 2: "b" -> 2 -->
+  <g transform="translate(105,392)">
+    <polygon points="0,10 18,0 36,10 18,20" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,10 18,20 18,38 0,28" fill="#9f1239"/>
+    <polygon points="18,20 36,10 36,28 18,38" fill="#881337"/>
+    <rect x="50" y="2" width="355" height="34" rx="8" fill="#4c0519" fill-opacity="0.5" stroke="#f43f5e" stroke-width="1"/>
+    <text x="72" y="24" fill="#fecdd3" font-family="ui-monospace, monospace" font-size="14">"b" : 2</text>
+    <text x="388" y="24" text-anchor="end" fill="#fb7185" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Duplicate (skip)</text>
+  </g>
+  <!-- Bucket Row 3: "c" -> 2 -->
+  <g transform="translate(105,436)">
+    <polygon points="0,10 18,0 36,10 18,20" fill="url(#cubeRoseTop)"/>
+    <polygon points="0,10 18,20 18,38 0,28" fill="#9f1239"/>
+    <polygon points="18,20 36,10 36,28 18,38" fill="#881337"/>
+    <rect x="50" y="2" width="355" height="34" rx="8" fill="#4c0519" fill-opacity="0.5" stroke="#f43f5e" stroke-width="1"/>
+    <text x="72" y="24" fill="#fecdd3" font-family="ui-monospace, monospace" font-size="14">"c" : 2</text>
+    <text x="388" y="24" text-anchor="end" fill="#fb7185" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Duplicate (skip)</text>
+  </g>
+  <!-- Bucket Row 4: "a" -> 1 -->
+  <g transform="translate(105,480)">
+    <polygon points="0,10 18,0 36,10 18,20" fill="url(#cubeAmberTop)"/>
+    <polygon points="0,10 18,20 18,38 0,28" fill="#b45309"/>
+    <polygon points="18,20 36,10 36,28 18,38" fill="#92400e"/>
+    <rect x="50" y="2" width="355" height="34" rx="8" fill="#78350f" fill-opacity="0.55" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="72" y="24" fill="#fde68a" font-family="ui-monospace, monospace" font-size="14" font-weight="700">"a" : 1</text>
+    <text x="388" y="24" text-anchor="end" fill="#fbbf24" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Distinct (2nd = Answer)</text>
+  </g>
+
+  <!-- Connector Arrow between Pass 1 and Pass 2 -->
+  <line x1="585" y1="322" x2="615" y2="322" stroke="#34d399" stroke-width="3" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Right Card: Pass 2 Order-Preserving Scan -->
+  <rect x="620" y="100" width="540" height="445" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="890" y="132" text-anchor="middle" fill="#34d399" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700">
+    PASS 2 · Scan arr in Order &amp; Decrement k
+  </text>
+
+  <!-- Step-by-step trace boxes -->
+  <g font-family="ui-monospace, monospace" font-size="13">
+    <rect x="655" y="155" width="470" height="42" rx="10" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-width="1.4"/>
+    <text x="675" y="181" fill="#ecfdf5" font-weight="700">i=0 "d": freq["d"] == 1 → k: 2 → 1</text>
+    <text x="1108" y="181" text-anchor="end" fill="#34d399" font-weight="700">keep going</text>
+
+    <rect x="655" y="207" width="470" height="38" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="675" y="231" fill="#94a3b8">i=1 "b": freq["b"] == 2 != 1 → skip</text>
+    <text x="1108" y="231" text-anchor="end" fill="#fb7185">k = 1</text>
+
+    <rect x="655" y="254" width="470" height="38" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="675" y="278" fill="#94a3b8">i=2 "c": freq["c"] == 2 != 1 → skip</text>
+    <text x="1108" y="278" text-anchor="end" fill="#fb7185">k = 1</text>
+
+    <rect x="655" y="301" width="470" height="38" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="675" y="325" fill="#94a3b8">i=3 "b": freq["b"] == 2 != 1 → skip</text>
+    <text x="1108" y="325" text-anchor="end" fill="#fb7185">k = 1</text>
+
+    <rect x="655" y="348" width="470" height="38" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="675" y="372" fill="#94a3b8">i=4 "c": freq["c"] == 2 != 1 → skip</text>
+    <text x="1108" y="372" text-anchor="end" fill="#fb7185">k = 1</text>
+
+    <rect x="655" y="396" width="470" height="46" rx="10" fill="#78350f" fill-opacity="0.7" stroke="#fbbf24" stroke-width="2"/>
+    <text x="675" y="424" fill="#fef3c7" font-weight="800">i=5 "a": freq["a"] == 1 → k: 1 → 0</text>
+    <text x="1108" y="424" text-anchor="end" fill="#fbbf24" font-weight="800">RETURN "a"</text>
+  </g>
+
+  <!-- 3D Output Podium -->
+  <g transform="translate(765,458)">
+    <polygon points="0,20 125,0 250,20 125,40" fill="url(#cubeCyanTop)"/>
+    <polygon points="0,20 125,40 125,68 0,48" fill="#0369a1"/>
+    <polygon points="125,40 250,20 250,48 125,68" fill="#075985"/>
+    <text x="125" y="25" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="16" font-weight="800">k = 2 → "a"</text>
+  </g>
+
+  <!-- Bottom Complexity Strip -->
+  <rect x="40" y="565" width="1120" height="72" rx="14" fill="#0b1324" stroke="#334155" stroke-width="1.4"/>
+  <text x="600" y="594" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">
+    Why Two Passes over arr? Insertion Order Is Preserved Without Extra Index Bookkeeping!
+  </text>
+  <text x="600" y="618" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    If fewer than k strings satisfy freq[s] == 1, Pass 2 finishes naturally and returns "" · Time: O(n · L) · Space: O(n · L)
+  </text>
+</svg>
