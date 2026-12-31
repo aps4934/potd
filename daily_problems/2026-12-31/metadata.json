@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-31",
+  "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+  "question_id": "1791",
+  "title": "Find Center of Star Graph",
+  "title_slug": "find-center-of-star-graph",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Graph Theory",
+      "slug": "graph"
+    }
+  ]
+}

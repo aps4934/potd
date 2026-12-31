@@ -57,7 +57,7 @@
 | [**Simulation**](topics/simulation/) | `81` | `2` | [**Bit Manipulation**](topics/bit-manipulation/) | `80` | `3` |
 | [**Tree**](topics/tree/) | `72` | `0` | [**Sliding Window**](topics/sliding-window/) | `68` | `3` |
 | [**Counting**](topics/counting/) | `62` | `4` | [**Stack**](topics/stack/) | `61` | `1` |
-| [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `4` |
+| [**Binary Tree**](topics/binary-tree/) | `59` | `0` | [**Graph Theory**](topics/graph/) | `57` | `5` |
 | [**Database**](topics/database/) | `50` | `0` | [**Linked List**](topics/linked-list/) | `40` | `0` |
 | [**Backtracking**](topics/backtracking/) | `37` | `4` | [**Union-Find**](topics/union-find/) | `34` | `2` |
 | [**Enumeration**](topics/enumeration/) | `32` | `1` | [**Recursion**](topics/recursion/) | `28` | `0` |
