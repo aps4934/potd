@@ -50,7 +50,7 @@
 | [**Array**](topics/array/) | `662` | `31` | [**String**](topics/string/) | `257` | `14` |
 | [**Hash Table**](topics/hash-table/) | `249` | `12` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
 | [**Sorting**](topics/sorting/) | `180` | `10` | [**Math**](topics/math/) | `174` | `7` |
-| [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `6` |
+| [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `7` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `2` | [**Matrix**](topics/matrix/) | `103` | `3` |
 | [**Prefix Sum**](topics/prefix-sum/) | `96` | `7` | [**Two Pointers**](topics/two-pointers/) | `95` | `6` |
 | [**Heap (Priority Queue)**](topics/heap-priority-queue/) | `83` | `3` | [**Breadth-First Search**](topics/breadth-first-search/) | `83` | `4` |
@@ -81,7 +81,7 @@
 | [**Greatest Common Divisor**](topics/greatest-common-divisor/) | `4` | `0` | [**Z Algorithm**](topics/z-algorithm/) | `3` | `0` |
 | [**Knuth–Morris–Pratt Algorithm**](topics/knuth-morris-pratt-algorithm/) | `3` | `0` | [**Bubble Sort**](topics/bubble-sort/) | `3` | `0` |
 | [**Floyd's Cycle Finding Algorithm**](topics/floyds-cycle-finding-algorithm/) | `3` | `0` | [**Rolling Hash**](topics/rolling-hash/) | `3` | `0` |
-| [**Interactive**](topics/interactive/) | `3` | `0` | [**0-1 Knapsack**](topics/0-1-knapsack/) | `3` | `0` |
+| [**Interactive**](topics/interactive/) | `3` | `1` | [**0-1 Knapsack**](topics/0-1-knapsack/) | `3` | `0` |
 | [**Minimax**](topics/minimax-algorithm/) | `3` | `0` | [**Euclidean Algorithm**](topics/euclidean-algorithm/) | `3` | `0` |
 | [**Graph Coloring**](topics/graph-coloring/) | `3` | `0` | [**Binary Lifting**](topics/binary-lifting/) | `3` | `0` |
 | [**Lowest Common Ancestor**](topics/lowest-common-ancestor/) | `3` | `0` | [**Prime Factorization**](topics/prime-factorization/) | `3` | `0` |

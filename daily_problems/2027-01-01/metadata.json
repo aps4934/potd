@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "question_id": "278",
+  "title": "First Bad Version",
+  "title_slug": "first-bad-version",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    },
+    {
+      "name": "Interactive",
+      "slug": "interactive"
+    }
+  ]
+}
