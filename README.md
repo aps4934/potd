@@ -47,8 +47,8 @@
 
 | Topic | Solved (LC) | Archived | Topic | Solved (LC) | Archived |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [**Array**](topics/array/) | `662` | `31` | [**String**](topics/string/) | `257` | `14` |
-| [**Hash Table**](topics/hash-table/) | `249` | `12` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
+| [**Array**](topics/array/) | `662` | `31` | [**String**](topics/string/) | `257` | `15` |
+| [**Hash Table**](topics/hash-table/) | `249` | `13` | [**Dynamic Programming**](topics/dynamic-programming/) | `194` | `10` |
 | [**Sorting**](topics/sorting/) | `180` | `10` | [**Math**](topics/math/) | `174` | `7` |
 | [**Greedy**](topics/greedy/) | `138` | `4` | [**Binary Search**](topics/binary-search/) | `109` | `7` |
 | [**Depth-First Search**](topics/depth-first-search/) | `104` | `2` | [**Matrix**](topics/matrix/) | `103` | `3` |

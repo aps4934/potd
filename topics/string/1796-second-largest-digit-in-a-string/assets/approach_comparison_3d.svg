@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253f"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="roseCube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="skyCube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="emeraldCube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#bgGrad2)"/>
+  <g stroke="#1e293b" stroke-width="1" opacity="0.5">
+    <path d="M0,104 H1200 M0,208 H1200 M0,312 H1200 M0,416 H1200"/>
+    <path d="M200,0 V520 M400,0 V520 M600,0 V520 M800,0 V520 M1000,0 V520"/>
+  </g>
+
+  <text x="48" y="50" fill="#f8fafc" font-family="Inter, -apple-system, sans-serif" font-size="25" font-weight="800">
+    3 Approaches Compared — LeetCode 1796
+  </text>
+  <text x="48" y="76" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">
+    Trade-offs across sorting collected digits, hash-set deduplication, and single-pass O(1) register tracking
+  </text>
+
+  <!-- Card 1: Brute Force -->
+  <rect x="44" y="102" width="352" height="380" rx="16" fill="url(#panelGrad)" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#fb7185" font-family="Inter, sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">
+    APPROACH 1 · BRUTE FORCE
+  </text>
+  <text x="68" y="164" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="700">
+    Collect &amp; Sort Descending
+  </text>
+
+  <!-- 3D tall bar representing O(n log n) / O(n) -->
+  <g transform="translate(130,192)">
+    <polygon points="80,0 144,24 80,48 16,24" fill="url(#roseCube)" stroke="#fda4af" stroke-width="1.5"/>
+    <polygon points="16,24 80,48 80,152 16,128" fill="#be123c" stroke="#fb7185" stroke-width="1"/>
+    <polygon points="144,24 80,48 80,152 144,128" fill="#881337" stroke="#fb7185" stroke-width="1"/>
+    <text x="80" y="96" text-anchor="middle" fill="#ffe4e6" font-family="monospace" font-size="15" font-weight="800">O(n log n)</text>
+  </g>
+
+  <text x="68" y="388" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Extract all digits into list</text>
+  <text x="68" y="410" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Sort descending, skip duplicates</text>
+  <text x="68" y="446" fill="#fda4af" font-family="monospace" font-size="13" font-weight="700">Time: O(n log n) | Space: O(n)</text>
+
+  <!-- Card 2: Better -->
+  <rect x="424" y="102" width="352" height="380" rx="16" fill="url(#panelGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="448" y="136" fill="#38bdf8" font-family="Inter, sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">
+    APPROACH 2 · BETTER
+  </text>
+  <text x="448" y="164" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="700">
+    Hash Set + 9..0 Scan
+  </text>
+
+  <!-- 3D medium bar representing O(n) / <=10 slots -->
+  <g transform="translate(510,234)">
+    <polygon points="80,0 144,24 80,48 16,24" fill="url(#skyCube)" stroke="#7dd3fc" stroke-width="1.5"/>
+    <polygon points="16,24 80,48 80,110 16,86" fill="#0369a1" stroke="#38bdf8" stroke-width="1"/>
+    <polygon points="144,24 80,48 80,110 144,86" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+    <text x="80" y="76" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="15" font-weight="800">O(n) + 10</text>
+  </g>
+
+  <text x="448" y="388" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Insert digits into set (&lt;= 10 items)</text>
+  <text x="448" y="410" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Walk 9 down to 0 for 2nd hit</text>
+  <text x="448" y="446" fill="#7dd3fc" font-family="monospace" font-size="13" font-weight="700">Time: O(n) | Space: O(1) (&lt;= 10)</text>
+
+  <!-- Card 3: Optimal -->
+  <rect x="804" y="102" width="352" height="380" rx="16" fill="url(#panelGrad)" stroke="#34d399" stroke-width="2"/>
+  <text x="828" y="136" fill="#34d399" font-family="Inter, sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">
+    APPROACH 3 · OPTIMAL ⭐
+  </text>
+  <text x="828" y="164" fill="#f8fafc" font-family="Inter, sans-serif" font-size="19" font-weight="700">
+    Two-Variable Single Pass
+  </text>
+
+  <!-- 3D compact bar representing O(n) / O(1) zero-alloc -->
+  <g transform="translate(890,268)">
+    <polygon points="80,0 144,24 80,48 16,24" fill="url(#emeraldCube)" stroke="#a7f3d0" stroke-width="1.8"/>
+    <polygon points="16,24 80,48 80,76 16,52" fill="#047857" stroke="#34d399" stroke-width="1.2"/>
+    <polygon points="144,24 80,48 80,76 144,52" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+    <text x="80" y="60" text-anchor="middle" fill="#ecfdf5" font-family="monospace" font-size="14" font-weight="800">2 ints</text>
+  </g>
+
+  <text x="828" y="388" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Track first &amp; second in 1 pass</text>
+  <text x="828" y="410" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="13">• Zero heap/set allocations</text>
+  <text x="828" y="446" fill="#6ee7b7" font-family="monospace" font-size="13" font-weight="800">Time: O(n) | Space: O(1) exact</text>
+</svg>
